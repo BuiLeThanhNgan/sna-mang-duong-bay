@@ -1,0 +1,23 @@
+{
+ "key": "vnintl",
+ "label": "Việt Nam – quốc tế · 13/11–27/11",
+ "short": "VN – quốc tế",
+ "group": "Mạng nội địa",
+ "order": 2,
+ "source": "ACV (acv.vn)",
+ "scope": "vnintl",
+ "crawl_text": "14/11–28/11/2026, 8:00 hằng ngày",
+ "api": "ACV POST acv.vn/api/proxy",
+ "featured": [
+  "HAN",
+  "ICN"
+ ],
+ "days": 13,
+ "period_text": "13–27/11/2026",
+ "desc": "Lịch bay ACV 13 ngày: chuyến nội địa + chuyến quốc tế (149 sân bay nước ngoài).",
+ "community_names": {
+  "0": "Cửa ngõ Hà Nội · Trung Quốc, Ấn Độ",
+  "1": "Cửa ngõ TP.HCM · Trung Quốc, Malaysia",
+  "2": "Cụm du lịch biển PQC/CXR/DAD · Nga, Hàn Quốc"
+ }
+}

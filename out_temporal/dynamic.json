@@ -1,0 +1,1109 @@
+{
+ "synthetic": {
+  "setup": "SBM dong 120 nut, 12 thoi diem, 4 cong dong, p_trong = 0,30, p_ngoai = 0,03; t=6 tach, t=9 nhap",
+  "methods": {
+   "Louvain độc lập": {
+    "NMI_truth": [
+     0.974,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.912,
+     0.959,
+     0.959,
+     0.828,
+     0.771,
+     0.917
+    ],
+    "ARI_truth": [
+     0.978,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.921,
+     0.97,
+     0.97,
+     0.869,
+     0.635,
+     0.91
+    ],
+    "NMI_TB": 0.943,
+    "ARI_TB": 0.938,
+    "NMI_lien_tiep": [
+     0.974,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.869,
+     0.91,
+     0.957,
+     0.696,
+     0.628,
+     0.703
+    ],
+    "events": [
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 1,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 5,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 5,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 1,
+      "tach": 0,
+      "nhap": 2,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 1,
+      "tach": 2,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 1,
+      "sinh": 0,
+      "mat": 0
+     }
+    ],
+    "seconds": 0.065,
+    "phat_hien_tach_t6": true,
+    "phat_hien_nhap_t9": true,
+    "su_kien_gia": 3
+   },
+   "Leiden độc lập": {
+    "NMI_truth": [
+     0.974,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.957,
+     0.98,
+     0.959,
+     0.79,
+     0.82,
+     0.945
+    ],
+    "ARI_truth": [
+     0.978,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.963,
+     0.988,
+     0.97,
+     0.796,
+     0.861,
+     0.968
+    ],
+    "NMI_TB": 0.952,
+    "ARI_TB": 0.96,
+    "NMI_lien_tiep": [
+     0.974,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.916,
+     0.976,
+     0.979,
+     0.674,
+     0.681,
+     0.768
+    ],
+    "events": [
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 1,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 5,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 5,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 1,
+      "tach": 0,
+      "nhap": 2,
+      "sinh": 1,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 2,
+      "tach": 1,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 1
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     }
+    ],
+    "seconds": 0.079,
+    "phat_hien_tach_t6": true,
+    "phat_hien_nhap_t9": true,
+    "su_kien_gia": 2
+   },
+   "Leiden làm mượt (đề xuất)": {
+    "NMI_truth": [
+     0.974,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.941,
+     0.941,
+     0.941,
+     0.923,
+     0.923,
+     1.0
+    ],
+    "ARI_truth": [
+     0.978,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.911,
+     0.911,
+     0.911,
+     0.931,
+     0.931,
+     1.0
+    ],
+    "NMI_TB": 0.97,
+    "ARI_TB": 0.964,
+    "NMI_lien_tiep": [
+     0.974,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.857,
+     1.0,
+     0.923
+    ],
+    "events": [
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 2,
+      "tach": 0,
+      "nhap": 1,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 2,
+      "tach": 1,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     }
+    ],
+    "seconds": 0.163,
+    "phat_hien_tach_t6": false,
+    "phat_hien_nhap_t9": true,
+    "su_kien_gia": 1
+   },
+   "Làm mượt thích nghi (thử nghiệm)": {
+    "NMI_truth": [
+     0.974,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.941,
+     0.941,
+     0.941,
+     0.923,
+     0.82,
+     1.0
+    ],
+    "ARI_truth": [
+     0.978,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.911,
+     0.911,
+     0.911,
+     0.931,
+     0.861,
+     1.0
+    ],
+    "NMI_TB": 0.962,
+    "ARI_TB": 0.959,
+    "NMI_lien_tiep": [
+     0.974,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.857,
+     0.788,
+     0.82
+    ],
+    "events": [
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 2,
+      "tach": 0,
+      "nhap": 1,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 2,
+      "tach": 1,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 4,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     }
+    ],
+    "seconds": 0.195,
+    "phat_hien_tach_t6": false,
+    "phat_hien_nhap_t9": true,
+    "su_kien_gia": 1
+   }
+  }
+ },
+ "acv_daily": {
+  "days": [
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-17",
+   "2026-11-20",
+   "2026-11-21",
+   "2026-11-22",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27"
+  ],
+  "network": "Viet Nam mo rong (noi dia + quoc te), moi ngay 1 anh chup",
+  "methods": {
+   "Louvain độc lập": {
+    "Q_ngay": [
+     0.131,
+     0.1338,
+     0.1382,
+     0.1452,
+     0.1341,
+     0.1326,
+     0.1354,
+     0.1434,
+     0.1413,
+     0.1336,
+     0.1318,
+     0.1425,
+     0.1331
+    ],
+    "Q_TB": 0.1366,
+    "NMI_lien_tiep": [
+     0.513,
+     0.509,
+     0.631,
+     0.641,
+     0.441,
+     0.482,
+     0.42,
+     0.645,
+     0.316,
+     0.462,
+     0.464,
+     0.477
+    ],
+    "NMI_lien_tiep_TB": 0.5,
+    "on_dinh_seed_TB": 0.812,
+    "seconds_TB": 0.024,
+    "events": [
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 1,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 1
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 1,
+      "mat": 0
+     }
+    ],
+    "so_cong_dong": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     3,
+     4
+    ]
+   },
+   "Leiden độc lập": {
+    "Q_ngay": [
+     0.1321,
+     0.1355,
+     0.1337,
+     0.1323,
+     0.1348,
+     0.1339,
+     0.1405,
+     0.1401,
+     0.1416,
+     0.1351,
+     0.1235,
+     0.1468,
+     0.1341
+    ],
+    "Q_TB": 0.1357,
+    "NMI_lien_tiep": [
+     0.349,
+     0.432,
+     0.41,
+     0.422,
+     0.504,
+     0.494,
+     0.507,
+     0.697,
+     0.469,
+     0.348,
+     0.326,
+     0.42
+    ],
+    "NMI_lien_tiep_TB": 0.448,
+    "on_dinh_seed_TB": 0.802,
+    "seconds_TB": 0.041,
+    "events": [
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 2,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 1,
+      "mat": 1
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 2,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 1,
+      "mat": 1
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     }
+    ],
+    "so_cong_dong": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "Leiden làm mượt (đề xuất)": {
+    "Q_ngay": [
+     0.1321,
+     0.1316,
+     0.1378,
+     0.1425,
+     0.1335,
+     0.1326,
+     0.1363,
+     0.1416,
+     0.1414,
+     0.1318,
+     0.1287,
+     0.1456,
+     0.1326
+    ],
+    "Q_TB": 0.136,
+    "NMI_lien_tiep": [
+     0.694,
+     0.678,
+     0.741,
+     0.715,
+     0.614,
+     0.711,
+     0.591,
+     0.722,
+     0.804,
+     0.84,
+     0.791,
+     0.541
+    ],
+    "NMI_lien_tiep_TB": 0.704,
+    "on_dinh_seed_TB": 0.816,
+    "seconds_TB": 0.057,
+    "events": [
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     }
+    ],
+    "so_cong_dong": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "Làm mượt thích nghi (thử nghiệm)": {
+    "Q_ngay": [
+     0.1321,
+     0.1355,
+     0.1337,
+     0.1323,
+     0.1348,
+     0.1339,
+     0.1405,
+     0.1401,
+     0.1407,
+     0.1351,
+     0.1235,
+     0.1468,
+     0.1341
+    ],
+    "Q_TB": 0.1356,
+    "NMI_lien_tiep": [
+     0.349,
+     0.432,
+     0.41,
+     0.422,
+     0.504,
+     0.494,
+     0.507,
+     0.678,
+     0.537,
+     0.348,
+     0.326,
+     0.42
+    ],
+    "NMI_lien_tiep_TB": 0.452,
+    "on_dinh_seed_TB": 0.798,
+    "seconds_TB": 0.113,
+    "events": [
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 2,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 1,
+      "mat": 1
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 2,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 1,
+      "mat": 1
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     },
+     {
+      "tiep_tuc": 3,
+      "tach": 0,
+      "nhap": 0,
+      "sinh": 0,
+      "mat": 0
+     }
+    ],
+    "so_cong_dong": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   }
+  }
+ },
+ "alpha_sensitivity": {
+  "0.2": {
+   "Q_TB": 0.1307,
+   "NMI_lien_tiep_TB": 0.789
+  },
+  "0.35": {
+   "Q_TB": 0.1336,
+   "NMI_lien_tiep_TB": 0.738
+  },
+  "0.5": {
+   "Q_TB": 0.136,
+   "NMI_lien_tiep_TB": 0.704
+  },
+  "0.7": {
+   "Q_TB": 0.1372,
+   "NMI_lien_tiep_TB": 0.634
+  },
+  "0.9": {
+   "Q_TB": 0.1377,
+   "NMI_lien_tiep_TB": 0.582
+  },
+  "1.0": {
+   "Q_TB": 0.1377,
+   "NMI_lien_tiep_TB": 0.536
+  }
+ }
+}

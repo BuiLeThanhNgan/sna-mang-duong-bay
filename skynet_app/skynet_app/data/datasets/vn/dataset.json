@@ -1,0 +1,26 @@
+{
+ "key": "vn",
+ "label": "Nội địa Việt Nam · 13/11–27/11",
+ "short": "Nội địa VN",
+ "group": "Mạng nội địa",
+ "order": 1,
+ "source": "ACV (acv.vn)",
+ "scope": "vn",
+ "crawl_text": "14/11–28/11/2026, 8:00 hằng ngày",
+ "api": "ACV POST acv.vn/api/proxy",
+ "featured": [
+  "HAN",
+  "SGN"
+ ],
+ "days": 13,
+ "missing": [
+  "18/11",
+  "19/11"
+ ],
+ "period_text": "13–27/11/2026",
+ "desc": "Lịch bay chính thức của 22 cảng hàng không ACV, 13 ngày đầy đủ; chỉ giữ chuyến nội địa. Thiếu ngày 18/11, 19/11 (máy không chạy lịch cào).",
+ "community_names": {
+  "0": "Cụm TP.HCM (miền Nam) · SGN/HPH",
+  "1": "Cụm Hà Nội (miền Bắc) · HAN/DAD"
+ }
+}

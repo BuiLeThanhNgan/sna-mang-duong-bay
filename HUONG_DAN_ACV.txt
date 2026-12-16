@@ -1,0 +1,35 @@
+CAO VA PHAN TICH MANG BAY NOI DIA VIET NAM TU TRANG CHINH THUC ACV (acv.vn)
+==========================================================================
+Chep 3 file vao CUNG mot thu muc (vd thu muc SNA_DoAn_OpenSky):
+  crawl_acv.py, process_acv.py, analysis_core.py   (analysis_core.py nam trong goi SNA_MoRong)
+Can: pip install requests pandas networkx scipy matplotlib
+
+1) CAO THU 1 LAN
+   python crawl_acv.py
+   -> lay hom qua + hom nay cho 22 cang hang khong ACV, ca chuyen di va chuyen den
+   -> luu raw_acv\<ngay bay>\SGN_departure_p1_lay20261114.json ... (JSON tho nguyen van)
+   Mat khoang 3-5 phut (nghi 1,5 giay giua 2 lan goi).
+
+2) DAT LICH TU CHAY MOI NGAY (API chi cho lay hom qua / hom nay / ngay mai)
+   Mo PowerShell trong thu muc co crawl_acv.py, chay 2 lenh:
+     $py = (Get-Command python).Source
+     schtasks /create /tn "SNA_ACV_crawl" /sc daily /st 08:00 /tr "`"$py`" `"$PWD\crawl_acv.py`""
+   Kiem tra:  schtasks /query /tn "SNA_ACV_crawl"
+   Chay ngay de thu:  schtasks /run /tn "SNA_ACV_crawl"
+   Xoa lich:  schtasks /delete /tn "SNA_ACV_crawl" /f
+   Luu y: may phai BAT luc 8:00. Mo "Task Scheduler" -> SNA_ACV_crawl -> Properties -> Settings,
+   tick "Run task as soon as possible after a scheduled start is missed" de may bat muon van chay bu.
+   Bo lo ngay nao thi MAT du lieu ngay do (API khong cho lay lai ngay cu hon hom qua).
+   Moi lan chay ghi them 1 dong vao raw_acv\crawl_log.txt de theo doi.
+
+3) LAM SACH + PHAN TICH (chay bat cu luc nao, cang nhieu ngay cang tot)
+   python process_acv.py
+   -> out_acv\  : du lieu sach, 10 do do, Louvain/LPA/Greedy, do ben, file Gephi network.gexf,
+                  hinh ban do tuyen bay, thi phan hang, vn_summary.json (tuyen dong nhat, ti le huy chuyen...)
+
+Lam sach 5 buoc: (1) loai ban ghi trung do cao lap lai, giu ban moi nhat; (2) loai thieu so hieu/chang bay;
+(3) loai chuyen bi huy (van thong ke ti le huy theo hang); (4) tach chang bay, doi ten thanh pho -> ma san bay,
+chi giu chuyen noi dia; (5) ghep danh sach di va den thanh chuyen bay duy nhat (moi chuyen tinh 1 lan).
+
+Luu y khi viet bao cao: day la LICH BAY va TRANG THAI do cang hang khong cong bo (chuyen theo ke hoach),
+khac voi OpenSky (chuyen bay that ghi bang ADS-B).

@@ -1,0 +1,397 @@
+{
+ "raw_records": 69785,
+ "days": [
+  "2026-11-13",
+  "2026-11-14",
+  "2026-11-15",
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27"
+ ],
+ "intl_flights": 12288,
+ "dom_flights": 11291,
+ "intl_share": 0.5211,
+ "intl_cancel_rate": 0.0489,
+ "foreign_airports": 149,
+ "countries": 49,
+ "top_gateways": {
+  "ICN": 1394,
+  "BKK": 1041,
+  "SIN": 742,
+  "KUL": 693,
+  "HKG": 636,
+  "TPE": 608,
+  "CAN": 457,
+  "PVG": 442,
+  "NRT": 404,
+  "MNL": 367,
+  "PUS": 350,
+  "SZX": 315,
+  "MFM": 252,
+  "SAI": 222,
+  "KTI": 220
+ },
+ "regions": {
+  "Đông Bắc Á": 6438,
+  "Đông Nam Á": 3923,
+  "Nam Á": 487,
+  "Nga – Trung Á": 459,
+  "Trung Đông": 435,
+  "Châu Âu": 282,
+  "Châu Đại Dương": 192,
+  "Bắc Mỹ": 66,
+  "Châu Phi": 5,
+  "Khác": 1
+ },
+ "countries_top": {
+  "China": 2181,
+  "South Korea": 1848,
+  "Thailand": 1129,
+  "Taiwan": 803,
+  "Malaysia": 790,
+  "Singapore": 742,
+  "Japan": 716,
+  "Hong Kong": 636,
+  "Cambodia": 466,
+  "India": 445,
+  "Philippines": 423,
+  "Russia": 286
+ },
+ "airports": [
+  {
+   "san_bay": "HAN",
+   "chuyen_noi_dia": 4736,
+   "chuyen_quoc_te": 4703,
+   "ti_le_quoc_te": 0.4983,
+   "diem_den_noi_dia": 17,
+   "diem_den_quoc_te": 102,
+   "so_nuoc": 37
+  },
+  {
+   "san_bay": "SGN",
+   "chuyen_noi_dia": 7567,
+   "chuyen_quoc_te": 4307,
+   "ti_le_quoc_te": 0.3627,
+   "diem_den_noi_dia": 17,
+   "diem_den_quoc_te": 84,
+   "so_nuoc": 31
+  },
+  {
+   "san_bay": "DAD",
+   "chuyen_noi_dia": 2329,
+   "chuyen_quoc_te": 1563,
+   "ti_le_quoc_te": 0.4016,
+   "diem_den_noi_dia": 9,
+   "diem_den_quoc_te": 21,
+   "so_nuoc": 13
+  },
+  {
+   "san_bay": "PQC",
+   "chuyen_noi_dia": 1480,
+   "chuyen_quoc_te": 921,
+   "ti_le_quoc_te": 0.3836,
+   "diem_den_noi_dia": 6,
+   "diem_den_quoc_te": 40,
+   "so_nuoc": 19
+  },
+  {
+   "san_bay": "CXR",
+   "chuyen_noi_dia": 731,
+   "chuyen_quoc_te": 684,
+   "ti_le_quoc_te": 0.4834,
+   "diem_den_noi_dia": 6,
+   "diem_den_quoc_te": 31,
+   "so_nuoc": 10
+  },
+  {
+   "san_bay": "HPH",
+   "chuyen_noi_dia": 910,
+   "chuyen_quoc_te": 84,
+   "ti_le_quoc_te": 0.0845,
+   "diem_den_noi_dia": 8,
+   "diem_den_quoc_te": 6,
+   "so_nuoc": 4
+  },
+  {
+   "san_bay": "DLI",
+   "chuyen_noi_dia": 586,
+   "chuyen_quoc_te": 16,
+   "ti_le_quoc_te": 0.0266,
+   "diem_den_noi_dia": 6,
+   "diem_den_quoc_te": 1,
+   "so_nuoc": 1
+  },
+  {
+   "san_bay": "VDH",
+   "chuyen_noi_dia": 260,
+   "chuyen_quoc_te": 10,
+   "ti_le_quoc_te": 0.037,
+   "diem_den_noi_dia": 4,
+   "diem_den_quoc_te": 1,
+   "so_nuoc": 1
+  },
+  {
+   "san_bay": "BMV",
+   "chuyen_noi_dia": 311,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 5,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  },
+  {
+   "san_bay": "HUI",
+   "chuyen_noi_dia": 400,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 2,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  },
+  {
+   "san_bay": "DIN",
+   "chuyen_noi_dia": 46,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 1,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  },
+  {
+   "san_bay": "PXU",
+   "chuyen_noi_dia": 240,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 2,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  },
+  {
+   "san_bay": "TBB",
+   "chuyen_noi_dia": 45,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 2,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  },
+  {
+   "san_bay": "UIH",
+   "chuyen_noi_dia": 297,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 2,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  },
+  {
+   "san_bay": "THD",
+   "chuyen_noi_dia": 471,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 1,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  },
+  {
+   "san_bay": "VCA",
+   "chuyen_noi_dia": 333,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 7,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  },
+  {
+   "san_bay": "VCL",
+   "chuyen_noi_dia": 153,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 4,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  },
+  {
+   "san_bay": "VCS",
+   "chuyen_noi_dia": 605,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 3,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  },
+  {
+   "san_bay": "VII",
+   "chuyen_noi_dia": 1082,
+   "chuyen_quoc_te": 0,
+   "ti_le_quoc_te": 0.0,
+   "diem_den_noi_dia": 4,
+   "diem_den_quoc_te": 0,
+   "so_nuoc": 0
+  }
+ ],
+ "network": {
+  "nodes": 168,
+  "undirected_edges": 339,
+  "avg_path_length": 2.249,
+  "diameter": 3,
+  "avg_clustering": 0.5552,
+  "modularity_louvain": 0.1284,
+  "louvain_n": 3,
+  "assortativity": -0.6885
+ },
+ "bridge_world": {
+  "world_gcc_nodes": 1395,
+  "combined_nodes": 1490,
+  "combined_edges": 10757,
+  "vn_degree_in_opensky": {
+   "HAN": 43
+  },
+  "foreign_gateways_found_in_world": 72,
+  "foreign_gateways": 149,
+  "modularity_combined": 0.608,
+  "n_communities": 14,
+  "vn_airports_community": {
+   "BMV": "Châu Á – Trung Đông",
+   "CXR": "Châu Á – Trung Đông",
+   "DAD": "Châu Á – Trung Đông",
+   "DIN": "Châu Á – Trung Đông",
+   "DLI": "Châu Á – Trung Đông",
+   "HAN": "Châu Á – Trung Đông",
+   "HPH": "Châu Á – Trung Đông",
+   "HUI": "Châu Á – Trung Đông",
+   "PQC": "Châu Á – Trung Đông",
+   "PXU": "Châu Á – Trung Đông",
+   "SGN": "Châu Á – Trung Đông",
+   "TBB": "Châu Á – Trung Đông",
+   "THD": "Châu Á – Trung Đông",
+   "UIH": "Châu Á – Trung Đông",
+   "VCA": "Châu Á – Trung Đông",
+   "VCL": "Châu Á – Trung Đông",
+   "VCS": "Châu Á – Trung Đông",
+   "VDH": "Châu Á – Trung Đông",
+   "VII": "Châu Á – Trung Đông"
+  },
+  "vn_main_community_size": 193,
+  "vn_main_community_top": [
+   "HAN",
+   "SGN",
+   "ICN",
+   "HKG",
+   "SIN",
+   "NRT",
+   "BKK",
+   "TPE",
+   "HND",
+   "KIX",
+   "MNL",
+   "PQC",
+   "KUL",
+   "CAN",
+   "CXR"
+  ],
+  "rank_in_combined": {
+   "SGN": {
+    "degree": 101,
+    "degree_rank": 37,
+    "betweenness_rank": 7,
+    "of": 1490
+   },
+   "HAN": {
+    "degree": 124,
+    "degree_rank": 29,
+    "betweenness_rank": 2,
+    "of": 1490
+   },
+   "DAD": {
+    "degree": 30,
+    "degree_rank": 188,
+    "betweenness_rank": 163,
+    "of": 1490
+   },
+   "CXR": {
+    "degree": 37,
+    "degree_rank": 155,
+    "betweenness_rank": 111,
+    "of": 1490
+   },
+   "PQC": {
+    "degree": 46,
+    "degree_rank": 120,
+    "betweenness_rank": 44,
+    "of": 1490
+   }
+  },
+  "compare_hubs_degree": {
+   "BKK": 78,
+   "SIN": 81,
+   "KUL": 43,
+   "HKG": 87,
+   "ICN": 98,
+   "TPE": 72,
+   "MNL": 48,
+   "CGK": 35,
+   "NRT": 80,
+   "PVG": 3
+  },
+  "note": "Mang toan cau OpenSky 08-10/10/2026 (3 ngay); canh trong Viet Nam thay bang du lieu ACV, trong so quy ve 3 ngay."
+ },
+ "cleaning": [
+  {
+   "step": "1. Loai ban ghi trung (cao lap lai)",
+   "before": 69785,
+   "removed": 32619,
+   "after": 37166,
+   "note": ""
+  },
+  {
+   "step": "2. Loai ban ghi thieu so hieu / chang bay / gio bay",
+   "before": 37166,
+   "removed": 95,
+   "after": 37071,
+   "note": ""
+  },
+  {
+   "step": "3. Chi giu chuyen thuong mai (so hieu IATA hop le)",
+   "before": 37071,
+   "removed": 911,
+   "after": 36160,
+   "note": ""
+  },
+  {
+   "step": "4. Anh xa 2 dau chang bay ra ma san bay",
+   "before": 36160,
+   "removed": 23,
+   "after": 36137,
+   "note": "khong nhan ra: "
+  },
+  {
+   "step": "5. Chi giu chuyen QUOC TE (1 dau VN, 1 dau nuoc ngoai)",
+   "before": 36137,
+   "removed": 17735,
+   "after": 18402,
+   "note": "chuyen noi dia lay tu out_acv/"
+  },
+  {
+   "step": "6. Gop thanh chuyen bay duy nhat",
+   "before": 18402,
+   "removed": 4386,
+   "after": 14016,
+   "note": ""
+  },
+  {
+   "step": "7. Bo chuyen huy (4.9%) va ngay khong day du",
+   "before": 14016,
+   "removed": 1728,
+   "after": 12288,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "key": "s2026-04-15",
+ "label": "Tháng 4 · mùa xuân (15/04/2026)",
+ "short": "T4 · Xuân",
+ "group": "Theo tháng (toàn cầu, 1 ngày)",
+ "order": 13,
+ "source": "OpenSky Network",
+ "scope": "world",
+ "season": "Xuân",
+ "date": "2026-04-15",
+ "featured": [
+  "ORD",
+  "AMS"
+ ],
+ "days": 1,
+ "period_text": "15/04/2026",
+ "desc": "Một ngày đại diện mùa xuân (2026-04-15): /flights/all 12 khung 2 giờ + 20 hub.",
+ "community_names": {
+  "0": "Châu Âu · AMS/CDG",
+  "1": "Mỹ · ORD/ATL",
+  "2": "Mỹ · DFW/DEN",
+  "3": "Châu Á · DXB/HKG",
+  "4": "Úc · SYD/AKL",
+  "5": "Canada · YVR/YYC",
+  "6": "Hy Lạp · ATH/SKG",
+  "7": "Mỹ · MLB/DAB",
+  "8": "Brazil · GRU/GIG",
+  "9": "Mỹ · SAC/CCR",
+  "10": "Mỹ · HNL/KOA",
+  "11": "Puerto Rico · SJU/CPX",
+  "12": "Ý · LIDT/PMF",
+  "13": "Mỹ · OTZ/ABL",
+  "14": "Bắc Mỹ · BGI/UVF",
+  "15": "Anh · EGOS/EGWC",
+  "16": "Colombia · ADZ/PVA"
+ }
+}

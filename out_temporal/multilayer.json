@@ -1,0 +1,210 @@
+{
+ "layers": {
+  "VJ": "Vietjet",
+  "VN": "Vietnam Airlines",
+  "9G": "Sun PhuQuoc",
+  "VU": "Vietravel",
+  "0V": "VASCO",
+  "BL": "Pacific",
+  "FOR": "Hãng nước ngoài"
+ },
+ "layer_stats": {
+  "VJ": {
+   "san_bay": 79,
+   "tuyen": 158,
+   "chuyen": 6421,
+   "Q_rieng": 0.163,
+   "so_cong_dong": 2
+  },
+  "VN": {
+   "san_bay": 66,
+   "tuyen": 121,
+   "chuyen": 5757,
+   "Q_rieng": 0.1194,
+   "so_cong_dong": 2
+  },
+  "9G": {
+   "san_bay": 18,
+   "tuyen": 28,
+   "chuyen": 1924,
+   "Q_rieng": 0.0823,
+   "so_cong_dong": 2
+  },
+  "VU": {
+   "san_bay": 14,
+   "tuyen": 17,
+   "chuyen": 756,
+   "Q_rieng": 0.0621,
+   "so_cong_dong": 2
+  },
+  "0V": {
+   "san_bay": 7,
+   "tuyen": 8,
+   "chuyen": 631,
+   "Q_rieng": 0.1538,
+   "so_cong_dong": 2
+  },
+  "BL": {
+   "san_bay": 8,
+   "tuyen": 8,
+   "chuyen": 363,
+   "Q_rieng": 0.1208,
+   "so_cong_dong": 2
+  },
+  "FOR": {
+   "san_bay": 130,
+   "tuyen": 211,
+   "chuyen": 7727,
+   "Q_rieng": 0.2498,
+   "so_cong_dong": 5
+  }
+ },
+ "learned_weights": {
+  "VJ": 1.564,
+  "VN": 0.957,
+  "9G": 0.18,
+  "VU": 0.106,
+  "0V": 0.131,
+  "BL": 0.117,
+  "FOR": 3.945
+ },
+ "community": {
+  "Chỉ lớp VJ": {
+   "Q_mang_gop": 0.0259,
+   "Q_TB_cac_lop": -0.0957,
+   "Q_tung_lop": {
+    "VJ": 0.1649,
+    "VN": 0.0091,
+    "9G": -0.1243,
+    "VU": -0.0848,
+    "0V": -0.3635,
+    "BL": -0.2576,
+    "FOR": -0.0135
+   },
+   "so_cong_dong": 91,
+   "on_dinh": 0.986,
+   "NMI_khi_lop_VJ_nhieu_30": 0.789,
+   "giay": 0.005
+  },
+  "Chỉ lớp VN": {
+   "Q_mang_gop": 0.0604,
+   "Q_TB_cac_lop": -0.0883,
+   "Q_tung_lop": {
+    "VJ": 0.0759,
+    "VN": 0.1194,
+    "9G": -0.1197,
+    "VU": -0.0584,
+    "0V": -0.358,
+    "BL": -0.2625,
+    "FOR": -0.0147
+   },
+   "so_cong_dong": 104,
+   "on_dinh": 0.996,
+   "NMI_khi_lop_VJ_nhieu_30": 1.0,
+   "giay": 0.004
+  },
+  "Gộp tất cả lớp": {
+   "Q_mang_gop": 0.1269,
+   "Q_TB_cac_lop": 0.0203,
+   "Q_tung_lop": {
+    "VJ": 0.1238,
+    "VN": 0.0768,
+    "9G": -0.0985,
+    "VU": -0.0435,
+    "0V": 0.1198,
+    "BL": -0.2012,
+    "FOR": 0.1647
+   },
+   "so_cong_dong": 3,
+   "on_dinh": 0.6,
+   "NMI_khi_lop_VJ_nhieu_30": 0.364,
+   "giay": 0.004
+  },
+  "Multiplex, trọng số lớp bằng nhau": {
+   "Q_mang_gop": 0.1246,
+   "Q_TB_cac_lop": 0.0155,
+   "Q_tung_lop": {
+    "VJ": 0.1171,
+    "VN": 0.0335,
+    "9G": -0.1508,
+    "VU": -0.0554,
+    "0V": 0.1198,
+    "BL": -0.19,
+    "FOR": 0.2342
+   },
+   "so_cong_dong": 3,
+   "on_dinh": 0.939,
+   "NMI_khi_lop_VJ_nhieu_30": 0.439,
+   "giay": 0.011
+  },
+  "Multiplex, trọng số lớp học được (đề xuất)": {
+   "Q_mang_gop": 0.1209,
+   "Q_TB_cac_lop": 0.0087,
+   "Q_tung_lop": {
+    "VJ": 0.117,
+    "VN": 0.0264,
+    "9G": -0.1677,
+    "VU": -0.0879,
+    "0V": 0.1198,
+    "BL": -0.19,
+    "FOR": 0.2433
+   },
+   "so_cong_dong": 3,
+   "on_dinh": 0.955,
+   "NMI_khi_lop_VJ_nhieu_30": 0.567,
+   "giay": 0.01
+  }
+ },
+ "link_prediction": {
+  "summary": {
+   "AA cùng lớp": {
+    "AUC": 0.7756,
+    "AP": 0.4319,
+    "Recall@K": 0.4909,
+    "AUC_cap_moi": 0.6339
+   },
+   "LR đặc trưng cùng lớp": {
+    "AUC": 0.9875,
+    "AP": 0.962,
+    "Recall@K": 0.8919,
+    "AUC_cap_moi": 0.6912
+   },
+   "Mạng gộp (bỏ qua lớp)": {
+    "AUC": 0.7371,
+    "AP": 0.3667,
+    "Recall@K": 0.3748,
+    "AUC_cap_moi": 0.2746
+   },
+   "PA cùng lớp": {
+    "AUC": 0.9442,
+    "AP": 0.695,
+    "Recall@K": 0.6798,
+    "AUC_cap_moi": 0.6915
+   },
+   "Tần suất cùng lớp": {
+    "AUC": 0.9841,
+    "AP": 0.9523,
+    "Recall@K": 0.896,
+    "AUC_cap_moi": 0.5
+   },
+   "Đa lớp + suy giảm theo thời gian (đề xuất)": {
+    "AUC": 0.99,
+    "AP": 0.9651,
+    "Recall@K": 0.8911,
+    "AUC_cap_moi": 0.8616
+   }
+  },
+  "coef_last": {
+   "Tần suất cùng lớp": 3.093,
+   "Lịch sử suy giảm theo thời gian": 0.063,
+   "Lịch sử các lớp khác": 0.84,
+   "Tuyến có ở bất kỳ lớp": -1.28,
+   "AA cùng lớp": -0.34,
+   "PA cùng lớp": 1.093,
+   "AA mạng gộp": 0.168,
+   "PA mạng gộp": -0.333
+  },
+  "new_pairs": 75,
+  "negatives": "5 am : 1 duong, lay tu cap (tuyen da tung co, hang) khong bay ngay t -> am KHO"
+ }
+}

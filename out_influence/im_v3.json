@@ -1,0 +1,1060 @@
+{
+ "setup": {
+  "K": 10,
+  "R_chon": 200,
+  "R_danh_gia": 500,
+  "theta_can_tren": 60000,
+  "hat_giong": [
+   0,
+   1,
+   2
+  ],
+  "de_xuat": "CC-CELF+: ung vien = 5 nut/cong dong Louvain + 3k nut dau cua tham lam tren 2.000 tap RR; CELF tren ung vien"
+ },
+ "nets": {
+  "Toàn cầu – IC": {
+   "n": 1395,
+   "m": 10456,
+   "can_tren_OPT": 123.76,
+   "methods": {
+    "Degree": {
+     "sigma_TB": 100.35,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "KORD",
+      "EHAM",
+      "KDFW",
+      "KATL",
+      "LFPG",
+      "EDDF",
+      "LEBL",
+      "KJFK",
+      "KDEN",
+      "LEMD"
+     ],
+     "f_RR": 100.65,
+     "can_tren_rieng": 132.87,
+     "ti_le_chung_nhan": 0.813
+    },
+    "SingleDiscount": {
+     "sigma_TB": 100.35,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "KORD",
+      "EHAM",
+      "KDFW",
+      "KATL",
+      "LFPG",
+      "EDDF",
+      "LEBL",
+      "KJFK",
+      "KDEN",
+      "LEMD"
+     ],
+     "f_RR": 100.65,
+     "can_tren_rieng": 132.87,
+     "ti_le_chung_nhan": 0.813
+    },
+    "PageRank": {
+     "sigma_TB": 100.12,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.11,
+     "danh_gia": null,
+     "tap": [
+      "KORD",
+      "KATL",
+      "KDFW",
+      "EHAM",
+      "LFPG",
+      "KDEN",
+      "EDDF",
+      "KLAX",
+      "EGLL",
+      "LEMD"
+     ],
+     "f_RR": 99.65,
+     "can_tren_rieng": 130.94,
+     "ti_le_chung_nhan": 0.805
+    },
+    "Ngẫu nhiên": {
+     "sigma_TB": 61.43,
+     "sigma_SD": 14.6,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "PHOG",
+      "OMAD",
+      "LFKJ",
+      "KRMG",
+      "KBTM",
+      "CYYC",
+      "CYOW",
+      "KDEC",
+      "EPSY",
+      "EDNY"
+     ],
+     "f_RR": 51.94,
+     "can_tren_rieng": 372.33,
+     "ti_le_chung_nhan": 0.42
+    },
+    "CELF": {
+     "sigma_TB": 99.24,
+     "sigma_SD": 0.0,
+     "giay_TB": 72.94,
+     "danh_gia": 2697,
+     "tap": [
+      "KLAX",
+      "LFPG",
+      "EDDF",
+      "KATL",
+      "VHHH",
+      "LIRP",
+      "KORH",
+      "CYDQ",
+      "CYFC",
+      "CYGM"
+     ],
+     "f_RR": 98.07,
+     "can_tren_rieng": 124.97,
+     "ti_le_chung_nhan": 0.792
+    },
+    "CC-CELF": {
+     "sigma_TB": 105.53,
+     "sigma_SD": 0.0,
+     "giay_TB": 5.26,
+     "danh_gia": 124,
+     "tap": [
+      "KLAX",
+      "LFPG",
+      "EDDF",
+      "KATL",
+      "VHHH",
+      "YMML",
+      "SKBO",
+      "EHAM",
+      "VIDP",
+      "CYYC"
+     ],
+     "ung_vien": 40,
+     "f_RR": 103.9,
+     "can_tren_rieng": 123.76,
+     "ti_le_chung_nhan": 0.84
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma_TB": 104.65,
+     "sigma_SD": 2.2,
+     "giay_TB": 6.49,
+     "danh_gia": 160,
+     "tap": [
+      "KLAX",
+      "LFPG",
+      "EDDF",
+      "KATL",
+      "VHHH",
+      "EGKK",
+      "YMML",
+      "CYYC",
+      "KSFO",
+      "RJTT"
+     ],
+     "ung_vien": 65,
+     "f_RR": 103.53,
+     "can_tren_rieng": 123.88,
+     "ti_le_chung_nhan": 0.837
+    },
+    "RIS": {
+     "sigma_TB": 106.69,
+     "sigma_SD": 0.34,
+     "giay_TB": 0.36,
+     "danh_gia": 30000,
+     "tap": [
+      "KORD",
+      "LFPG",
+      "VHHH",
+      "EDDF",
+      "YSSY",
+      "LEBL",
+      "KMIA",
+      "RJTT",
+      "EIDW",
+      "NZAA"
+     ],
+     "f_RR": 105.67,
+     "can_tren_rieng": 125.43,
+     "ti_le_chung_nhan": 0.854
+    }
+   }
+  },
+  "VN mở rộng – IC": {
+   "n": 168,
+   "m": 339,
+   "can_tren_OPT": 39.08,
+   "methods": {
+    "Degree": {
+     "sigma_TB": 29.26,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "HAN",
+      "SGN",
+      "PQC",
+      "CXR",
+      "DAD",
+      "HPH",
+      "DLI",
+      "VCA",
+      "ICN",
+      "KUL"
+     ],
+     "f_RR": 29.05,
+     "can_tren_rieng": 39.85,
+     "ti_le_chung_nhan": 0.743
+    },
+    "SingleDiscount": {
+     "sigma_TB": 30.32,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "HAN",
+      "SGN",
+      "PQC",
+      "CXR",
+      "DAD",
+      "HPH",
+      "DLI",
+      "VDH",
+      "BMV",
+      "VCA"
+     ],
+     "f_RR": 29.95,
+     "can_tren_rieng": 40.75,
+     "ti_le_chung_nhan": 0.766
+    },
+    "PageRank": {
+     "sigma_TB": 28.4,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "SGN",
+      "HAN",
+      "DAD",
+      "PQC",
+      "CXR",
+      "ICN",
+      "HPH",
+      "VII",
+      "BKK",
+      "SIN"
+     ],
+     "f_RR": 28.28,
+     "can_tren_rieng": 39.08,
+     "ti_le_chung_nhan": 0.724
+    },
+    "Ngẫu nhiên": {
+     "sigma_TB": 35.05,
+     "sigma_SD": 0.32,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "SZX",
+      "TAE",
+      "NNG",
+      "KZN",
+      "DOH",
+      "ANC",
+      "ALA",
+      "FRA",
+      "CKG",
+      "BKK"
+     ],
+     "f_RR": 34.02,
+     "can_tren_rieng": 45.08,
+     "ti_le_chung_nhan": 0.871
+    },
+    "CELF": {
+     "sigma_TB": 36.39,
+     "sigma_SD": 0.0,
+     "giay_TB": 3.48,
+     "danh_gia": 415,
+     "tap": [
+      "SGN",
+      "AUH",
+      "GND",
+      "ORD",
+      "LED",
+      "EHU",
+      "SVX",
+      "CRK",
+      "TXN",
+      "CSX"
+     ],
+     "f_RR": 36.0,
+     "can_tren_rieng": 46.8,
+     "ti_le_chung_nhan": 0.921
+    },
+    "CC-CELF": {
+     "sigma_TB": 29.69,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.56,
+     "danh_gia": 46,
+     "tap": [
+      "SGN",
+      "KUL",
+      "TPE",
+      "CAN",
+      "DLI",
+      "HKG",
+      "VII",
+      "PQC",
+      "CXR",
+      "HPH"
+     ],
+     "ung_vien": 15,
+     "f_RR": 29.41,
+     "can_tren_rieng": 40.21,
+     "ti_le_chung_nhan": 0.753
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma_TB": 36.18,
+     "sigma_SD": 0.07,
+     "giay_TB": 1.03,
+     "danh_gia": 113,
+     "tap": [
+      "SGN",
+      "VNS",
+      "XIY",
+      "TSN",
+      "PKZ",
+      "NNG",
+      "IST",
+      "KWL",
+      "ASB",
+      "SYD"
+     ],
+     "ung_vien": 44,
+     "f_RR": 35.97,
+     "can_tren_rieng": 46.75,
+     "ti_le_chung_nhan": 0.92
+    },
+    "RIS": {
+     "sigma_TB": 36.32,
+     "sigma_SD": 0.04,
+     "giay_TB": 0.22,
+     "danh_gia": 20000,
+     "tap": [
+      "SGN",
+      "RMO",
+      "CPH",
+      "VNS",
+      "PRG",
+      "KOS",
+      "TXN",
+      "CSX",
+      "CGO",
+      "BAH"
+     ],
+     "f_RR": 35.88,
+     "can_tren_rieng": 46.69,
+     "ti_le_chung_nhan": 0.918
+    }
+   }
+  },
+  "Toàn cầu – LT": {
+   "n": 1395,
+   "m": 10456,
+   "can_tren_OPT": 1067.24,
+   "methods": {
+    "Degree": {
+     "sigma_TB": 797.25,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "KORD",
+      "EHAM",
+      "KDFW",
+      "KATL",
+      "LFPG",
+      "EDDF",
+      "LEBL",
+      "KJFK",
+      "KDEN",
+      "LEMD"
+     ],
+     "f_RR": 797.89,
+     "can_tren_rieng": 1121.25,
+     "ti_le_chung_nhan": 0.748
+    },
+    "SingleDiscount": {
+     "sigma_TB": 797.25,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "KORD",
+      "EHAM",
+      "KDFW",
+      "KATL",
+      "LFPG",
+      "EDDF",
+      "LEBL",
+      "KJFK",
+      "KDEN",
+      "LEMD"
+     ],
+     "f_RR": 797.89,
+     "can_tren_rieng": 1121.25,
+     "ti_le_chung_nhan": 0.748
+    },
+    "PageRank": {
+     "sigma_TB": 813.06,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.01,
+     "danh_gia": null,
+     "tap": [
+      "KORD",
+      "KATL",
+      "KDFW",
+      "EHAM",
+      "LFPG",
+      "KDEN",
+      "EDDF",
+      "KLAX",
+      "EGLL",
+      "LEMD"
+     ],
+     "f_RR": 816.49,
+     "can_tren_rieng": 1115.42,
+     "ti_le_chung_nhan": 0.765
+    },
+    "Ngẫu nhiên": {
+     "sigma_TB": 114.67,
+     "sigma_SD": 54.03,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "PHOG",
+      "OMAD",
+      "LFKJ",
+      "KRMG",
+      "KBTM",
+      "CYYC",
+      "CYOW",
+      "KDEC",
+      "EPSY",
+      "EDNY"
+     ],
+     "f_RR": 88.86,
+     "can_tren_rieng": 1603.06,
+     "ti_le_chung_nhan": 0.083
+    },
+    "CELF": {
+     "sigma_TB": 822.1,
+     "sigma_SD": 0.0,
+     "giay_TB": 86.74,
+     "danh_gia": 1536,
+     "tap": [
+      "KORD",
+      "EHAM",
+      "KDFW",
+      "LFPG",
+      "KATL",
+      "KLAX",
+      "YSSY",
+      "EGLL",
+      "EDDF",
+      "LEMD"
+     ],
+     "f_RR": 824.96,
+     "can_tren_rieng": 1090.38,
+     "ti_le_chung_nhan": 0.773
+    },
+    "CC-CELF": {
+     "sigma_TB": 822.1,
+     "sigma_SD": 0.0,
+     "giay_TB": 43.6,
+     "danh_gia": 115,
+     "tap": [
+      "KORD",
+      "EHAM",
+      "KDFW",
+      "LFPG",
+      "KATL",
+      "KLAX",
+      "YSSY",
+      "EGLL",
+      "EDDF",
+      "LEMD"
+     ],
+     "ung_vien": 40,
+     "f_RR": 824.96,
+     "can_tren_rieng": 1090.38,
+     "ti_le_chung_nhan": 0.773
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma_TB": 822.58,
+     "sigma_SD": 0.68,
+     "giay_TB": 50.44,
+     "danh_gia": 138,
+     "tap": [
+      "KORD",
+      "EHAM",
+      "KDFW",
+      "LFPG",
+      "KATL",
+      "KLAX",
+      "YSSY",
+      "EGLL",
+      "EDDF",
+      "LEMD"
+     ],
+     "ung_vien": 49,
+     "f_RR": 824.96,
+     "can_tren_rieng": 1090.38,
+     "ti_le_chung_nhan": 0.773
+    },
+    "RIS": {
+     "sigma_TB": 826.02,
+     "sigma_SD": 1.4,
+     "giay_TB": 2.75,
+     "danh_gia": 30000,
+     "tap": [
+      "KORD",
+      "EHAM",
+      "KATL",
+      "LFPG",
+      "KDFW",
+      "EGLL",
+      "VHHH",
+      "KLAX",
+      "EDDF",
+      "YSSY"
+     ],
+     "f_RR": 824.58,
+     "can_tren_rieng": 1067.24,
+     "ti_le_chung_nhan": 0.773
+    }
+   }
+  },
+  "LastFM – IC (WC)": {
+   "n": 7624,
+   "m": 27806,
+   "can_tren_OPT": 1040.8,
+   "methods": {
+    "Degree": {
+     "sigma_TB": 822.9,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "7237",
+      "3530",
+      "4785",
+      "524",
+      "3450",
+      "2510",
+      "3597",
+      "2854",
+      "6101",
+      "5127"
+     ],
+     "f_RR": 826.95,
+     "can_tren_rieng": 1263.68,
+     "ti_le_chung_nhan": 0.795
+    },
+    "SingleDiscount": {
+     "sigma_TB": 822.9,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.01,
+     "danh_gia": null,
+     "tap": [
+      "7237",
+      "3530",
+      "4785",
+      "524",
+      "3450",
+      "2510",
+      "3597",
+      "2854",
+      "6101",
+      "5127"
+     ],
+     "f_RR": 826.95,
+     "can_tren_rieng": 1263.68,
+     "ti_le_chung_nhan": 0.795
+    },
+    "PageRank": {
+     "sigma_TB": 872.81,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.04,
+     "danh_gia": null,
+     "tap": [
+      "4811",
+      "4785",
+      "3530",
+      "7237",
+      "3450",
+      "2854",
+      "2510",
+      "524",
+      "5127",
+      "6101"
+     ],
+     "f_RR": 866.47,
+     "can_tren_rieng": 1277.91,
+     "ti_le_chung_nhan": 0.832
+    },
+    "Ngẫu nhiên": {
+     "sigma_TB": 58.5,
+     "sigma_SD": 7.17,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "6477",
+      "6200",
+      "4851",
+      "3893",
+      "2055",
+      "312",
+      "125",
+      "2345",
+      "1336",
+      "573"
+     ],
+     "f_RR": 70.14,
+     "can_tren_rieng": 1040.8,
+     "ti_le_chung_nhan": 0.067
+    },
+    "CC-CELF": {
+     "sigma_TB": 870.22,
+     "sigma_SD": 0.0,
+     "giay_TB": 10.43,
+     "danh_gia": 159,
+     "tap": [
+      "4785",
+      "7237",
+      "3530",
+      "4811",
+      "2854",
+      "524",
+      "6101",
+      "3450",
+      "2510",
+      "5578"
+     ],
+     "ung_vien": 135,
+     "f_RR": 872.44,
+     "can_tren_rieng": 1280.58,
+     "ti_le_chung_nhan": 0.838
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma_TB": 870.17,
+     "sigma_SD": 6.07,
+     "giay_TB": 17.53,
+     "danh_gia": 165,
+     "tap": [
+      "4785",
+      "7237",
+      "3530",
+      "4811",
+      "2854",
+      "524",
+      "6101",
+      "3450",
+      "2510",
+      "5578"
+     ],
+     "ung_vien": 141,
+     "f_RR": 872.44,
+     "can_tren_rieng": 1280.58,
+     "ti_le_chung_nhan": 0.838
+    },
+    "RIS": {
+     "sigma_TB": 870.7,
+     "sigma_SD": 4.85,
+     "giay_TB": 0.59,
+     "danh_gia": 30000,
+     "tap": [
+      "7237",
+      "3530",
+      "4785",
+      "4811",
+      "524",
+      "2854",
+      "2510",
+      "6101",
+      "3450",
+      "5578"
+     ],
+     "f_RR": 872.44,
+     "can_tren_rieng": 1280.58,
+     "ti_le_chung_nhan": 0.838
+    }
+   }
+  },
+  "LastFM – LT": {
+   "n": 7624,
+   "m": 27806,
+   "can_tren_OPT": 1285.15,
+   "methods": {
+    "Degree": {
+     "sigma_TB": 1093.17,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "7237",
+      "3530",
+      "4785",
+      "524",
+      "3450",
+      "2510",
+      "3597",
+      "2854",
+      "6101",
+      "5127"
+     ],
+     "f_RR": 1092.27,
+     "can_tren_rieng": 1714.89,
+     "ti_le_chung_nhan": 0.85
+    },
+    "SingleDiscount": {
+     "sigma_TB": 1093.17,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.01,
+     "danh_gia": null,
+     "tap": [
+      "7237",
+      "3530",
+      "4785",
+      "524",
+      "3450",
+      "2510",
+      "3597",
+      "2854",
+      "6101",
+      "5127"
+     ],
+     "f_RR": 1092.27,
+     "can_tren_rieng": 1714.89,
+     "ti_le_chung_nhan": 0.85
+    },
+    "PageRank": {
+     "sigma_TB": 1116.78,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.04,
+     "danh_gia": null,
+     "tap": [
+      "4811",
+      "4785",
+      "3530",
+      "7237",
+      "3450",
+      "2854",
+      "2510",
+      "524",
+      "5127",
+      "6101"
+     ],
+     "f_RR": 1123.02,
+     "can_tren_rieng": 1735.1,
+     "ti_le_chung_nhan": 0.874
+    },
+    "Ngẫu nhiên": {
+     "sigma_TB": 71.55,
+     "sigma_SD": 8.2,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "6477",
+      "6200",
+      "4851",
+      "3893",
+      "2055",
+      "312",
+      "125",
+      "2345",
+      "1336",
+      "573"
+     ],
+     "f_RR": 85.13,
+     "can_tren_rieng": 1285.15,
+     "ti_le_chung_nhan": 0.066
+    },
+    "CC-CELF": {
+     "sigma_TB": 1120.12,
+     "sigma_SD": 0.0,
+     "giay_TB": 22.06,
+     "danh_gia": 157,
+     "tap": [
+      "7237",
+      "4785",
+      "3530",
+      "524",
+      "2510",
+      "3450",
+      "6101",
+      "4811",
+      "2854",
+      "3597"
+     ],
+     "ung_vien": 135,
+     "f_RR": 1123.4,
+     "can_tren_rieng": 1716.67,
+     "ti_le_chung_nhan": 0.874
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma_TB": 1123.41,
+     "sigma_SD": 2.33,
+     "giay_TB": 23.43,
+     "danh_gia": 164,
+     "tap": [
+      "7237",
+      "4785",
+      "3530",
+      "524",
+      "2510",
+      "3450",
+      "6101",
+      "4811",
+      "2854",
+      "3597"
+     ],
+     "ung_vien": 142,
+     "f_RR": 1123.4,
+     "can_tren_rieng": 1716.67,
+     "ti_le_chung_nhan": 0.874
+    },
+    "RIS": {
+     "sigma_TB": 1121.77,
+     "sigma_SD": 2.33,
+     "giay_TB": 2.18,
+     "danh_gia": 30000,
+     "tap": [
+      "7237",
+      "4785",
+      "3530",
+      "524",
+      "3450",
+      "2510",
+      "4811",
+      "2854",
+      "6101",
+      "3597"
+     ],
+     "f_RR": 1123.4,
+     "can_tren_rieng": 1716.67,
+     "ti_le_chung_nhan": 0.874
+    }
+   }
+  },
+  "Facebook – IC (WC)": {
+   "n": 22470,
+   "m": 170823,
+   "can_tren_OPT": 2071.36,
+   "methods": {
+    "Degree": {
+     "sigma_TB": 1121.55,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.02,
+     "danh_gia": null,
+     "tap": [
+      "16895",
+      "19743",
+      "21729",
+      "14497",
+      "1387",
+      "10379",
+      "19347",
+      "21120",
+      "2442",
+      "8139"
+     ],
+     "f_RR": 1148.97,
+     "can_tren_rieng": 2071.36,
+     "ti_le_chung_nhan": 0.555
+    },
+    "SingleDiscount": {
+     "sigma_TB": 1121.55,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.04,
+     "danh_gia": null,
+     "tap": [
+      "16895",
+      "19743",
+      "21729",
+      "14497",
+      "1387",
+      "10379",
+      "19347",
+      "21120",
+      "2442",
+      "8139"
+     ],
+     "f_RR": 1148.97,
+     "can_tren_rieng": 2071.36,
+     "ti_le_chung_nhan": 0.555
+    },
+    "PageRank": {
+     "sigma_TB": 1351.31,
+     "sigma_SD": 0.0,
+     "giay_TB": 0.26,
+     "danh_gia": null,
+     "tap": [
+      "701",
+      "16809",
+      "10440",
+      "19743",
+      "21729",
+      "11003",
+      "20415",
+      "16895",
+      "21120",
+      "14650"
+     ],
+     "f_RR": 1357.19,
+     "can_tren_rieng": 2102.07,
+     "ti_le_chung_nhan": 0.655
+    },
+    "Ngẫu nhiên": {
+     "sigma_TB": 96.66,
+     "sigma_SD": 39.53,
+     "giay_TB": 0.0,
+     "danh_gia": null,
+     "tap": [
+      "19105",
+      "18274",
+      "14307",
+      "11481",
+      "6060",
+      "920",
+      "371",
+      "6915",
+      "3938",
+      "1690"
+     ],
+     "f_RR": 65.91,
+     "can_tren_rieng": 2114.8,
+     "ti_le_chung_nhan": 0.032
+    },
+    "CC-CELF": {
+     "sigma_TB": 1368.94,
+     "sigma_SD": 0.0,
+     "giay_TB": 35.86,
+     "danh_gia": 342,
+     "tap": [
+      "16895",
+      "19743",
+      "701",
+      "21120",
+      "21729",
+      "14650",
+      "16809",
+      "14497",
+      "19347",
+      "16052"
+     ],
+     "ung_vien": 300,
+     "f_RR": 1383.78,
+     "can_tren_rieng": 2078.1,
+     "ti_le_chung_nhan": 0.668
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma_TB": 1392.83,
+     "sigma_SD": 16.11,
+     "giay_TB": 40.19,
+     "danh_gia": 368,
+     "tap": [
+      "16895",
+      "19743",
+      "701",
+      "21120",
+      "21729",
+      "14650",
+      "16809",
+      "11003",
+      "14497",
+      "20415"
+     ],
+     "ung_vien": 313,
+     "f_RR": 1412.61,
+     "can_tren_rieng": 2076.23,
+     "ti_le_chung_nhan": 0.682
+    },
+    "RIS": {
+     "sigma_TB": 1398.49,
+     "sigma_SD": 1.76,
+     "giay_TB": 0.85,
+     "danh_gia": 30000,
+     "tap": [
+      "19743",
+      "21120",
+      "14497",
+      "701",
+      "21729",
+      "20415",
+      "16809",
+      "19347",
+      "11003",
+      "13294"
+     ],
+     "f_RR": 1414.86,
+     "can_tren_rieng": 2074.36,
+     "ti_le_chung_nhan": 0.683
+    }
+   }
+  }
+ },
+ "kiem_tra_submodular": {
+  "50": {
+   "vi_pham_submodular_%": 17.5,
+   "vi_pham_don_dieu_%": 42.5,
+   "giay": 1.6
+  },
+  "200": {
+   "vi_pham_submodular_%": 7.5,
+   "vi_pham_don_dieu_%": 5.0,
+   "giay": 7.2
+  },
+  "1000": {
+   "vi_pham_submodular_%": 2.5,
+   "vi_pham_don_dieu_%": 2.5,
+   "giay": 33.4
+  },
+  "RR_20000": {
+   "vi_pham_submodular_%": 0.0,
+   "ghi_chu": "uoc luong RR la ham phu -> submodular dung theo dinh nghia"
+  }
+ },
+ "mo_rong": {
+  "1000": {
+   "CELF": 2.7,
+   "CC-CELF": 1.1,
+   "CC-CELF+ (đề xuất)": 1.1,
+   "RIS": 0.1
+  },
+  "2000": {
+   "CELF": 3.7,
+   "CC-CELF": 1.4,
+   "CC-CELF+ (đề xuất)": 1.7,
+   "RIS": 0.1
+  },
+  "5000": {
+   "CC-CELF": 4.2,
+   "CC-CELF+ (đề xuất)": 4.2,
+   "RIS": 0.1
+  },
+  "10000": {
+   "CC-CELF": 4.7,
+   "CC-CELF+ (đề xuất)": 5.0,
+   "RIS": 0.1
+  }
+ }
+}

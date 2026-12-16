@@ -1,0 +1,87 @@
+{
+ "setup": {
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "R_chon_IC": 200,
+  "R_danh_gia": 300,
+  "k_IC": 10,
+  "k_SEIR": 5
+ },
+ "mang": {
+  "Toàn cầu – IC": {
+   "Chỉ RR thí điểm (không CELF)": {
+    "sigma_TB": 99.32,
+    "sigma_sd": 1.45,
+    "giay_TB": 0.1,
+    "ung_vien": 10
+   },
+   "Chỉ cộng đồng (CC-CELF)": {
+    "sigma_TB": 104.4,
+    "sigma_sd": 1.01,
+    "giay_TB": 8.7,
+    "ung_vien": 40
+   },
+   "Chỉ RR thí điểm + CELF": {
+    "sigma_TB": 100.45,
+    "sigma_sd": 2.87,
+    "giay_TB": 5.0,
+    "ung_vien": 30
+   },
+   "CC-CELF+ (cộng đồng + RR)": {
+    "sigma_TB": 103.74,
+    "sigma_sd": 2.14,
+    "giay_TB": 11.0,
+    "ung_vien": 67
+   }
+  },
+  "VN mở rộng – IC": {
+   "Chỉ RR thí điểm (không CELF)": {
+    "sigma_TB": 36.24,
+    "sigma_sd": 0.2,
+    "giay_TB": 0.1,
+    "ung_vien": 10
+   },
+   "Chỉ cộng đồng (CC-CELF)": {
+    "sigma_TB": 29.6,
+    "sigma_sd": 0.15,
+    "giay_TB": 0.8,
+    "ung_vien": 15
+   },
+   "Chỉ RR thí điểm + CELF": {
+    "sigma_TB": 36.05,
+    "sigma_sd": 0.2,
+    "giay_TB": 1.4,
+    "ung_vien": 30
+   },
+   "CC-CELF+ (cộng đồng + RR)": {
+    "sigma_TB": 36.16,
+    "sigma_sd": 0.09,
+    "giay_TB": 1.9,
+    "ung_vien": 44
+   }
+  },
+  "Toàn cầu – SEIR": {
+   "Chỉ cộng đồng (CC-CELF)": {
+    "sigma_TB": 458.18,
+    "sigma_sd": 2.25,
+    "giay_TB": 73.7,
+    "ung_vien": 40
+   },
+   "Chỉ RR thí điểm + CELF": {
+    "sigma_TB": 129.19,
+    "sigma_sd": 2.91,
+    "giay_TB": 14.1,
+    "ung_vien": 15
+   },
+   "CC-CELF+ (cộng đồng + RR)": {
+    "sigma_TB": 458.18,
+    "sigma_sd": 2.25,
+    "giay_TB": 74.3,
+    "ung_vien": 54
+   }
+  }
+ }
+}

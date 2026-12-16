@@ -1,0 +1,2543 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-28">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="iata" type="string" />
+      <attribute id="1" title="city" type="string" />
+      <attribute id="2" title="country" type="string" />
+      <attribute id="3" title="community" type="long" />
+      <attribute id="4" title="degree" type="long" />
+      <attribute id="5" title="betweenness" type="double" />
+    </attributes>
+    <nodes>
+      <node id="ADD" label="ADD">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="775.98602" y="179.55780000000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="ADD" />
+          <attvalue for="1" value="Addis Ababa" />
+          <attvalue for="2" value="Ethiopia" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AKX" label="AKX">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1144.08288" y="1004.9623200000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="AKX" />
+          <attvalue for="1" value="Aktobe" />
+          <attvalue for="2" value="Kazakhstan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ALA" label="ALA">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="1540.85656" y="867.08534" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="ALA" />
+          <attvalue for="1" value="Almaty" />
+          <attvalue for="2" value="Kazakhstan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AMD" label="AMD">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="1452.69394" y="461.54400000000004" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="AMD" />
+          <attvalue for="1" value="Ahmedabad" />
+          <attvalue for="2" value="India" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AMM" label="AMM">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="719.863967896" y="634.452018738" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="AMM" />
+          <attvalue for="1" value="Amman" />
+          <attvalue for="2" value="Jordan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AMS" label="AMS">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="95.2778" y="1046.17202" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="AMS" />
+          <attvalue for="1" value="Amsterdam" />
+          <attvalue for="2" value="Netherlands" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ANC" label="ANC">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="-2999.85122" y="1223.58008" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="ANC" />
+          <attvalue for="1" value="Anchorage" />
+          <attvalue for="2" value="United States" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ASB" label="ASB">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1167.22" y="759.73602" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="ASB" />
+          <attvalue for="1" value="Ashgabat" />
+          <attvalue for="2" value="Turkmenistan" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AUH" label="AUH">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1092.9847399999999" y="488.81932" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="AUH" />
+          <attvalue for="1" value="Abu Dhabi" />
+          <attvalue for="2" value="United Arab Emirates" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BAH" label="BAH">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1012.7528" y="525.3459" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BAH" />
+          <attvalue for="1" value="Manama" />
+          <attvalue for="2" value="Bahrain" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BAX" label="BAX">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="1670.7940199999998" y="1067.2257" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BAX" />
+          <attvalue for="1" value="Barnaul" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BKI" label="BKI">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2320.98648" y="118.65486000000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BKI" />
+          <attvalue for="1" value="Kota Kinabalu" />
+          <attvalue for="2" value="Malaysia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BKK" label="BKK">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="11.46489717802608" />
+        <viz:position x="2014.94004" y="273.622" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BKK" />
+          <attvalue for="1" value="Bangkok" />
+          <attvalue for="2" value="Thailand" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BLR" label="BLR">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1554.12598" y="263.958" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BLR" />
+          <attvalue for="1" value="Bengaluru" />
+          <attvalue for="2" value="India" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BMV" label="BMV">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="11.46489717802608" />
+        <viz:position x="2162.4" y="253.366" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BMV" />
+          <attvalue for="1" value="Buôn Ma Thuột" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="0.00010821730033908086" />
+        </attvalues>
+      </node>
+      <node id="BNE" label="BNE">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="3062.340087890625" y="-547.683982849121" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BNE" />
+          <attvalue for="1" value="Brisbane" />
+          <attvalue for="2" value="Australia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BOM" label="BOM">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1457.3579399999999" y="381.77397999999994" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BOM" />
+          <attvalue for="1" value="Mumbai" />
+          <attvalue for="2" value="India" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BQS" label="BQS">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2548.3100400000003" y="1008.5344600000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BQS" />
+          <attvalue for="1" value="Blagoveschensk" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BSZ" label="BSZ">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1489.552" y="861.22596" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BSZ" />
+          <attvalue for="1" value="Bishkek" />
+          <attvalue for="2" value="Kyrgyzstan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BWN" label="BWN">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2298.56002" y="98.88400000000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="BWN" />
+          <attvalue for="1" value="Bandar Seri Begawan" />
+          <attvalue for="2" value="Brunei" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CAN" label="CAN">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="10.529468368271933" />
+        <viz:position x="2265.98008" y="467.84802" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CAN" />
+          <attvalue for="1" value="Guangzhou (Huadu)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CCU" label="CCU">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1768.953" y="453.08024" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CCU" />
+          <attvalue for="1" value="Kolkata" />
+          <attvalue for="2" value="India" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CDG" label="CDG">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="51.08234" y="980.1792" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CDG" />
+          <attvalue for="1" value="Paris (Roissy-en-France, Val-d'Oise)" />
+          <attvalue for="2" value="France" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CEB" label="CEB">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2479.5948000000003" y="206.18522" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CEB" />
+          <attvalue for="1" value="Cebu City/Lapu-Lapu City" />
+          <attvalue for="2" value="Philippines" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CGK" label="CGK">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2133.11996" y="-122.5114" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CGK" />
+          <attvalue for="1" value="Jakarta" />
+          <attvalue for="2" value="Indonesia" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CGO" label="CGO">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2276.9833" y="690.52994" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CGO" />
+          <attvalue for="1" value="Zhengzhou" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CIT" label="CIT">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1389.5128" y="847.30042" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CIT" />
+          <attvalue for="1" value="Shymkent" />
+          <attvalue for="2" value="Kazakhstan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CJJ" label="CJJ">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2550.00578" y="734.3112000000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CJJ" />
+          <attvalue for="1" value="Cheongju" />
+          <attvalue for="2" value="South Korea" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CJU" label="CJU">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2529.8509599999998" y="670.24116" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CJU" />
+          <attvalue for="1" value="Jeju City" />
+          <attvalue for="2" value="South Korea" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CKG" label="CKG">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2133.0379" y="594.24508" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CKG" />
+          <attvalue for="1" value="Chongqing" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CMB" label="CMB">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1597.6820373535156" y="143.61519813537598" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CMB" />
+          <attvalue for="1" value="Colombo" />
+          <attvalue for="2" value="Sri Lanka" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CNX" label="CNX">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1979.2520141599998" y="375.33599853600003" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CNX" />
+          <attvalue for="1" value="Chiang Mai" />
+          <attvalue for="2" value="Thailand" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CPH" label="CPH">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="253.12000274658" y="1112.35801696778" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CPH" />
+          <attvalue for="1" value="Copenhagen" />
+          <attvalue for="2" value="Denmark" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CRK" label="CRK">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2411.19996" y="303.72" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CRK" />
+          <attvalue for="1" value="Mabalacat" />
+          <attvalue for="2" value="Philippines" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CSX" label="CSX">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2264.40002" y="563.7839799999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CSX" />
+          <attvalue for="1" value="Changsha (Changsha)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CTU" label="CTU">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="10.529468368271933" />
+        <viz:position x="2078.91932" y="611.1651400000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CTU" />
+          <attvalue for="1" value="Chengdu (Shuangliu)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CXR" label="CXR">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="28.806349711366302" />
+        <viz:position x="2184.38" y="239.964" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CXR" />
+          <attvalue for="1" value="Nha Trang" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="37" />
+          <attvalue for="5" value="0.09057148832778295" />
+        </attvalues>
+      </node>
+      <node id="CZX" label="CZX">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2395.5092" y="638.4096999999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="CZX" />
+          <attvalue for="1" value="Changzhou" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DAC" label="DAC">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1807.95566" y="476.86694" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="DAC" />
+          <attvalue for="1" value="Dhaka" />
+          <attvalue for="2" value="Bangladesh" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DAD" label="DAD">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="25.873313640641868" />
+        <viz:position x="2163.98" y="320.87800000000004" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="DAD" />
+          <attvalue for="1" value="Đà Nẵng" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="30" />
+          <attvalue for="5" value="0.04413058824717434" />
+        </attvalues>
+      </node>
+      <node id="DEL" label="DEL">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="1541.9038" y="571.1126" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="DEL" />
+          <attvalue for="1" value="New Delhi" />
+          <attvalue for="2" value="India" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DIN" label="DIN">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2060.16" y="427.95000000000005" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="DIN" />
+          <attvalue for="1" value="Điện Biên" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DLI" label="DLI">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="13.134833828228624" />
+        <viz:position x="2167.34" y="235.012" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="DLI" />
+          <attvalue for="1" value="Đà Lạt" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="7" />
+          <attvalue for="5" value="0.00019479114061034554" />
+        </attvalues>
+      </node>
+      <node id="DOH" label="DOH">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1032.16112" y="505.46112" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="DOH" />
+          <attvalue for="1" value="Doha" />
+          <attvalue for="2" value="Qatar" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DPS" label="DPS">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2303.34246" y="-174.96818000000002" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="DPS" />
+          <attvalue for="1" value="Kuta, Badung" />
+          <attvalue for="2" value="Indonesia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DXB" label="DXB">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1107.41984" y="504.99580000000003" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="DXB" />
+          <attvalue for="1" value="Dubai" />
+          <attvalue for="2" value="United Arab Emirates" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DYG" label="DYG">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2208.85572" y="582.0949800000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="DYG" />
+          <attvalue for="1" value="Zhangjiajie (Yongding)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="EHU" label="EHU">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2300.7852" y="606.82356" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="EHU" />
+          <attvalue for="1" value="Ezhou" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ENH" label="ENH">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2189.7000199999998" y="606.40598" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="ENH" />
+          <attvalue for="1" value="Enshi (Enshi)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="FOC" label="FOC">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2393.45048" y="518.5850800000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="FOC" />
+          <attvalue for="1" value="Fuzhou (Changle)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="FRA" label="FRA">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="171.16700000000003" y="1000.5341199999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="FRA" />
+          <attvalue for="1" value="Frankfurt am Main" />
+          <attvalue for="2" value="Germany" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="FSZ" label="FSZ">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2763.81952" y="695.9004400000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="FSZ" />
+          <attvalue for="1" value="Makinohara / Shimada" />
+          <attvalue for="2" value="Japan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="FUK" label="FUK">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2609.0200805664062" y="671.7179870605469" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="FUK" />
+          <attvalue for="1" value="Fukuoka" />
+          <attvalue for="2" value="Japan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GND" label="GND">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="-1235.70604" y="240.07992000000002" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="GND" />
+          <attvalue for="1" value="Saint George's" />
+          <attvalue for="2" value="Grenada" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HAK" label="HAK">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2209.1800000000003" y="398.698" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="HAK" />
+          <attvalue for="1" value="Haikou (Meilan)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HAN" label="HAN">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="54.0" />
+        <viz:position x="2116.14" y="424.424" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="HAN" />
+          <attvalue for="1" value="Hà Nội" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="119" />
+          <attvalue for="5" value="0.540726552944286" />
+        </attvalues>
+      </node>
+      <node id="HGH" label="HGH">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2408.5773" y="604.7218" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="HGH" />
+          <attvalue for="1" value="Hangzhou" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HIJ" label="HIJ">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2658.38012" y="688.7220000000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="HIJ" />
+          <attvalue for="1" value="Hiroshima" />
+          <attvalue for="2" value="Japan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HKG" label="HKG">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="10.529468368271933" />
+        <viz:position x="2278.29724" y="446.2368" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="HKG" />
+          <attvalue for="1" value="Hong Kong" />
+          <attvalue for="2" value="Hong Kong" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HKT" label="HKT">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1966.3480000000002" y="162.26514000000003" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="HKT" />
+          <attvalue for="1" value="Phuket" />
+          <attvalue for="2" value="Thailand" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HNL" label="HNL">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="-3158.5134" y="426.36774" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="HNL" />
+          <attvalue for="1" value="Honolulu, Oahu" />
+          <attvalue for="2" value="United States" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HPH" label="HPH">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="17.845818965765726" />
+        <viz:position x="2134.486" y="416.34799999999996" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="HPH" />
+          <attvalue for="1" value="Hải Phòng" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="14" />
+          <attvalue for="5" value="0.016780240176820508" />
+        </attvalues>
+      </node>
+      <node id="HUI" label="HUI">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2154.082" y="328.012" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="HUI" />
+          <attvalue for="1" value="Huế" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HYD" label="HYD">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="1568.5971" y="344.62636000000003" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="HYD" />
+          <attvalue for="1" value="Hyderabad" />
+          <attvalue for="2" value="India" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ICN" label="ICN">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="12.327843932955128" />
+        <viz:position x="2529.01992" y="749.38202" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="ICN" />
+          <attvalue for="1" value="Seoul" />
+          <attvalue for="2" value="South Korea" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="IKT" label="IKT">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2087.91126" y="1045.33414" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="IKT" />
+          <attvalue for="1" value="Irkutsk" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="IST" label="IST">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="574.64272" y="825.49748" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="IST" />
+          <attvalue for="1" value="Istanbul" />
+          <attvalue for="2" value="Turkey" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="JHB" label="JHB">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2073.39996" y="32.8262" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="JHB" />
+          <attvalue for="1" value="Johor Bahru" />
+          <attvalue for="2" value="Malaysia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KCH" label="KCH">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2207.05718" y="29.747279999999996" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KCH" />
+          <attvalue for="1" value="Kuching" />
+          <attvalue for="2" value="Malaysia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KHH" label="KHH">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2406.99996" y="451.54202" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KHH" />
+          <attvalue for="1" value="Kaohsiung (Xiaogang)" />
+          <attvalue for="2" value="Taiwan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KHV" label="KHV">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2703.77176" y="970.5667599999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KHV" />
+          <attvalue for="1" value="Khabarovsk" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KIJ" label="KIJ">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2782.24378" y="759.08332" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KIJ" />
+          <attvalue for="1" value="Niigata" />
+          <attvalue for="2" value="Japan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KIX" label="KIX">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2704.88006" y="688.54598" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KIX" />
+          <attvalue for="1" value="Osaka" />
+          <attvalue for="2" value="Japan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KJA" label="KJA">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1849.71576" y="1123.51486" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KJA" />
+          <attvalue for="1" value="Krasnoyarsk" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KMG" label="KMG">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="10.529468368271933" />
+        <viz:position x="2058.73486" y="502.20626000000004" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KMG" />
+          <attvalue for="1" value="Kunming" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KOS" label="KOS">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2072.64134" y="211.41114000000002" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KOS" />
+          <attvalue for="1" value="Preah Sihanouk" />
+          <attvalue for="2" value="Cambodia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KSN" label="KSN">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1271.00602" y="1064.13804" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KSN" />
+          <attvalue for="1" value="Kostanay" />
+          <attvalue for="2" value="Kazakhstan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KTI" label="KTI">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="10.529468368271933" />
+        <viz:position x="2098.42544" y="227.19974000000002" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KTI" />
+          <attvalue for="1" value="Phnom Penh (Boeng Khyang)" />
+          <attvalue for="2" value="Cambodia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KTW" label="KTW">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="381.61409999999995" y="1009.5202999999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KTW" />
+          <attvalue for="1" value="Katowice" />
+          <attvalue for="2" value="Poland" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KUL" label="KUL">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="12.327843932955128" />
+        <viz:position x="2034.1999799999999" y="54.9116" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KUL" />
+          <attvalue for="1" value="Sepang" />
+          <attvalue for="2" value="Malaysia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="0.00028070911845531286" />
+        </attvalues>
+      </node>
+      <node id="KWE" label="KWE">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2136.0804" y="530.8361" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KWE" />
+          <attvalue for="1" value="Guiyang (Nanming)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KWL" label="KWL">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2200.79106" y="504.39656" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KWL" />
+          <attvalue for="1" value="Guilin (Lingui)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KZN" label="KZN">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="985.5740400000001" y="1112.12402" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="KZN" />
+          <attvalue for="1" value="Kazan" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LBU" label="LBU">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2304.96666" y="106.03334000000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="LBU" />
+          <attvalue for="1" value="Labuan" />
+          <attvalue for="2" value="Malaysia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LED" label="LED">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="605.25002" y="1196.00602" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="LED" />
+          <attvalue for="1" value="St. Petersburg" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LEJ" label="LEJ">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="244.65409999999997" y="1028.4131399999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="LEJ" />
+          <attvalue for="1" value="Schkeuditz" />
+          <attvalue for="2" value="Germany" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LHR" label="LHR">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="-9.19818" y="1029.41496" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="LHR" />
+          <attvalue for="1" value="London" />
+          <attvalue for="2" value="United Kingdom" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LHW" label="LHW">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2072.40006" y="730.30404" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="LHW" />
+          <attvalue for="1" value="Lanzhou (Yongdeng)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LJG" label="LJG">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2004.8988800000002" y="533.54966" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="LJG" />
+          <attvalue for="1" value="Lijiang" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LPQ" label="LPQ">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2043.34382" y="398.08546" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="LPQ" />
+          <attvalue for="1" value="Luang Phabang" />
+          <attvalue for="2" value="Laos" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LUX" label="LUX">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="124.24268" y="992.5369000000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="LUX" />
+          <attvalue for="1" value="Luxembourg" />
+          <attvalue for="2" value="Luxembourg" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MAA" label="MAA">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1603.3859200000002" y="259.8001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="MAA" />
+          <attvalue for="1" value="Chennai" />
+          <attvalue for="2" value="India" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MEL" label="MEL">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2896.75796" y="-753.41464" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="MEL" />
+          <attvalue for="1" value="Melbourne" />
+          <attvalue for="2" value="Australia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MFM" label="MFM">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="10.529468368271933" />
+        <viz:position x="2271.84006" y="442.99197999999996" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="MFM" />
+          <attvalue for="1" value="Nossa Senhora do Carmo" />
+          <attvalue for="2" value="Macau" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MNL" label="MNL">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2420.3999400000002" y="290.17199999999997" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="MNL" />
+          <attvalue for="1" value="Manila (Pasay)" />
+          <attvalue for="2" value="Philippines" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MSQ" label="MSQ">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="560.7992800000001" y="1077.7614199999998" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="MSQ" />
+          <attvalue for="1" value="Minsk" />
+          <attvalue for="2" value="Belarus" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MUC" label="MUC">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="235.72199999999998" y="967.07604" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="MUC" />
+          <attvalue for="1" value="Munich" />
+          <attvalue for="2" value="Germany" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MXP" label="MXP">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="174.5622" y="912.6120000000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="MXP" />
+          <attvalue for="1" value="Ferno (VA)" />
+          <attvalue for="2" value="Italy" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NGO" label="NGO">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2736.09986" y="697.16796" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="NGO" />
+          <attvalue for="1" value="Tokoname" />
+          <attvalue for="2" value="Japan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NKG" label="NKG">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2377.31898" y="634.70064" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="NKG" />
+          <attvalue for="1" value="Nanjing" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NMI" label="NMI">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1461.30506" y="379.69194000000005" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="NMI" />
+          <attvalue for="1" value="Navi Mumbai" />
+          <attvalue for="2" value="India" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NNG" label="NNG">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2163.63844" y="451.96142000000003" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="NNG" />
+          <attvalue for="1" value="Nanning (Jiangnan)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NOZ" label="NOZ">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="1737.54394" y="1076.22802" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="NOZ" />
+          <attvalue for="1" value="Novokuznetsk" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NQZ" label="NQZ">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1429.34188" y="1020.5407" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="NQZ" />
+          <attvalue for="1" value="Astana" />
+          <attvalue for="2" value="Kazakhstan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NRT" label="NRT">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2807.7742799999996" y="715.3716" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="NRT" />
+          <attvalue for="1" value="Narita" />
+          <attvalue for="2" value="Japan" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NVI" label="NVI">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1303.45316" y="802.3519799999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="NVI" />
+          <attvalue for="1" value="Navoi" />
+          <attvalue for="2" value="Uzbekistan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NYT" label="NYT">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1924.0199200000002" y="392.47002000000003" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="NYT" />
+          <attvalue for="1" value="Naypyitaw" />
+          <attvalue for="2" value="Myanmar" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ORD" label="ORD">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="-1758.096" y="839.572" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="ORD" />
+          <attvalue for="1" value="Chicago" />
+          <attvalue for="2" value="United States" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="OSL" label="OSL">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="222.008" y="1203.8780199999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="OSL" />
+          <attvalue for="1" value="Oslo (Gardermoen)" />
+          <attvalue for="2" value="Norway" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="OTP" label="OTP">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="522.0657" y="891.4358400000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="OTP" />
+          <attvalue for="1" value="Otopeni" />
+          <attvalue for="2" value="Romania" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="OVB" label="OVB">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1652.3735" y="1100.3951200000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="OVB" />
+          <attvalue for="1" value="Novosibirsk" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PBH" label="PBH">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1788.49198" y="548.064" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PBH" />
+          <attvalue for="1" value="Paro" />
+          <attvalue for="2" value="Bhutan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PEK" label="PEK">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2331.93404" y="801.54698" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PEK" />
+          <attvalue for="1" value="Beijing" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PEN" label="PEN">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2005.5237" y="105.92606" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PEN" />
+          <attvalue for="1" value="Penang" />
+          <attvalue for="2" value="Malaysia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PER" label="PER">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2319.340057373047" y="-638.8059997558594" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PER" />
+          <attvalue for="1" value="Perth" />
+          <attvalue for="2" value="Australia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PKX" label="PKX">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2328.27934" y="790.0257799999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PKX" />
+          <attvalue for="1" value="Beijing" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PKZ" label="PKZ">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2115.59742" y="302.67946" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PKZ" />
+          <attvalue for="1" value="Pakse" />
+          <attvalue for="2" value="Laos" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="POZ" label="POZ">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="336.46718" y="1048.4319600000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="POZ" />
+          <attvalue for="1" value="Poznań" />
+          <attvalue for="2" value="Poland" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PQC" label="PQC">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="32.26809398068619" />
+        <viz:position x="2079.87" y="203.39600000000002" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PQC" />
+          <attvalue for="1" value="Phú Quốc" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="46" />
+          <attvalue for="5" value="0.18038779791900053" />
+        </attvalues>
+      </node>
+      <node id="PRG" label="PRG">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="285.19822" y="1002.01748" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PRG" />
+          <attvalue for="1" value="Prague" />
+          <attvalue for="2" value="Czech Republic" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PUS" label="PUS">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="11.46489717802608" />
+        <viz:position x="2578.76008" y="703.5900200000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PUS" />
+          <attvalue for="1" value="Busan" />
+          <attvalue for="2" value="South Korea" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PVG" label="PVG">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2436.1000000000004" y="622.8679999999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PVG" />
+          <attvalue for="1" value="Shanghai (Pudong)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PXU" label="PXU">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2160.34" y="280.09000000000003" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="PXU" />
+          <attvalue for="1" value="Pleiku" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="RGN" label="RGN">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="1922.664031982" y="338.146018982" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="RGN" />
+          <attvalue for="1" value="Yangon" />
+          <attvalue for="2" value="Myanmar" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="RMO" label="RMO">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="578.63408" y="938.5548" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="RMO" />
+          <attvalue for="1" value="Chişinău" />
+          <attvalue for="2" value="Moldova" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="RMQ" label="RMQ">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2412.42004" y="485.29400000000004" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="RMQ" />
+          <attvalue for="1" value="Taichung (Qingshui)" />
+          <attvalue for="2" value="Taiwan" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="RMS" label="RMS">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="152.0056" y="988.73802" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="RMS" />
+          <attvalue for="1" value="Ramstein-Miesenbach" />
+          <attvalue for="2" value="Germany" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SAI" label="SAI">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2084.47662" y="267.39480000000003" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="SAI" />
+          <attvalue for="1" value="Siem Reap" />
+          <attvalue for="2" value="Cambodia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SFO" label="SFO">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="-2447.49642" y="752.3961199999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="SFO" />
+          <attvalue for="1" value="San Francisco" />
+          <attvalue for="2" value="United States" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SGN" label="SGN">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="49.314234915214726" />
+        <viz:position x="2133.04" y="216.37599999999998" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="SGN" />
+          <attvalue for="1" value="Hồ Chí Minh" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="101" />
+          <attvalue for="5" value="0.39003396222211617" />
+        </attvalues>
+      </node>
+      <node id="SIN" label="SIN">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="11.46489717802608" />
+        <viz:position x="2079.88006" y="27.0038" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="SIN" />
+          <attvalue for="1" value="Singapore" />
+          <attvalue for="2" value="Singapore" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SUB" label="SUB">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2255.74006" y="-147.5966" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="SUB" />
+          <attvalue for="1" value="Surabaya" />
+          <attvalue for="2" value="Indonesia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SVO" label="SVO">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="10.529468368271933" />
+        <viz:position x="747.73354" y="1119.54972" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="SVO" />
+          <attvalue for="1" value="Moscow" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SVX" label="SVX">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1216.0540008545" y="1134.8619842529201" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="SVX" />
+          <attvalue for="1" value="Yekaterinburg" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SYD" label="SYD">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="3023.54004" y="-678.92196" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="SYD" />
+          <attvalue for="1" value="Sydney (Mascot)" />
+          <attvalue for="2" value="Australia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SZX" label="SZX">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2276.06524" y="452.78948" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="SZX" />
+          <attvalue for="1" value="Shenzhen" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TAE" label="TAE">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2573.1397800000004" y="717.88788" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TAE" />
+          <attvalue for="1" value="Daegu" />
+          <attvalue for="2" value="South Korea" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TAO" label="TAO">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2401.76342" y="727.23906" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TAO" />
+          <attvalue for="1" value="Qingdao (Jiaozhou)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TAS" label="TAS">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1385.6239400000002" y="825.158" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TAS" />
+          <attvalue for="1" value="Tashkent" />
+          <attvalue for="2" value="Uzbekistan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TBB" label="TBB">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2186.6800000000003" y="260.992" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TBB" />
+          <attvalue for="1" value="Tuy Hòa" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TBS" label="TBS">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="899.094" y="833.38402" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TBS" />
+          <attvalue for="1" value="Tbilisi" />
+          <attvalue for="2" value="Georgia" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TEL" label="TEL">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2342.51998" y="112.57220000000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TEL" />
+          <attvalue for="1" value="Telupid" />
+          <attvalue for="2" value="Malaysia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="THD" label="THD">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2109.3559999999998" y="398.03400000000005" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="THD" />
+          <attvalue for="1" value="Thanh Hóa" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TLV" label="TLV">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="697.7339999999999" y="640.2279599999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TLV" />
+          <attvalue for="1" value="Tel Aviv" />
+          <attvalue for="2" value="Israel" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TNA" label="TNA">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2344.32006" y="737.1440200000001" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TNA" />
+          <attvalue for="1" value="Jinan (Licheng)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TNN" label="TNN">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2404.12002" y="459.00798000000003" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TNN" />
+          <attvalue for="1" value="Tainan (Rende)" />
+          <attvalue for="2" value="Taiwan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TPE" label="TPE">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="12.327843932955128" />
+        <viz:position x="2424.6600399999998" y="501.554" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TPE" />
+          <attvalue for="1" value="Taoyuan" />
+          <attvalue for="2" value="Taiwan" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="0.00026132474007807674" />
+        </attvalues>
+      </node>
+      <node id="TSN" label="TSN">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2346.92001342" y="782.48802185" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TSN" />
+          <attvalue for="1" value="Tianjin" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TXN" label="TXN">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2365.11994" y="594.66598" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="TXN" />
+          <attvalue for="1" value="Huangshan" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="UBN" label="UBN">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2136.39666" y="952.93832" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="UBN" />
+          <attvalue for="1" value="Ulaanbaatar (Sergelen)" />
+          <attvalue for="2" value="Mongolia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="UFA" label="UFA">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="1117.48802" y="1091.14998" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="UFA" />
+          <attvalue for="1" value="Ufa" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="UIH" label="UIH">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2180.84" y="279.1" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="UIH" />
+          <attvalue for="1" value="Quy Nhơn" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="VCA" label="VCA">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="13.134833828228624" />
+        <viz:position x="2114.188" y="201.66799999999998" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="VCA" />
+          <attvalue for="1" value="Cần Thơ" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="7" />
+          <attvalue for="5" value="0.0007319424677479651" />
+        </attvalues>
+      </node>
+      <node id="VCL" label="VCL">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="10.529468368271933" />
+        <viz:position x="2174.12" y="308.066" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="VCL" />
+          <attvalue for="1" value="Chu Lai" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="3.687404307850163e-05" />
+        </attvalues>
+      </node>
+      <node id="VCS" label="VCS">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2132.66" y="174.636" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="VCS" />
+          <attvalue for="1" value="Côn Đảo" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="VDH" label="VDH">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="11.46489717802608" />
+        <viz:position x="2131.812" y="350.3" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="VDH" />
+          <attvalue for="1" value="Đồng Hới" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="0.00015201954095251833" />
+        </attvalues>
+      </node>
+      <node id="VII" label="VII">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="10.529468368271933" />
+        <viz:position x="2113.42" y="374.752" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="VII" />
+          <attvalue for="1" value="Vinh" />
+          <attvalue for="2" value="Viet Nam" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="1.4428973378544116e-05" />
+        </attvalues>
+      </node>
+      <node id="VNS" label="VNS">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="1657.25098" y="509.04341999999997" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="VNS" />
+          <attvalue for="1" value="Varanasi" />
+          <attvalue for="2" value="India" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="VTE" label="VTE">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2051.3338400000002" y="359.70104" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="VTE" />
+          <attvalue for="1" value="Vientiane" />
+          <attvalue for="2" value="Laos" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="VVO" label="VVO">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="9.494327974608172" />
+        <viz:position x="2642.9631" y="867.92512" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="VVO" />
+          <attvalue for="1" value="Artyom" />
+          <attvalue for="2" value="Russia" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="WAW" label="WAW">
+        <viz:color r="27" g="175" b="122" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="419.342" y="1043.31398" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="WAW" />
+          <attvalue for="1" value="Warsaw" />
+          <attvalue for="2" value="Poland" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="WDS" label="WDS">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2218.12592" y="651.85778" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="WDS" />
+          <attvalue for="1" value="Shiyan (Maojian)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="WNZ" label="WNZ">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2417.0693" y="558.2114399999999" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="WNZ" />
+          <attvalue for="1" value="Wenzhou (Longwan)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="WSI" label="WSI">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="3014.2596200000003" y="-677.66922" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="WSI" />
+          <attvalue for="1" value="Sydney" />
+          <attvalue for="2" value="Australia" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="WUH" label="WUH">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2284.27446" y="615.49596" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="WUH" />
+          <attvalue for="1" value="Wuhan (Huangpi)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="XIY" label="XIY">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2175.2477" y="688.84414" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="XIY" />
+          <attvalue for="1" value="Xi'an" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="XMN" label="XMN">
+        <viz:color r="235" g="104" b="52" a="1.0" />
+        <viz:size value="8.307842582538099" />
+        <viz:position x="2362.54908" y="490.87778000000003" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="XMN" />
+          <attvalue for="1" value="Xiamen" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="YYA" label="YYA">
+        <viz:color r="42" g="120" b="214" a="1.0" />
+        <viz:size value="6.842116183011679" />
+        <viz:position x="2265.63148" y="586.23398" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="YYA" />
+          <attvalue for="1" value="Yueyang (Yueyanglou)" />
+          <attvalue for="2" value="China" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="ADD" target="HAN" id="0" weight="5" />
+      <edge source="AKX" target="PQC" id="1" weight="2" />
+      <edge source="ALA" target="CXR" id="2" weight="8" />
+      <edge source="ALA" target="HAN" id="3" weight="7" />
+      <edge source="ALA" target="PQC" id="4" weight="58" />
+      <edge source="AMD" target="HAN" id="5" weight="37" />
+      <edge source="AMD" target="PQC" id="6" weight="10" />
+      <edge source="AMD" target="SGN" id="7" weight="25" />
+      <edge source="AMM" target="HAN" id="8" weight="4" />
+      <edge source="AMS" target="HAN" id="9" weight="14" />
+      <edge source="ANC" target="HAN" id="10" weight="39" />
+      <edge source="ANC" target="SGN" id="11" weight="2" />
+      <edge source="ASB" target="HAN" id="12" weight="4" />
+      <edge source="ASB" target="SGN" id="13" weight="8" />
+      <edge source="AUH" target="HAN" id="14" weight="57" />
+      <edge source="BAH" target="HAN" id="15" weight="7" />
+      <edge source="BAX" target="CXR" id="16" weight="4" />
+      <edge source="BAX" target="HAN" id="17" weight="8" />
+      <edge source="BAX" target="PQC" id="18" weight="3" />
+      <edge source="BKI" target="DAD" id="19" weight="4" />
+      <edge source="BKI" target="SGN" id="20" weight="3" />
+      <edge source="BKK" target="CXR" id="21" weight="41" />
+      <edge source="BKK" target="DAD" id="22" weight="226" />
+      <edge source="BKK" target="HAN" id="23" weight="338" />
+      <edge source="BKK" target="PQC" id="24" weight="108" />
+      <edge source="BKK" target="SGN" id="25" weight="328" />
+      <edge source="BLR" target="HAN" id="26" weight="19" />
+      <edge source="BLR" target="SGN" id="27" weight="15" />
+      <edge source="BMV" target="DAD" id="28" weight="10" />
+      <edge source="BMV" target="HAN" id="29" weight="131" />
+      <edge source="BMV" target="HPH" id="30" weight="26" />
+      <edge source="BMV" target="SGN" id="31" weight="118" />
+      <edge source="BMV" target="VII" id="32" weight="26" />
+      <edge source="BNE" target="SGN" id="33" weight="19" />
+      <edge source="BOM" target="HAN" id="34" weight="78" />
+      <edge source="BOM" target="SGN" id="35" weight="28" />
+      <edge source="BQS" target="CXR" id="36" weight="5" />
+      <edge source="BQS" target="HAN" id="37" weight="9" />
+      <edge source="BQS" target="PQC" id="38" weight="3" />
+      <edge source="BSZ" target="PQC" id="39" weight="8" />
+      <edge source="BWN" target="SGN" id="40" weight="10" />
+      <edge source="CAN" target="CXR" id="41" weight="36" />
+      <edge source="CAN" target="HAN" id="42" weight="214" />
+      <edge source="CAN" target="HPH" id="43" weight="10" />
+      <edge source="CAN" target="SGN" id="44" weight="197" />
+      <edge source="CCU" target="HAN" id="45" weight="43" />
+      <edge source="CCU" target="SGN" id="46" weight="1" />
+      <edge source="CDG" target="HAN" id="47" weight="26" />
+      <edge source="CDG" target="SGN" id="48" weight="35" />
+      <edge source="CEB" target="HAN" id="49" weight="21" />
+      <edge source="CEB" target="SGN" id="50" weight="24" />
+      <edge source="CGK" target="HAN" id="51" weight="48" />
+      <edge source="CGK" target="SGN" id="52" weight="54" />
+      <edge source="CGO" target="HAN" id="53" weight="10" />
+      <edge source="CIT" target="PQC" id="54" weight="5" />
+      <edge source="CJJ" target="CXR" id="55" weight="40" />
+      <edge source="CJJ" target="DAD" id="56" weight="32" />
+      <edge source="CJU" target="DAD" id="57" weight="4" />
+      <edge source="CKG" target="HAN" id="58" weight="26" />
+      <edge source="CKG" target="SGN" id="59" weight="16" />
+      <edge source="CMB" target="SGN" id="60" weight="26" />
+      <edge source="CNX" target="HAN" id="61" weight="26" />
+      <edge source="CNX" target="SGN" id="62" weight="16" />
+      <edge source="CPH" target="SGN" id="63" weight="14" />
+      <edge source="CRK" target="HAN" id="64" weight="1" />
+      <edge source="CRK" target="SGN" id="65" weight="10" />
+      <edge source="CSX" target="HAN" id="66" weight="26" />
+      <edge source="CTU" target="CXR" id="67" weight="8" />
+      <edge source="CTU" target="HAN" id="68" weight="34" />
+      <edge source="CTU" target="PQC" id="69" weight="10" />
+      <edge source="CTU" target="SGN" id="70" weight="41" />
+      <edge source="CXR" target="CZX" id="71" weight="10" />
+      <edge source="CXR" target="DAD" id="72" weight="46" />
+      <edge source="CXR" target="DEL" id="73" weight="1" />
+      <edge source="CXR" target="HAN" id="74" weight="379" />
+      <edge source="CXR" target="HGH" id="75" weight="11" />
+      <edge source="CXR" target="HPH" id="76" weight="26" />
+      <edge source="CXR" target="ICN" id="77" weight="219" />
+      <edge source="CXR" target="IKT" id="78" weight="25" />
+      <edge source="CXR" target="KHV" id="79" weight="2" />
+      <edge source="CXR" target="KJA" id="80" weight="5" />
+      <edge source="CXR" target="KMG" id="81" weight="5" />
+      <edge source="CXR" target="KUL" id="82" weight="16" />
+      <edge source="CXR" target="KZN" id="83" weight="4" />
+      <edge source="CXR" target="LED" id="84" weight="1" />
+      <edge source="CXR" target="LHW" id="85" weight="2" />
+      <edge source="CXR" target="MFM" id="86" weight="10" />
+      <edge source="CXR" target="NOZ" id="87" weight="4" />
+      <edge source="CXR" target="OVB" id="88" weight="16" />
+      <edge source="CXR" target="PQC" id="89" weight="52" />
+      <edge source="CXR" target="PUS" id="90" weight="86" />
+      <edge source="CXR" target="SGN" id="91" weight="214" />
+      <edge source="CXR" target="SIN" id="92" weight="20" />
+      <edge source="CXR" target="SVO" id="93" weight="44" />
+      <edge source="CXR" target="SVX" id="94" weight="18" />
+      <edge source="CXR" target="TAE" id="95" weight="14" />
+      <edge source="CXR" target="TPE" id="96" weight="6" />
+      <edge source="CXR" target="TSN" id="97" weight="2" />
+      <edge source="CXR" target="UFA" id="98" weight="9" />
+      <edge source="CXR" target="VDH" id="99" weight="14" />
+      <edge source="CXR" target="VVO" id="100" weight="12" />
+      <edge source="DAC" target="HAN" id="101" weight="13" />
+      <edge source="DAD" target="DLI" id="102" weight="53" />
+      <edge source="DAD" target="HAN" id="103" weight="996" />
+      <edge source="DAD" target="HKG" id="104" weight="103" />
+      <edge source="DAD" target="HPH" id="105" weight="79" />
+      <edge source="DAD" target="ICN" id="106" weight="241" />
+      <edge source="DAD" target="KHH" id="107" weight="10" />
+      <edge source="DAD" target="KIX" id="108" weight="23" />
+      <edge source="DAD" target="KTI" id="109" weight="38" />
+      <edge source="DAD" target="KUL" id="110" weight="130" />
+      <edge source="DAD" target="MFM" id="111" weight="164" />
+      <edge source="DAD" target="MNL" id="112" weight="113" />
+      <edge source="DAD" target="NRT" id="113" weight="45" />
+      <edge source="DAD" target="PBH" id="114" weight="2" />
+      <edge source="DAD" target="PQC" id="115" weight="143" />
+      <edge source="DAD" target="PUS" id="116" weight="124" />
+      <edge source="DAD" target="RGN" id="117" weight="16" />
+      <edge source="DAD" target="SAI" id="118" weight="26" />
+      <edge source="DAD" target="SGN" id="119" weight="955" />
+      <edge source="DAD" target="SIN" id="120" weight="158" />
+      <edge source="DAD" target="TAE" id="121" weight="14" />
+      <edge source="DAD" target="TPE" id="122" weight="89" />
+      <edge source="DAD" target="VCA" id="123" weight="44" />
+      <edge source="DAD" target="VCL" id="124" weight="3" />
+      <edge source="DAD" target="TAS" id="125" weight="1" />
+      <edge source="DEL" target="HAN" id="126" weight="100" />
+      <edge source="DEL" target="SGN" id="127" weight="54" />
+      <edge source="DIN" target="HAN" id="128" weight="46" />
+      <edge source="DLI" target="HAN" id="129" weight="238" />
+      <edge source="DLI" target="HPH" id="130" weight="29" />
+      <edge source="DLI" target="KUL" id="131" weight="16" />
+      <edge source="DLI" target="SGN" id="132" weight="199" />
+      <edge source="DLI" target="VCA" id="133" weight="40" />
+      <edge source="DLI" target="VII" id="134" weight="27" />
+      <edge source="DOH" target="HAN" id="135" weight="89" />
+      <edge source="DOH" target="SGN" id="136" weight="56" />
+      <edge source="DPS" target="HAN" id="137" weight="15" />
+      <edge source="DPS" target="SGN" id="138" weight="56" />
+      <edge source="DXB" target="HAN" id="139" weight="71" />
+      <edge source="DXB" target="SGN" id="140" weight="55" />
+      <edge source="DYG" target="SGN" id="141" weight="6" />
+      <edge source="EHU" target="HAN" id="142" weight="17" />
+      <edge source="ENH" target="HAN" id="143" weight="6" />
+      <edge source="FOC" target="HAN" id="144" weight="18" />
+      <edge source="FRA" target="HAN" id="145" weight="31" />
+      <edge source="FRA" target="SGN" id="146" weight="28" />
+      <edge source="FSZ" target="HAN" id="147" weight="11" />
+      <edge source="FUK" target="HAN" id="148" weight="50" />
+      <edge source="FUK" target="SGN" id="149" weight="6" />
+      <edge source="GND" target="SGN" id="150" weight="1" />
+      <edge source="HAK" target="HAN" id="151" weight="13" />
+      <edge source="HAK" target="SGN" id="152" weight="12" />
+      <edge source="HAN" target="HGH" id="153" weight="35" />
+      <edge source="HAN" target="HIJ" id="154" weight="14" />
+      <edge source="HAN" target="HKG" id="155" weight="272" />
+      <edge source="HAN" target="HPH" id="156" weight="10" />
+      <edge source="HAN" target="HUI" id="157" weight="145" />
+      <edge source="HAN" target="HYD" id="158" weight="11" />
+      <edge source="HAN" target="ICN" id="159" weight="393" />
+      <edge source="HAN" target="IST" id="160" weight="49" />
+      <edge source="HAN" target="KHH" id="161" weight="54" />
+      <edge source="HAN" target="KHV" id="162" weight="6" />
+      <edge source="HAN" target="KIJ" id="163" weight="4" />
+      <edge source="HAN" target="KIX" id="164" weight="82" />
+      <edge source="HAN" target="KMG" id="165" weight="53" />
+      <edge source="HAN" target="KTI" id="166" weight="45" />
+      <edge source="HAN" target="KUL" id="167" weight="177" />
+      <edge source="HAN" target="KWE" id="168" weight="10" />
+      <edge source="HAN" target="KWL" id="169" weight="8" />
+      <edge source="HAN" target="LHR" id="170" weight="21" />
+      <edge source="HAN" target="LJG" id="171" weight="3" />
+      <edge source="HAN" target="LPQ" id="172" weight="44" />
+      <edge source="HAN" target="MEL" id="173" weight="13" />
+      <edge source="HAN" target="MFM" id="174" weight="52" />
+      <edge source="HAN" target="MNL" id="175" weight="122" />
+      <edge source="HAN" target="MUC" id="176" weight="19" />
+      <edge source="HAN" target="MXP" id="177" weight="17" />
+      <edge source="HAN" target="NGO" id="178" weight="54" />
+      <edge source="HAN" target="NKG" id="179" weight="54" />
+      <edge source="HAN" target="NNG" id="180" weight="8" />
+      <edge source="HAN" target="NOZ" id="181" weight="7" />
+      <edge source="HAN" target="NRT" id="182" weight="165" />
+      <edge source="HAN" target="ORD" id="183" weight="2" />
+      <edge source="HAN" target="PEK" id="184" weight="72" />
+      <edge source="HAN" target="PEN" id="185" weight="7" />
+      <edge source="HAN" target="PKX" id="186" weight="46" />
+      <edge source="HAN" target="PQC" id="187" weight="399" />
+      <edge source="HAN" target="PUS" id="188" weight="55" />
+      <edge source="HAN" target="PVG" id="189" weight="235" />
+      <edge source="HAN" target="PXU" id="190" weight="78" />
+      <edge source="HAN" target="RGN" id="191" weight="31" />
+      <edge source="HAN" target="RMQ" id="192" weight="16" />
+      <edge source="HAN" target="SAI" id="193" weight="56" />
+      <edge source="HAN" target="SGN" id="194" weight="1760" />
+      <edge source="HAN" target="SIN" id="195" weight="177" />
+      <edge source="HAN" target="SVO" id="196" weight="14" />
+      <edge source="HAN" target="SYD" id="197" weight="16" />
+      <edge source="HAN" target="SZX" id="198" weight="187" />
+      <edge source="HAN" target="TAO" id="199" weight="30" />
+      <edge source="HAN" target="TBB" id="200" weight="16" />
+      <edge source="HAN" target="TLV" id="201" weight="8" />
+      <edge source="HAN" target="TNA" id="202" weight="12" />
+      <edge source="HAN" target="TNN" id="203" weight="16" />
+      <edge source="HAN" target="TPE" id="204" weight="237" />
+      <edge source="HAN" target="TSN" id="205" weight="4" />
+      <edge source="HAN" target="TXN" id="206" weight="6" />
+      <edge source="HAN" target="UIH" id="207" weight="118" />
+      <edge source="HAN" target="VCA" id="208" weight="184" />
+      <edge source="HAN" target="VCL" id="209" weight="24" />
+      <edge source="HAN" target="VCS" id="210" weight="48" />
+      <edge source="HAN" target="VDH" id="211" weight="59" />
+      <edge source="HAN" target="VII" id="212" weight="105" />
+      <edge source="HAN" target="VNS" id="213" weight="4" />
+      <edge source="HAN" target="VTE" id="214" weight="52" />
+      <edge source="HAN" target="VVO" id="215" weight="10" />
+      <edge source="HAN" target="WDS" id="216" weight="2" />
+      <edge source="HAN" target="WUH" id="217" weight="12" />
+      <edge source="HAN" target="XIY" id="218" weight="10" />
+      <edge source="HAN" target="XMN" id="219" weight="26" />
+      <edge source="HAN" target="YYA" id="220" weight="6" />
+      <edge source="HAN" target="LEJ" id="221" weight="2" />
+      <edge source="HAN" target="LUX" id="222" weight="10" />
+      <edge source="HAN" target="MAA" id="223" weight="2" />
+      <edge source="HAN" target="NMI" id="224" weight="2" />
+      <edge source="HAN" target="NVI" id="225" weight="1" />
+      <edge source="HAN" target="NYT" id="226" weight="1" />
+      <edge source="HAN" target="OSL" id="227" weight="1" />
+      <edge source="HAN" target="RMS" id="228" weight="3" />
+      <edge source="HAN" target="TBS" id="229" weight="5" />
+      <edge source="HGH" target="SGN" id="230" weight="14" />
+      <edge source="HKG" target="PQC" id="231" weight="82" />
+      <edge source="HKG" target="SGN" id="232" weight="179" />
+      <edge source="HKT" target="SGN" id="233" weight="46" />
+      <edge source="HNL" target="SGN" id="234" weight="4" />
+      <edge source="HPH" target="ICN" id="235" weight="27" />
+      <edge source="HPH" target="LJG" id="236" weight="10" />
+      <edge source="HPH" target="MFM" id="237" weight="26" />
+      <edge source="HPH" target="NNG" id="238" weight="10" />
+      <edge source="HPH" target="PQC" id="239" weight="65" />
+      <edge source="HPH" target="SGN" id="240" weight="665" />
+      <edge source="HPH" target="VCA" id="241" weight="10" />
+      <edge source="HPH" target="TEL" id="242" weight="1" />
+      <edge source="HUI" target="SGN" id="243" weight="255" />
+      <edge source="HYD" target="PQC" id="244" weight="2" />
+      <edge source="HYD" target="SGN" id="245" weight="13" />
+      <edge source="ICN" target="PQC" id="246" weight="200" />
+      <edge source="ICN" target="SGN" id="247" weight="314" />
+      <edge source="IKT" target="PQC" id="248" weight="2" />
+      <edge source="IST" target="SGN" id="249" weight="39" />
+      <edge source="JHB" target="SGN" id="250" weight="42" />
+      <edge source="KCH" target="SGN" id="251" weight="3" />
+      <edge source="KHH" target="SGN" id="252" weight="58" />
+      <edge source="KHV" target="PQC" id="253" weight="3" />
+      <edge source="KIX" target="SGN" id="254" weight="52" />
+      <edge source="KJA" target="PQC" id="255" weight="5" />
+      <edge source="KMG" target="PQC" id="256" weight="6" />
+      <edge source="KMG" target="SGN" id="257" weight="34" />
+      <edge source="KOS" target="SGN" id="258" weight="24" />
+      <edge source="KSN" target="PQC" id="259" weight="2" />
+      <edge source="KTI" target="PQC" id="260" weight="20" />
+      <edge source="KTI" target="SGN" id="261" weight="117" />
+      <edge source="KTW" target="SGN" id="262" weight="4" />
+      <edge source="KUL" target="PQC" id="263" weight="77" />
+      <edge source="KUL" target="SGN" id="264" weight="277" />
+      <edge source="KWE" target="SGN" id="265" weight="6" />
+      <edge source="KZN" target="PQC" id="266" weight="5" />
+      <edge source="LBU" target="SGN" id="267" weight="2" />
+      <edge source="LHR" target="SGN" id="268" weight="13" />
+      <edge source="LJG" target="SGN" id="269" weight="10" />
+      <edge source="LUX" target="SGN" id="270" weight="3" />
+      <edge source="MEL" target="SGN" id="271" weight="58" />
+      <edge source="MNL" target="SGN" id="272" weight="132" />
+      <edge source="MSQ" target="PQC" id="273" weight="6" />
+      <edge source="MUC" target="SGN" id="274" weight="10" />
+      <edge source="NGO" target="SGN" id="275" weight="16" />
+      <edge source="NKG" target="SGN" id="276" weight="24" />
+      <edge source="NOZ" target="PQC" id="277" weight="2" />
+      <edge source="NQZ" target="PQC" id="278" weight="33" />
+      <edge source="NRT" target="SGN" id="279" weight="194" />
+      <edge source="OTP" target="PQC" id="280" weight="1" />
+      <edge source="OVB" target="PQC" id="281" weight="10" />
+      <edge source="PBH" target="SGN" id="282" weight="1" />
+      <edge source="PEK" target="SGN" id="283" weight="25" />
+      <edge source="PEN" target="SGN" id="284" weight="35" />
+      <edge source="PER" target="SGN" id="285" weight="31" />
+      <edge source="PKX" target="SGN" id="286" weight="35" />
+      <edge source="PKZ" target="SGN" id="287" weight="6" />
+      <edge source="POZ" target="PQC" id="288" weight="4" />
+      <edge source="PQC" target="PRG" id="289" weight="4" />
+      <edge source="PQC" target="PUS" id="290" weight="42" />
+      <edge source="PQC" target="PVG" id="291" weight="8" />
+      <edge source="PQC" target="SGN" id="292" weight="795" />
+      <edge source="PQC" target="SIN" id="293" weight="69" />
+      <edge source="PQC" target="SVO" id="294" weight="24" />
+      <edge source="PQC" target="SVX" id="295" weight="8" />
+      <edge source="PQC" target="TAS" id="296" weight="31" />
+      <edge source="PQC" target="TPE" id="297" weight="38" />
+      <edge source="PQC" target="UBN" id="298" weight="2" />
+      <edge source="PQC" target="UFA" id="299" weight="6" />
+      <edge source="PQC" target="VCA" id="300" weight="26" />
+      <edge source="PQC" target="VVO" id="301" weight="6" />
+      <edge source="PQC" target="WAW" id="302" weight="11" />
+      <edge source="PQC" target="XIY" id="303" weight="4" />
+      <edge source="PQC" target="RMO" id="304" weight="1" />
+      <edge source="PUS" target="SGN" id="305" weight="43" />
+      <edge source="PVG" target="SGN" id="306" weight="199" />
+      <edge source="PXU" target="SGN" id="307" weight="162" />
+      <edge source="RGN" target="SGN" id="308" weight="12" />
+      <edge source="RMQ" target="SGN" id="309" weight="41" />
+      <edge source="SAI" target="SGN" id="310" weight="140" />
+      <edge source="SFO" target="SGN" id="311" weight="19" />
+      <edge source="SGN" target="SIN" id="312" weight="318" />
+      <edge source="SGN" target="SVO" id="313" weight="6" />
+      <edge source="SGN" target="SYD" id="314" weight="53" />
+      <edge source="SGN" target="SZX" id="315" weight="128" />
+      <edge source="SGN" target="TAO" id="316" weight="30" />
+      <edge source="SGN" target="TBB" id="317" weight="29" />
+      <edge source="SGN" target="THD" id="318" weight="471" />
+      <edge source="SGN" target="TNA" id="319" weight="26" />
+      <edge source="SGN" target="TPE" id="320" weight="228" />
+      <edge source="SGN" target="TSN" id="321" weight="1" />
+      <edge source="SGN" target="TXN" id="322" weight="4" />
+      <edge source="SGN" target="UIH" id="323" weight="179" />
+      <edge source="SGN" target="VCA" id="324" weight="3" />
+      <edge source="SGN" target="VCL" id="325" weight="123" />
+      <edge source="SGN" target="VCS" id="326" weight="531" />
+      <edge source="SGN" target="VDH" id="327" weight="184" />
+      <edge source="SGN" target="VII" id="328" weight="924" />
+      <edge source="SGN" target="VTE" id="329" weight="26" />
+      <edge source="SGN" target="WAW" id="330" weight="4" />
+      <edge source="SGN" target="WNZ" id="331" weight="9" />
+      <edge source="SGN" target="WUH" id="332" weight="8" />
+      <edge source="SGN" target="XMN" id="333" weight="41" />
+      <edge source="SGN" target="SUB" id="334" weight="2" />
+      <edge source="SGN" target="WSI" id="335" weight="2" />
+      <edge source="TPE" target="VDH" id="336" weight="10" />
+      <edge source="VCA" target="VCS" id="337" weight="26" />
+      <edge source="VCL" target="VDH" id="338" weight="3" />
+    </edges>
+  </graph>
+</gexf>

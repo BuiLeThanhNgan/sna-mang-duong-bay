@@ -1,0 +1,855 @@
+{
+ "setup": {
+  "K": 10,
+  "R_chon": 200,
+  "R_danh_gia": 500,
+  "IC": "p_uv = 1 - exp(-beta * chuyen/ngay)",
+  "LT": "b_uv = w_uv / tong w vao v, nguong ~ U(0,1)",
+  "CC-CELF": "m = 5 nut bac trong so cao nhat moi cong dong Louvain"
+ },
+ "world_IC": {
+  "n": 1395,
+  "model": "IC",
+  "beta": 0.01,
+  "methods": {
+   "CELF": {
+    "set": [
+     "LAX",
+     "CDG",
+     "FRA",
+     "ATL",
+     "HKG",
+     "PSA",
+     "ORH",
+     "YDQ",
+     "YFC",
+     "YGM"
+    ],
+    "curve": [
+     71.86,
+     83.87,
+     88.35,
+     89.71,
+     93.08,
+     96.08,
+     96.25,
+     97.25,
+     98.24,
+     99.24
+    ],
+    "seconds": 77.1,
+    "evaluations": 2697
+   },
+   "CC-CELF (đề xuất)": {
+    "set": [
+     "LAX",
+     "CDG",
+     "FRA",
+     "ATL",
+     "HKG",
+     "MEL",
+     "BOG",
+     "AMS",
+     "DEL",
+     "EGYD"
+    ],
+    "curve": [
+     71.86,
+     83.87,
+     88.35,
+     89.71,
+     93.08,
+     96.57,
+     98.76,
+     101.81,
+     102.84,
+     103.84
+    ],
+    "seconds": 5.72,
+    "evaluations": 132
+   },
+   "RIS": {
+    "set": [
+     "ORD",
+     "CDG",
+     "HKG",
+     "FRA",
+     "SYD",
+     "BCN",
+     "MIA",
+     "HND",
+     "DUB",
+     "AKL"
+    ],
+    "curve": [
+     72.26,
+     82.53,
+     89.07,
+     91.92,
+     93.43,
+     96.7,
+     99.39,
+     102.98,
+     104.28,
+     106.23
+    ],
+    "seconds": 0.33,
+    "evaluations": 30000
+   },
+   "Degree": {
+    "set": [
+     "ORD",
+     "AMS",
+     "DFW",
+     "ATL",
+     "CDG",
+     "FRA",
+     "BCN",
+     "JFK",
+     "DEN",
+     "MAD"
+    ],
+    "curve": [
+     72.26,
+     82.16,
+     85.34,
+     88.21,
+     91.52,
+     94.0,
+     96.0,
+     97.03,
+     98.26,
+     100.35
+    ],
+    "seconds": 1.69,
+    "evaluations": null
+   },
+   "PageRank": {
+    "set": [
+     "ORD",
+     "ATL",
+     "DFW",
+     "AMS",
+     "CDG",
+     "DEN",
+     "FRA",
+     "LAX",
+     "LHR",
+     "MAD"
+    ],
+    "curve": [
+     72.26,
+     78.71,
+     84.08,
+     88.39,
+     90.91,
+     94.21,
+     95.97,
+     96.19,
+     97.85,
+     100.12
+    ],
+    "seconds": 1.69,
+    "evaluations": null
+   },
+   "Betweenness": {
+    "set": [
+     "ORD",
+     "DFW",
+     "AMS",
+     "CDG",
+     "IST",
+     "ATL",
+     "SFO",
+     "JFK",
+     "YYZ",
+     "ANC"
+    ],
+    "curve": [
+     72.26,
+     80.0,
+     87.56,
+     90.77,
+     92.83,
+     93.29,
+     96.61,
+     97.37,
+     98.34,
+     99.36
+    ],
+    "seconds": 1.69,
+    "evaluations": null
+   },
+   "Ngẫu nhiên": {
+    "set": "TB 5 tap",
+    "curve": [
+     10.0,
+     11.42,
+     12.5,
+     13.75,
+     14.62,
+     22.25,
+     25.69,
+     26.35,
+     31.95,
+     45.35
+    ],
+    "seconds": 0
+   }
+  },
+  "cc_candidates": 46,
+  "n_communities": 11
+ },
+ "world_LT": {
+  "n": 1395,
+  "model": "LT",
+  "beta": null,
+  "methods": {
+   "CELF": {
+    "set": [
+     "ORD",
+     "AMS",
+     "DFW",
+     "CDG",
+     "ATL",
+     "LAX",
+     "SYD",
+     "LHR",
+     "FRA",
+     "MAD"
+    ],
+    "curve": [
+     228.21,
+     360.66,
+     469.13,
+     554.48,
+     617.72,
+     670.63,
+     712.15,
+     754.59,
+     793.32,
+     822.1
+    ],
+    "seconds": 92.33,
+    "evaluations": 1536
+   },
+   "CC-CELF (đề xuất)": {
+    "set": [
+     "ORD",
+     "AMS",
+     "DFW",
+     "CDG",
+     "ATL",
+     "LAX",
+     "SYD",
+     "LHR",
+     "FRA",
+     "MAD"
+    ],
+    "curve": [
+     228.21,
+     360.66,
+     469.13,
+     554.48,
+     617.72,
+     670.63,
+     712.15,
+     754.59,
+     793.32,
+     822.1
+    ],
+    "seconds": 43.22,
+    "evaluations": 121
+   },
+   "RIS": {
+    "set": [
+     "ORD",
+     "AMS",
+     "ATL",
+     "CDG",
+     "DFW",
+     "LHR",
+     "HKG",
+     "LAX",
+     "FRA",
+     "SYD"
+    ],
+    "curve": [
+     228.21,
+     360.66,
+     466.82,
+     553.56,
+     617.72,
+     674.5,
+     718.28,
+     755.6,
+     790.91,
+     824.75
+    ],
+    "seconds": 2.7,
+    "evaluations": 30000
+   },
+   "Degree": {
+    "set": [
+     "ORD",
+     "AMS",
+     "DFW",
+     "ATL",
+     "CDG",
+     "FRA",
+     "BCN",
+     "JFK",
+     "DEN",
+     "MAD"
+    ],
+    "curve": [
+     228.21,
+     360.66,
+     469.13,
+     541.75,
+     617.72,
+     670.41,
+     707.41,
+     737.14,
+     773.06,
+     797.25
+    ],
+    "seconds": 1.73,
+    "evaluations": null
+   },
+   "PageRank": {
+    "set": [
+     "ORD",
+     "ATL",
+     "DFW",
+     "AMS",
+     "CDG",
+     "DEN",
+     "FRA",
+     "LAX",
+     "LHR",
+     "MAD"
+    ],
+    "curve": [
+     228.21,
+     341.15,
+     423.7,
+     541.75,
+     617.72,
+     663.67,
+     716.8,
+     750.54,
+     785.7,
+     813.06
+    ],
+    "seconds": 1.73,
+    "evaluations": null
+   },
+   "Betweenness": {
+    "set": [
+     "ORD",
+     "DFW",
+     "AMS",
+     "CDG",
+     "IST",
+     "ATL",
+     "SFO",
+     "JFK",
+     "YYZ",
+     "ANC"
+    ],
+    "curve": [
+     228.21,
+     340.48,
+     469.13,
+     554.48,
+     594.05,
+     656.89,
+     700.3,
+     726.11,
+     757.33,
+     776.49
+    ],
+    "seconds": 1.73,
+    "evaluations": null
+   },
+   "Ngẫu nhiên": {
+    "set": "TB 5 tap",
+    "curve": [
+     14.15,
+     16.13,
+     17.94,
+     19.0,
+     21.18,
+     32.52,
+     37.46,
+     38.86,
+     45.55,
+     77.8
+    ],
+    "seconds": 0
+   }
+  },
+  "cc_candidates": 46,
+  "n_communities": 11
+ },
+ "vn_IC": {
+  "n": 168,
+  "model": "IC",
+  "beta": 0.05,
+  "methods": {
+   "CELF": {
+    "set": [
+     "SGN",
+     "AUH",
+     "GND",
+     "ORD",
+     "LED",
+     "EHU",
+     "SVX",
+     "CRK",
+     "TXN",
+     "CSX"
+    ],
+    "curve": [
+     27.54,
+     28.65,
+     29.65,
+     30.64,
+     31.64,
+     32.58,
+     33.51,
+     34.13,
+     35.12,
+     36.39
+    ],
+    "seconds": 3.69,
+    "evaluations": 415
+   },
+   "CC-CELF (đề xuất)": {
+    "set": [
+     "SGN",
+     "KUL",
+     "TPE",
+     "CAN",
+     "DLI",
+     "HKG",
+     "VII",
+     "PQC",
+     "CXR",
+     "HPH"
+    ],
+    "curve": [
+     27.54,
+     27.71,
+     28.05,
+     28.72,
+     28.88,
+     29.14,
+     29.39,
+     29.49,
+     29.66,
+     29.69
+    ],
+    "seconds": 0.61,
+    "evaluations": 46
+   },
+   "RIS": {
+    "set": [
+     "SGN",
+     "RMO",
+     "CPH",
+     "VNS",
+     "PRG",
+     "KOS",
+     "TXN",
+     "CSX",
+     "CGO",
+     "BAH"
+    ],
+    "curve": [
+     27.54,
+     28.44,
+     29.44,
+     30.5,
+     31.76,
+     32.67,
+     33.45,
+     34.42,
+     35.51,
+     36.37
+    ],
+    "seconds": 0.28,
+    "evaluations": 20000
+   },
+   "Degree": {
+    "set": [
+     "HAN",
+     "SGN",
+     "PQC",
+     "CXR",
+     "DAD",
+     "HPH",
+     "DLI",
+     "VCA",
+     "ICN",
+     "KUL"
+    ],
+    "curve": [
+     27.76,
+     27.51,
+     27.65,
+     27.82,
+     27.98,
+     28.11,
+     28.41,
+     28.71,
+     28.92,
+     29.26
+    ],
+    "seconds": 0.03,
+    "evaluations": null
+   },
+   "PageRank": {
+    "set": [
+     "SGN",
+     "HAN",
+     "DAD",
+     "PQC",
+     "CXR",
+     "ICN",
+     "HPH",
+     "VII",
+     "BKK",
+     "SIN"
+    ],
+    "curve": [
+     27.54,
+     27.52,
+     27.59,
+     27.6,
+     27.53,
+     27.92,
+     27.97,
+     28.23,
+     28.07,
+     28.4
+    ],
+    "seconds": 0.03,
+    "evaluations": null
+   },
+   "Betweenness": {
+    "set": [
+     "HAN",
+     "SGN",
+     "PQC",
+     "CXR",
+     "DAD",
+     "HPH",
+     "VCA",
+     "KUL",
+     "TPE",
+     "DLI"
+    ],
+    "curve": [
+     27.76,
+     27.51,
+     27.65,
+     27.82,
+     27.98,
+     28.11,
+     28.85,
+     28.92,
+     29.28,
+     29.6
+    ],
+    "seconds": 0.03,
+    "evaluations": null
+   },
+   "Ngẫu nhiên": {
+    "set": "TB 5 tap",
+    "curve": [
+     4.15,
+     7.98,
+     9.65,
+     12.05,
+     17.53,
+     22.91,
+     24.48,
+     27.28,
+     30.82,
+     34.88
+    ],
+    "seconds": 0
+   }
+  },
+  "cc_candidates": 15,
+  "n_communities": 3
+ },
+ "vn_LT": {
+  "n": 168,
+  "model": "LT",
+  "beta": null,
+  "methods": {
+   "CELF": {
+    "set": [
+     "SGN",
+     "HAN",
+     "PQC",
+     "CXR",
+     "TEL",
+     "TBS",
+     "LUX",
+     "DAC",
+     "BAH",
+     "AMM"
+    ],
+    "curve": [
+     107.86,
+     140.31,
+     143.84,
+     145.99,
+     146.99,
+     147.99,
+     148.99,
+     149.99,
+     150.99,
+     151.99
+    ],
+    "seconds": 4.64,
+    "evaluations": 294
+   },
+   "CC-CELF (đề xuất)": {
+    "set": [
+     "SGN",
+     "HAN",
+     "PQC",
+     "CXR",
+     "DAD",
+     "HPH",
+     "VII",
+     "DLI",
+     "HKG",
+     "TPE"
+    ],
+    "curve": [
+     107.86,
+     140.31,
+     143.84,
+     145.99,
+     146.9,
+     146.97,
+     146.97,
+     146.99,
+     146.99,
+     146.99
+    ],
+    "seconds": 1.28,
+    "evaluations": 48
+   },
+   "RIS": {
+    "set": [
+     "SGN",
+     "HAN",
+     "PQC",
+     "CXR",
+     "OSL",
+     "MAA",
+     "SUB",
+     "ADD",
+     "NYT",
+     "KCH"
+    ],
+    "curve": [
+     107.86,
+     140.31,
+     143.84,
+     145.99,
+     146.99,
+     147.99,
+     148.99,
+     149.99,
+     150.99,
+     151.99
+    ],
+    "seconds": 0.76,
+    "evaluations": 20000
+   },
+   "Degree": {
+    "set": [
+     "HAN",
+     "SGN",
+     "PQC",
+     "CXR",
+     "DAD",
+     "HPH",
+     "DLI",
+     "VCA",
+     "ICN",
+     "KUL"
+    ],
+    "curve": [
+     99.23,
+     140.31,
+     143.84,
+     145.99,
+     146.9,
+     146.97,
+     146.98,
+     146.99,
+     146.99,
+     146.99
+    ],
+    "seconds": 0.03,
+    "evaluations": null
+   },
+   "PageRank": {
+    "set": [
+     "SGN",
+     "HAN",
+     "DAD",
+     "PQC",
+     "CXR",
+     "ICN",
+     "HPH",
+     "VII",
+     "BKK",
+     "SIN"
+    ],
+    "curve": [
+     107.86,
+     140.31,
+     142.17,
+     145.08,
+     146.9,
+     146.91,
+     146.97,
+     146.97,
+     146.97,
+     146.97
+    ],
+    "seconds": 0.03,
+    "evaluations": null
+   },
+   "Betweenness": {
+    "set": [
+     "HAN",
+     "SGN",
+     "PQC",
+     "CXR",
+     "DAD",
+     "HPH",
+     "VCA",
+     "KUL",
+     "TPE",
+     "DLI"
+    ],
+    "curve": [
+     99.23,
+     140.31,
+     143.84,
+     145.99,
+     146.9,
+     146.97,
+     146.99,
+     146.99,
+     146.99,
+     146.99
+    ],
+    "seconds": 0.03,
+    "evaluations": null
+   },
+   "Ngẫu nhiên": {
+    "set": "TB 5 tap",
+    "curve": [
+     1.67,
+     3.69,
+     4.81,
+     6.38,
+     10.83,
+     15.93,
+     17.63,
+     19.71,
+     21.6,
+     28.15
+    ],
+    "seconds": 0
+   }
+  },
+  "cc_candidates": 15,
+  "n_communities": 3
+ },
+ "sensitivity_world_IC": {
+  "beta": {
+   "0.005": {
+    "RIS": {
+     "sigma": 44.89,
+     "seconds": 0.23
+    },
+    "CC-CELF (đề xuất)": {
+     "sigma": 45.81,
+     "seconds": 1.96
+    },
+    "Degree": {
+     "sigma": 45.55,
+     "seconds": 1.96
+    }
+   },
+   "0.01": {
+    "RIS": {
+     "sigma": 106.23,
+     "seconds": 0.55
+    },
+    "CC-CELF (đề xuất)": {
+     "sigma": 103.84,
+     "seconds": 5.69
+    },
+    "Degree": {
+     "sigma": 100.35,
+     "seconds": 1.84
+    }
+   },
+   "0.02": {
+    "RIS": {
+     "sigma": 208.07,
+     "seconds": 2.15
+    },
+    "CC-CELF (đề xuất)": {
+     "sigma": 206.03,
+     "seconds": 13.13
+    },
+    "Degree": {
+     "sigma": 196.73,
+     "seconds": 1.74
+    }
+   }
+  },
+  "m": {
+   "1": {
+    "candidates": 10,
+    "sigma": 101.76,
+    "seconds": 1.48
+   },
+   "3": {
+    "candidates": 30,
+    "sigma": 101.99,
+    "seconds": 3.09
+   },
+   "5": {
+    "candidates": 46,
+    "sigma": 103.84,
+    "seconds": 5.63
+   },
+   "10": {
+    "candidates": 84,
+    "sigma": 104.12,
+    "seconds": 8.12
+   },
+   "20": {
+    "candidates": 154,
+    "sigma": 104.44,
+    "seconds": 11.43
+   }
+  }
+ }
+}

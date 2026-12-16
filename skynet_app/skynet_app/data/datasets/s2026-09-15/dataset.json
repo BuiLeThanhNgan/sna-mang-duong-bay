@@ -1,0 +1,39 @@
+{
+ "key": "s2026-09-15",
+ "label": "Tháng 9 · mùa thu (15/09/2026)",
+ "short": "T9 · Thu",
+ "group": "Theo tháng (toàn cầu, 1 ngày)",
+ "order": 18,
+ "source": "OpenSky Network",
+ "scope": "world",
+ "season": "Thu",
+ "date": "2026-09-15",
+ "featured": [
+  "ORD",
+  "AMS"
+ ],
+ "days": 1,
+ "period_text": "15/09/2026",
+ "desc": "Một ngày đại diện mùa thu (2026-09-15): /flights/all 12 khung 2 giờ + 20 hub.",
+ "community_names": {
+  "0": "Châu Âu · AMS/FRA",
+  "1": "Mỹ · ORD/ATL",
+  "2": "Châu Á · DXB/ICN",
+  "3": "Mỹ · DEN/LAX",
+  "4": "Châu Đại Dương · SYD/AKL",
+  "5": "Châu Âu · ARN/OSL",
+  "6": "Canada · YVR/YYC",
+  "7": "Hy Lạp · ATH/TLV",
+  "8": "Mỹ · DAB/MLB",
+  "9": "Brazil · GRU/GIG",
+  "10": "Colombia · BOG/AUA",
+  "11": "Tây Ban Nha · TFN/SJU",
+  "12": "Mỹ · HNL/OGG",
+  "13": "Đức · IGS/ETHB",
+  "14": "Mỹ · DAA/WRI",
+  "15": "Argentina · AEP/COR",
+  "16": "Mỹ · PAE/TTD",
+  "17": "Châu Âu · GRQ/EBJ",
+  "18": "Mỹ · MWA/MDH"
+ }
+}

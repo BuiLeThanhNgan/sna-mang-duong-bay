@@ -1,0 +1,69 @@
+{
+ "nguon": "Wikipedia – List of the busiest airports in Vietnam (2025; TBB 2024)",
+ "ngay_ACV": 13,
+ "khong_co_trong_mang": [
+  "VDO",
+  "CAH",
+  "VKG"
+ ],
+ "san_bay": {
+  "SGN": {
+   "chuyen_ngay": 913.4,
+   "khach_nam": 42139459,
+   "nam": 2025,
+   "khach_moi_chuyen": 126
+  },
+  "HAN": {
+   "chuyen_ngay": 726.1,
+   "khach_nam": 33000000,
+   "nam": 2025,
+   "khach_moi_chuyen": 125
+  },
+  "DAD": {
+   "chuyen_ngay": 299.4,
+   "khach_nam": 15100000,
+   "nam": 2025,
+   "khach_moi_chuyen": 138
+  },
+  "CXR": {
+   "chuyen_ngay": 108.8,
+   "khach_nam": 7300000,
+   "nam": 2025,
+   "khach_moi_chuyen": 184
+  },
+  "PQC": {
+   "chuyen_ngay": 184.7,
+   "khach_nam": 6000000,
+   "nam": 2025,
+   "khach_moi_chuyen": 89
+  },
+  "HPH": {
+   "chuyen_ngay": 76.5,
+   "khach_nam": 2441523,
+   "nam": 2025,
+   "khach_moi_chuyen": 87
+  },
+  "VCA": {
+   "chuyen_ngay": 25.6,
+   "khach_nam": 1140000,
+   "nam": 2025,
+   "khach_moi_chuyen": 122
+  },
+  "VCS": {
+   "chuyen_ngay": 46.5,
+   "khach_nam": 676125,
+   "nam": 2025,
+   "khach_moi_chuyen": 40
+  },
+  "TBB": {
+   "chuyen_ngay": 3.5,
+   "khach_nam": 432219,
+   "nam": 2024,
+   "khach_moi_chuyen": 342
+  }
+ },
+ "spearman": 0.967,
+ "R2": 0.991,
+ "R2_log": 0.888,
+ "khach_moi_chuyen_trung_vi": 125
+}

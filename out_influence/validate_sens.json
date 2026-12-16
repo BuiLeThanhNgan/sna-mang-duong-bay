@@ -1,0 +1,111 @@
+{
+ "setup": {
+  "nguon": [
+   "ORD",
+   "LHR"
+  ],
+  "T": 150,
+  "R": 150
+ },
+ "luoi": [
+  {
+   "R0": 2.5,
+   "ghe": 150,
+   "p_toi_VN": 1.0,
+   "ngay_dau_VN_TB": 22.3,
+   "cua_ngo_HAN_SGN": 0.918,
+   "tre_quoc_te_du_lich": 5.1,
+   "tre_noi_dia": 13.7,
+   "spearman_thu_tu_so_voi_goc": 1.0,
+   "so_SB_VN_co_o_dich": 19.0
+  },
+  {
+   "R0": 1.5,
+   "ghe": 150,
+   "p_toi_VN": 1.0,
+   "ngay_dau_VN_TB": 29.1,
+   "cua_ngo_HAN_SGN": 0.93,
+   "tre_quoc_te_du_lich": 7.4,
+   "tre_noi_dia": 19.6,
+   "spearman_thu_tu_so_voi_goc": 1.0,
+   "so_SB_VN_co_o_dich": 19.0
+  },
+  {
+   "R0": 3.5,
+   "ghe": 150,
+   "p_toi_VN": 1.0,
+   "ngay_dau_VN_TB": 19.2,
+   "cua_ngo_HAN_SGN": 0.938,
+   "tre_quoc_te_du_lich": 4.4,
+   "tre_noi_dia": 11.3,
+   "spearman_thu_tu_so_voi_goc": 0.998,
+   "so_SB_VN_co_o_dich": 19.0
+  },
+  {
+   "R0": 2.5,
+   "ghe": 100,
+   "p_toi_VN": 1.0,
+   "ngay_dau_VN_TB": 26.1,
+   "cua_ngo_HAN_SGN": 0.882,
+   "tre_quoc_te_du_lich": 6.3,
+   "tre_noi_dia": 16.2,
+   "spearman_thu_tu_so_voi_goc": 0.993,
+   "so_SB_VN_co_o_dich": 19.0
+  },
+  {
+   "R0": 1.5,
+   "ghe": 100,
+   "p_toi_VN": 1.0,
+   "ngay_dau_VN_TB": 37.8,
+   "cua_ngo_HAN_SGN": 0.899,
+   "tre_quoc_te_du_lich": 9.1,
+   "tre_noi_dia": 24.8,
+   "spearman_thu_tu_so_voi_goc": 0.996,
+   "so_SB_VN_co_o_dich": 19.0
+  },
+  {
+   "R0": 3.5,
+   "ghe": 100,
+   "p_toi_VN": 1.0,
+   "ngay_dau_VN_TB": 22.0,
+   "cua_ngo_HAN_SGN": 0.939,
+   "tre_quoc_te_du_lich": 5.4,
+   "tre_noi_dia": 13.2,
+   "spearman_thu_tu_so_voi_goc": 0.997,
+   "so_SB_VN_co_o_dich": 19.0
+  },
+  {
+   "R0": 2.5,
+   "ghe": 200,
+   "p_toi_VN": 1.0,
+   "ngay_dau_VN_TB": 19.2,
+   "cua_ngo_HAN_SGN": 0.908,
+   "tre_quoc_te_du_lich": 4.5,
+   "tre_noi_dia": 12.0,
+   "spearman_thu_tu_so_voi_goc": 0.998,
+   "so_SB_VN_co_o_dich": 19.0
+  },
+  {
+   "R0": 1.5,
+   "ghe": 200,
+   "p_toi_VN": 1.0,
+   "ngay_dau_VN_TB": 24.2,
+   "cua_ngo_HAN_SGN": 0.922,
+   "tre_quoc_te_du_lich": 5.5,
+   "tre_noi_dia": 15.9,
+   "spearman_thu_tu_so_voi_goc": 0.995,
+   "so_SB_VN_co_o_dich": 19.0
+  },
+  {
+   "R0": 3.5,
+   "ghe": 200,
+   "p_toi_VN": 1.0,
+   "ngay_dau_VN_TB": 17.1,
+   "cua_ngo_HAN_SGN": 0.942,
+   "tre_quoc_te_du_lich": 3.8,
+   "tre_noi_dia": 10.2,
+   "spearman_thu_tu_so_voi_goc": 0.991,
+   "so_SB_VN_co_o_dich": 19.0
+  }
+ ]
+}

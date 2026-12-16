@@ -1,0 +1,63 @@
+{
+ "raw_files": 123,
+ "raw_records": 249021,
+ "clean_flights": 79840,
+ "directed_edges": 14779,
+ "airports": 1402,
+ "airlines": 1123,
+ "period_utc": [
+  "2026-10-08 00:00:05",
+  "2026-10-10 23:59:58"
+ ],
+ "steps": [
+  {
+   "step": "Loai ban ghi trung lap (cung may bay, cung gio cat canh)",
+   "before": 249021,
+   "removed": 18407,
+   "after": 230614,
+   "note": "chuyen co trong ca 2 nguon /all va /departure"
+  },
+  {
+   "step": "Loai chuyen thieu san bay di hoac den",
+   "before": 230614,
+   "removed": 63822,
+   "after": 166792,
+   "note": "ADS-B khong bat duoc luc cat/ha canh"
+  },
+  {
+   "step": "Loai chuyen di = den (bay vong, tap luyen)",
+   "before": 166792,
+   "removed": 29952,
+   "after": 136840,
+   "note": ""
+  },
+  {
+   "step": "Loai chuyen gan san bay khong tin cay (> 20 km)",
+   "before": 136840,
+   "removed": 3880,
+   "after": 132960,
+   "note": "san bay chi la uoc luong gan nhat"
+  },
+  {
+   "step": "Loai thoi gian bay bat thuong (< 15 phut hoac > 20 gio)",
+   "before": 132960,
+   "removed": 8137,
+   "after": 124823,
+   "note": ""
+  },
+  {
+   "step": "Chi giu san bay thuong mai (medium/large trong OurAirports)",
+   "before": 124823,
+   "removed": 37934,
+   "after": 86889,
+   "note": "loai duong bang nho, heliport, san bay dong cua"
+  },
+  {
+   "step": "Chi giu chuyen bay hang hang khong (callsign AAA123)",
+   "before": 86889,
+   "removed": 7049,
+   "after": 79840,
+   "note": "loai may bay tu nhan, quan su"
+  }
+ ]
+}

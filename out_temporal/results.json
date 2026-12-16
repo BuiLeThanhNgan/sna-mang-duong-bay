@@ -1,0 +1,769 @@
+{
+ "days": [
+  "2026-11-13",
+  "2026-11-14",
+  "2026-11-15",
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27"
+ ],
+ "community_noi_dia": {
+  "aggregate_nodes": 19,
+  "aggregate_stability_NMI": 1.0,
+  "daily": [
+   {
+    "ngay": "2026-11-13",
+    "thu": "T6 13/11",
+    "san_bay": 19,
+    "tuyen": 48,
+    "Q": 0.0688,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0688,
+    "on_dinh_NMI_20seed": 0.907,
+    "NMI_voi_mang_tong_hop": 0.746
+   },
+   {
+    "ngay": "2026-11-14",
+    "thu": "T7 14/11",
+    "san_bay": 19,
+    "tuyen": 46,
+    "Q": 0.0712,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0709,
+    "on_dinh_NMI_20seed": 0.67,
+    "NMI_voi_mang_tong_hop": 0.495
+   },
+   {
+    "ngay": "2026-11-15",
+    "thu": "CN 15/11",
+    "san_bay": 19,
+    "tuyen": 48,
+    "Q": 0.0811,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0811,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 0.366
+   },
+   {
+    "ngay": "2026-11-16",
+    "thu": "T2 16/11",
+    "san_bay": 19,
+    "tuyen": 46,
+    "Q": 0.0771,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0771,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 1.0
+   },
+   {
+    "ngay": "2026-11-17",
+    "thu": "T3 17/11",
+    "san_bay": 19,
+    "tuyen": 49,
+    "Q": 0.0567,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0567,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 0.746
+   },
+   {
+    "ngay": "2026-11-20",
+    "thu": "T6 20/11",
+    "san_bay": 19,
+    "tuyen": 50,
+    "Q": 0.0607,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0607,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 0.603
+   },
+   {
+    "ngay": "2026-11-21",
+    "thu": "T7 21/11",
+    "san_bay": 19,
+    "tuyen": 47,
+    "Q": 0.0564,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0564,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 1.0
+   },
+   {
+    "ngay": "2026-11-22",
+    "thu": "CN 22/11",
+    "san_bay": 19,
+    "tuyen": 47,
+    "Q": 0.0638,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0638,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 0.603
+   },
+   {
+    "ngay": "2026-11-23",
+    "thu": "T2 23/11",
+    "san_bay": 19,
+    "tuyen": 46,
+    "Q": 0.0632,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0632,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 0.603
+   },
+   {
+    "ngay": "2026-11-24",
+    "thu": "T3 24/11",
+    "san_bay": 19,
+    "tuyen": 49,
+    "Q": 0.0524,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0524,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 0.746
+   },
+   {
+    "ngay": "2026-11-25",
+    "thu": "T4 25/11",
+    "san_bay": 19,
+    "tuyen": 47,
+    "Q": 0.0592,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0592,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 1.0
+   },
+   {
+    "ngay": "2026-11-26",
+    "thu": "T5 26/11",
+    "san_bay": 19,
+    "tuyen": 48,
+    "Q": 0.0582,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0582,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 0.603
+   },
+   {
+    "ngay": "2026-11-27",
+    "thu": "T6 27/11",
+    "san_bay": 19,
+    "tuyen": 46,
+    "Q": 0.0546,
+    "so_cong_dong": 2,
+    "Q_TB_20seed": 0.0546,
+    "on_dinh_NMI_20seed": 1.0,
+    "NMI_voi_mang_tong_hop": 0.746
+   }
+  ],
+  "consecutive_NMI": [
+   {
+    "tu": "2026-11-13",
+    "den": "2026-11-14",
+    "NMI": 0.366
+   },
+   {
+    "tu": "2026-11-14",
+    "den": "2026-11-15",
+    "NMI": 0.746
+   },
+   {
+    "tu": "2026-11-15",
+    "den": "2026-11-16",
+    "NMI": 0.366
+   },
+   {
+    "tu": "2026-11-16",
+    "den": "2026-11-17",
+    "NMI": 0.746
+   },
+   {
+    "tu": "2026-11-17",
+    "den": "2026-11-20",
+    "NMI": 0.377
+   },
+   {
+    "tu": "2026-11-20",
+    "den": "2026-11-21",
+    "NMI": 0.603
+   },
+   {
+    "tu": "2026-11-21",
+    "den": "2026-11-22",
+    "NMI": 0.603
+   },
+   {
+    "tu": "2026-11-22",
+    "den": "2026-11-23",
+    "NMI": 1.0
+   },
+   {
+    "tu": "2026-11-23",
+    "den": "2026-11-24",
+    "NMI": 0.751
+   },
+   {
+    "tu": "2026-11-24",
+    "den": "2026-11-25",
+    "NMI": 0.746
+   },
+   {
+    "tu": "2026-11-25",
+    "den": "2026-11-26",
+    "NMI": 0.603
+   },
+   {
+    "tu": "2026-11-26",
+    "den": "2026-11-27",
+    "NMI": 0.751
+   }
+  ]
+ },
+ "community_mo_rong": {
+  "aggregate_nodes": 168,
+  "aggregate_stability_NMI": 0.762,
+  "daily": [
+   {
+    "ngay": "2026-11-13",
+    "thu": "T6 13/11",
+    "san_bay": 111,
+    "tuyen": 211,
+    "Q": 0.131,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.1297,
+    "on_dinh_NMI_20seed": 0.775,
+    "NMI_voi_mang_tong_hop": 0.605
+   },
+   {
+    "ngay": "2026-11-14",
+    "thu": "T7 14/11",
+    "san_bay": 109,
+    "tuyen": 217,
+    "Q": 0.1338,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.134,
+    "on_dinh_NMI_20seed": 0.851,
+    "NMI_voi_mang_tong_hop": 0.608
+   },
+   {
+    "ngay": "2026-11-15",
+    "thu": "CN 15/11",
+    "san_bay": 114,
+    "tuyen": 221,
+    "Q": 0.1382,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.1371,
+    "on_dinh_NMI_20seed": 0.797,
+    "NMI_voi_mang_tong_hop": 0.551
+   },
+   {
+    "ngay": "2026-11-16",
+    "thu": "T2 16/11",
+    "san_bay": 114,
+    "tuyen": 227,
+    "Q": 0.1452,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.1444,
+    "on_dinh_NMI_20seed": 0.834,
+    "NMI_voi_mang_tong_hop": 0.764
+   },
+   {
+    "ngay": "2026-11-17",
+    "thu": "T3 17/11",
+    "san_bay": 124,
+    "tuyen": 241,
+    "Q": 0.1341,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.1306,
+    "on_dinh_NMI_20seed": 0.755,
+    "NMI_voi_mang_tong_hop": 0.772
+   },
+   {
+    "ngay": "2026-11-20",
+    "thu": "T6 20/11",
+    "san_bay": 120,
+    "tuyen": 241,
+    "Q": 0.1326,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.1308,
+    "on_dinh_NMI_20seed": 0.742,
+    "NMI_voi_mang_tong_hop": 0.544
+   },
+   {
+    "ngay": "2026-11-21",
+    "thu": "T7 21/11",
+    "san_bay": 122,
+    "tuyen": 242,
+    "Q": 0.1354,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.1383,
+    "on_dinh_NMI_20seed": 0.783,
+    "NMI_voi_mang_tong_hop": 0.517
+   },
+   {
+    "ngay": "2026-11-22",
+    "thu": "CN 22/11",
+    "san_bay": 123,
+    "tuyen": 242,
+    "Q": 0.1434,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.1407,
+    "on_dinh_NMI_20seed": 0.818,
+    "NMI_voi_mang_tong_hop": 0.632
+   },
+   {
+    "ngay": "2026-11-23",
+    "thu": "T2 23/11",
+    "san_bay": 111,
+    "tuyen": 226,
+    "Q": 0.1413,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.1406,
+    "on_dinh_NMI_20seed": 0.818,
+    "NMI_voi_mang_tong_hop": 0.61
+   },
+   {
+    "ngay": "2026-11-24",
+    "thu": "T3 24/11",
+    "san_bay": 129,
+    "tuyen": 247,
+    "Q": 0.1336,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.1323,
+    "on_dinh_NMI_20seed": 0.789,
+    "NMI_voi_mang_tong_hop": 0.561
+   },
+   {
+    "ngay": "2026-11-25",
+    "thu": "T4 25/11",
+    "san_bay": 116,
+    "tuyen": 235,
+    "Q": 0.1318,
+    "so_cong_dong": 4,
+    "Q_TB_20seed": 0.1294,
+    "on_dinh_NMI_20seed": 0.785,
+    "NMI_voi_mang_tong_hop": 0.598
+   },
+   {
+    "ngay": "2026-11-26",
+    "thu": "T5 26/11",
+    "san_bay": 121,
+    "tuyen": 244,
+    "Q": 0.1425,
+    "so_cong_dong": 3,
+    "Q_TB_20seed": 0.1426,
+    "on_dinh_NMI_20seed": 0.777,
+    "NMI_voi_mang_tong_hop": 0.676
+   },
+   {
+    "ngay": "2026-11-27",
+    "thu": "T6 27/11",
+    "san_bay": 117,
+    "tuyen": 238,
+    "Q": 0.1331,
+    "so_cong_dong": 4,
+    "Q_TB_20seed": 0.1324,
+    "on_dinh_NMI_20seed": 0.815,
+    "NMI_voi_mang_tong_hop": 0.619
+   }
+  ],
+  "consecutive_NMI": [
+   {
+    "tu": "2026-11-13",
+    "den": "2026-11-14",
+    "NMI": 0.513
+   },
+   {
+    "tu": "2026-11-14",
+    "den": "2026-11-15",
+    "NMI": 0.509
+   },
+   {
+    "tu": "2026-11-15",
+    "den": "2026-11-16",
+    "NMI": 0.631
+   },
+   {
+    "tu": "2026-11-16",
+    "den": "2026-11-17",
+    "NMI": 0.641
+   },
+   {
+    "tu": "2026-11-17",
+    "den": "2026-11-20",
+    "NMI": 0.441
+   },
+   {
+    "tu": "2026-11-20",
+    "den": "2026-11-21",
+    "NMI": 0.482
+   },
+   {
+    "tu": "2026-11-21",
+    "den": "2026-11-22",
+    "NMI": 0.42
+   },
+   {
+    "tu": "2026-11-22",
+    "den": "2026-11-23",
+    "NMI": 0.645
+   },
+   {
+    "tu": "2026-11-23",
+    "den": "2026-11-24",
+    "NMI": 0.316
+   },
+   {
+    "tu": "2026-11-24",
+    "den": "2026-11-25",
+    "NMI": 0.462
+   },
+   {
+    "tu": "2026-11-25",
+    "den": "2026-11-26",
+    "NMI": 0.464
+   },
+   {
+    "tu": "2026-11-26",
+    "den": "2026-11-27",
+    "NMI": 0.477
+   }
+  ]
+ },
+ "link_prediction": {
+  "setup": "Du doan tuyen co chuyen vao ngay t tu cac ngay 1..t-1; am = cap san bay khong co chuyen ngay t (lay mau 5:1); AUC",
+  "mean_auc": {
+   "noi_dia": {
+    "Tần suất lịch sử": 0.9959,
+    "Common Neighbors": 0.7172,
+    "Jaccard": 0.3235,
+    "Adamic–Adar": 0.7392,
+    "Resource Allocation": 0.7443,
+    "Preferential Attachment": 0.9483
+   },
+   "mo_rong": {
+    "Tần suất lịch sử": 0.9831,
+    "Common Neighbors": 0.6937,
+    "Jaccard": 0.2965,
+    "Adamic–Adar": 0.7203,
+    "Resource Allocation": 0.7266,
+    "Preferential Attachment": 0.9786
+   }
+  },
+  "new_routes_total": {
+   "noi_dia": 3,
+   "mo_rong": 76
+  },
+  "new_routes_auc_AA": {
+   "noi_dia": 0.8921,
+   "mo_rong": 0.4036
+  },
+  "daily": [
+   {
+    "mang": "noi_dia",
+    "ngay_du_doan": "2026-11-16",
+    "so_ngay_lich_su": 3,
+    "tuyen_that": 46,
+    "tuyen_moi_chua_tung_co": 0,
+    "Common Neighbors": 0.6905,
+    "Jaccard": 0.2926,
+    "Adamic–Adar": 0.721,
+    "Resource Allocation": 0.7257,
+    "Preferential Attachment": 0.95,
+    "Tần suất lịch sử": 0.9997
+   },
+   {
+    "mang": "noi_dia",
+    "ngay_du_doan": "2026-11-17",
+    "so_ngay_lich_su": 4,
+    "tuyen_that": 49,
+    "tuyen_moi_chua_tung_co": 1,
+    "Common Neighbors": 0.7229,
+    "Jaccard": 0.3127,
+    "Adamic–Adar": 0.7515,
+    "Resource Allocation": 0.7567,
+    "Preferential Attachment": 0.9611,
+    "Tần suất lịch sử": 0.9886,
+    "AUC_tuyen_moi_AA": 0.9917,
+    "AUC_tuyen_moi_RA": 0.9917
+   },
+   {
+    "mang": "noi_dia",
+    "ngay_du_doan": "2026-11-20",
+    "so_ngay_lich_su": 5,
+    "tuyen_that": 50,
+    "tuyen_moi_chua_tung_co": 2,
+    "Common Neighbors": 0.703,
+    "Jaccard": 0.3082,
+    "Adamic–Adar": 0.7382,
+    "Resource Allocation": 0.7443,
+    "Preferential Attachment": 0.9443,
+    "Tần suất lịch sử": 0.9793,
+    "AUC_tuyen_moi_AA": 0.7924,
+    "AUC_tuyen_moi_RA": 0.7924
+   },
+   {
+    "mang": "noi_dia",
+    "ngay_du_doan": "2026-11-21",
+    "so_ngay_lich_su": 6,
+    "tuyen_that": 47,
+    "tuyen_moi_chua_tung_co": 0,
+    "Common Neighbors": 0.734,
+    "Jaccard": 0.3416,
+    "Adamic–Adar": 0.7523,
+    "Resource Allocation": 0.7573,
+    "Preferential Attachment": 0.9493,
+    "Tần suất lịch sử": 0.999
+   },
+   {
+    "mang": "noi_dia",
+    "ngay_du_doan": "2026-11-22",
+    "so_ngay_lich_su": 7,
+    "tuyen_that": 47,
+    "tuyen_moi_chua_tung_co": 0,
+    "Common Neighbors": 0.7033,
+    "Jaccard": 0.3178,
+    "Adamic–Adar": 0.7225,
+    "Resource Allocation": 0.7274,
+    "Preferential Attachment": 0.9392,
+    "Tần suất lịch sử": 1.0
+   },
+   {
+    "mang": "noi_dia",
+    "ngay_du_doan": "2026-11-23",
+    "so_ngay_lich_su": 8,
+    "tuyen_that": 46,
+    "tuyen_moi_chua_tung_co": 0,
+    "Common Neighbors": 0.7074,
+    "Jaccard": 0.3213,
+    "Adamic–Adar": 0.727,
+    "Resource Allocation": 0.732,
+    "Preferential Attachment": 0.9419,
+    "Tần suất lịch sử": 0.9999
+   },
+   {
+    "mang": "noi_dia",
+    "ngay_du_doan": "2026-11-24",
+    "so_ngay_lich_su": 9,
+    "tuyen_that": 49,
+    "tuyen_moi_chua_tung_co": 0,
+    "Common Neighbors": 0.7404,
+    "Jaccard": 0.3428,
+    "Adamic–Adar": 0.7582,
+    "Resource Allocation": 0.763,
+    "Preferential Attachment": 0.9548,
+    "Tần suất lịch sử": 0.9988
+   },
+   {
+    "mang": "noi_dia",
+    "ngay_du_doan": "2026-11-25",
+    "so_ngay_lich_su": 10,
+    "tuyen_that": 47,
+    "tuyen_moi_chua_tung_co": 0,
+    "Common Neighbors": 0.7427,
+    "Jaccard": 0.3402,
+    "Adamic–Adar": 0.7621,
+    "Resource Allocation": 0.7672,
+    "Preferential Attachment": 0.9572,
+    "Tần suất lịch sử": 0.9982
+   },
+   {
+    "mang": "noi_dia",
+    "ngay_du_doan": "2026-11-26",
+    "so_ngay_lich_su": 11,
+    "tuyen_that": 48,
+    "tuyen_moi_chua_tung_co": 0,
+    "Common Neighbors": 0.7204,
+    "Jaccard": 0.3304,
+    "Adamic–Adar": 0.7385,
+    "Resource Allocation": 0.7434,
+    "Preferential Attachment": 0.9499,
+    "Tần suất lịch sử": 0.9996
+   },
+   {
+    "mang": "noi_dia",
+    "ngay_du_doan": "2026-11-27",
+    "so_ngay_lich_su": 12,
+    "tuyen_that": 46,
+    "tuyen_moi_chua_tung_co": 0,
+    "Common Neighbors": 0.7074,
+    "Jaccard": 0.3276,
+    "Adamic–Adar": 0.7209,
+    "Resource Allocation": 0.7259,
+    "Preferential Attachment": 0.9351,
+    "Tần suất lịch sử": 0.9957
+   },
+   {
+    "mang": "mo_rong",
+    "ngay_du_doan": "2026-11-16",
+    "so_ngay_lich_su": 3,
+    "tuyen_that": 227,
+    "tuyen_moi_chua_tung_co": 31,
+    "Common Neighbors": 0.6769,
+    "Jaccard": 0.3336,
+    "Adamic–Adar": 0.7106,
+    "Resource Allocation": 0.7195,
+    "Preferential Attachment": 0.9434,
+    "Tần suất lịch sử": 0.9307,
+    "AUC_tuyen_moi_AA": 0.6294,
+    "AUC_tuyen_moi_RA": 0.6577
+   },
+   {
+    "mang": "mo_rong",
+    "ngay_du_doan": "2026-11-17",
+    "so_ngay_lich_su": 4,
+    "tuyen_that": 241,
+    "tuyen_moi_chua_tung_co": 11,
+    "Common Neighbors": 0.6644,
+    "Jaccard": 0.275,
+    "Adamic–Adar": 0.6968,
+    "Resource Allocation": 0.7043,
+    "Preferential Attachment": 0.97,
+    "Tần suất lịch sử": 0.9759,
+    "AUC_tuyen_moi_AA": 0.4267,
+    "AUC_tuyen_moi_RA": 0.4641
+   },
+   {
+    "mang": "mo_rong",
+    "ngay_du_doan": "2026-11-20",
+    "so_ngay_lich_su": 5,
+    "tuyen_that": 241,
+    "tuyen_moi_chua_tung_co": 11,
+    "Common Neighbors": 0.6861,
+    "Jaccard": 0.2781,
+    "Adamic–Adar": 0.7132,
+    "Resource Allocation": 0.7199,
+    "Preferential Attachment": 0.9779,
+    "Tần suất lịch sử": 0.977,
+    "AUC_tuyen_moi_AA": 0.6005,
+    "AUC_tuyen_moi_RA": 0.591
+   },
+   {
+    "mang": "mo_rong",
+    "ngay_du_doan": "2026-11-21",
+    "so_ngay_lich_su": 6,
+    "tuyen_that": 242,
+    "tuyen_moi_chua_tung_co": 5,
+    "Common Neighbors": 0.6905,
+    "Jaccard": 0.3,
+    "Adamic–Adar": 0.7195,
+    "Resource Allocation": 0.7291,
+    "Preferential Attachment": 0.9718,
+    "Tần suất lịch sử": 0.989,
+    "AUC_tuyen_moi_AA": 0.1438,
+    "AUC_tuyen_moi_RA": 0.1438
+   },
+   {
+    "mang": "mo_rong",
+    "ngay_du_doan": "2026-11-22",
+    "so_ngay_lich_su": 7,
+    "tuyen_that": 242,
+    "tuyen_moi_chua_tung_co": 4,
+    "Common Neighbors": 0.6792,
+    "Jaccard": 0.2966,
+    "Adamic–Adar": 0.7003,
+    "Resource Allocation": 0.7049,
+    "Preferential Attachment": 0.9831,
+    "Tần suất lịch sử": 0.9912,
+    "AUC_tuyen_moi_AA": 0.4131,
+    "AUC_tuyen_moi_RA": 0.4129
+   },
+   {
+    "mang": "mo_rong",
+    "ngay_du_doan": "2026-11-23",
+    "so_ngay_lich_su": 8,
+    "tuyen_that": 226,
+    "tuyen_moi_chua_tung_co": 0,
+    "Common Neighbors": 0.7174,
+    "Jaccard": 0.2971,
+    "Adamic–Adar": 0.7438,
+    "Resource Allocation": 0.7493,
+    "Preferential Attachment": 0.9934,
+    "Tần suất lịch sử": 0.9999
+   },
+   {
+    "mang": "mo_rong",
+    "ngay_du_doan": "2026-11-24",
+    "so_ngay_lich_su": 9,
+    "tuyen_that": 247,
+    "tuyen_moi_chua_tung_co": 8,
+    "Common Neighbors": 0.6887,
+    "Jaccard": 0.2959,
+    "Adamic–Adar": 0.7105,
+    "Resource Allocation": 0.7157,
+    "Preferential Attachment": 0.9803,
+    "Tần suất lịch sử": 0.9828,
+    "AUC_tuyen_moi_AA": 0.4825,
+    "AUC_tuyen_moi_RA": 0.4972
+   },
+   {
+    "mang": "mo_rong",
+    "ngay_du_doan": "2026-11-25",
+    "so_ngay_lich_su": 10,
+    "tuyen_that": 235,
+    "tuyen_moi_chua_tung_co": 3,
+    "Common Neighbors": 0.715,
+    "Jaccard": 0.2879,
+    "Adamic–Adar": 0.7385,
+    "Resource Allocation": 0.7426,
+    "Preferential Attachment": 0.9857,
+    "Tần suất lịch sử": 0.9925,
+    "AUC_tuyen_moi_AA": 0.4069,
+    "AUC_tuyen_moi_RA": 0.4069
+   },
+   {
+    "mang": "mo_rong",
+    "ngay_du_doan": "2026-11-26",
+    "so_ngay_lich_su": 11,
+    "tuyen_that": 244,
+    "tuyen_moi_chua_tung_co": 2,
+    "Common Neighbors": 0.7086,
+    "Jaccard": 0.2904,
+    "Adamic–Adar": 0.7324,
+    "Resource Allocation": 0.7363,
+    "Preferential Attachment": 0.9911,
+    "Tần suất lịch sử": 0.995,
+    "AUC_tuyen_moi_AA": 0.3805,
+    "AUC_tuyen_moi_RA": 0.3805
+   },
+   {
+    "mang": "mo_rong",
+    "ngay_du_doan": "2026-11-27",
+    "so_ngay_lich_su": 12,
+    "tuyen_that": 238,
+    "tuyen_moi_chua_tung_co": 1,
+    "Common Neighbors": 0.7105,
+    "Jaccard": 0.3107,
+    "Adamic–Adar": 0.7369,
+    "Resource Allocation": 0.7445,
+    "Preferential Attachment": 0.9894,
+    "Tần suất lịch sử": 0.9973,
+    "AUC_tuyen_moi_AA": 0.1487,
+    "AUC_tuyen_moi_RA": 0.1487
+   }
+  ]
+ },
+ "null_model": {
+  "phuong_phap": "Q khong trong so; 50 mang ngau nhien giu nguyen bac (double edge swap); Louvain lay Q tot nhat trong 5 seed",
+  "noi_dia": {
+   "Q_thuc": 0.1515,
+   "Q_ngau_nhien_TB": 0.1365,
+   "Q_ngau_nhien_SD": 0.0155,
+   "z": 0.97,
+   "p_mot_phia": 0.1765
+  },
+  "mo_rong": {
+   "Q_thuc": 0.3113,
+   "Q_ngau_nhien_TB": 0.2982,
+   "Q_ngau_nhien_SD": 0.0028,
+   "z": 4.69,
+   "p_mot_phia": 0.0196
+  }
+ }
+}

@@ -1,0 +1,1582 @@
+{
+ "raw_files": 123,
+ "raw_records": 249021,
+ "clean_flights": 79840,
+ "directed_edges": 14779,
+ "airports": 1402,
+ "airlines": 1123,
+ "period_utc": [
+  "2026-10-08 00:00:05",
+  "2026-10-10 23:59:58"
+ ],
+ "steps": [
+  {
+   "step": "Loai ban ghi trung lap (cung may bay, cung gio cat canh)",
+   "before": 249021,
+   "removed": 18407,
+   "after": 230614,
+   "note": "chuyen co trong ca 2 nguon /all va /departure"
+  },
+  {
+   "step": "Loai chuyen thieu san bay di hoac den",
+   "before": 230614,
+   "removed": 63822,
+   "after": 166792,
+   "note": "ADS-B khong bat duoc luc cat/ha canh"
+  },
+  {
+   "step": "Loai chuyen di = den (bay vong, tap luyen)",
+   "before": 166792,
+   "removed": 29952,
+   "after": 136840,
+   "note": ""
+  },
+  {
+   "step": "Loai chuyen gan san bay khong tin cay (> 20 km)",
+   "before": 136840,
+   "removed": 3880,
+   "after": 132960,
+   "note": "san bay chi la uoc luong gan nhat"
+  },
+  {
+   "step": "Loai thoi gian bay bat thuong (< 15 phut hoac > 20 gio)",
+   "before": 132960,
+   "removed": 8137,
+   "after": 124823,
+   "note": ""
+  },
+  {
+   "step": "Chi giu san bay thuong mai (medium/large trong OurAirports)",
+   "before": 124823,
+   "removed": 37934,
+   "after": 86889,
+   "note": "loai duong bang nho, heliport, san bay dong cua"
+  },
+  {
+   "step": "Chi giu chuyen bay hang hang khong (callsign AAA123)",
+   "before": 86889,
+   "removed": 7049,
+   "after": 79840,
+   "note": "loai may bay tu nhan, quan su"
+  }
+ ],
+ "unique_directed_edges": 14779,
+ "nodes": 1402,
+ "undirected_edges": 10460,
+ "density_directed": 0.007524175212121767,
+ "density_undirected": 0.010650635728911792,
+ "reciprocity": 0.5844779755057853,
+ "n_components": 4,
+ "gcc_size": 1395,
+ "gcc_ratio": 0.9950071326676176,
+ "n_scc": 370,
+ "avg_degree": 14.921540656205421,
+ "avg_clustering": 0.41387868135533706,
+ "transitivity": 0.28751808380266425,
+ "assortativity": -0.060800991533798254,
+ "avg_path_length": 3.285408535299774,
+ "diameter": 9,
+ "radius": 5,
+ "path_hist": {
+  "1": 20912,
+  "2": 303034,
+  "3": 901412,
+  "4": 566924,
+  "5": 127556,
+  "6": 21572,
+  "7": 2996,
+  "8": 208,
+  "9": 16
+ },
+ "diameter_path": [
+  "EGDM (Salisbury, Wiltshire)",
+  "HAW (Haverfordwest)",
+  "EGTC (Cranfield, Central Bedfordshire)",
+  "JER (St. Peter)",
+  "GLA (Glasgow)",
+  "YYZ (Toronto)",
+  "SAT (San Antonio)",
+  "NTR (Monterrey)",
+  "TLC (Toluca)",
+  "JAL (Emiliano Zapata)"
+ ],
+ "random_clustering": 0.01096156492614093,
+ "random_apl_est": 2.6743639021700165,
+ "louvain_n": 11,
+ "modularity_louvain": 0.587603524302443,
+ "lpa_n": 32,
+ "modularity_lpa": 0.5337916067879229,
+ "greedy_n": 19,
+ "modularity_greedy": 0.5689978737342927,
+ "communities": [
+  {
+   "id": 0,
+   "size": 506,
+   "countries": [
+    [
+     "France",
+     75
+    ],
+    [
+     "United Kingdom",
+     55
+    ],
+    [
+     "Italy",
+     47
+    ],
+    [
+     "Germany",
+     45
+    ]
+   ],
+   "hubs": [
+    "AMS",
+    "CDG",
+    "FRA",
+    "BCN",
+    "MAD"
+   ]
+  },
+  {
+   "id": 1,
+   "size": 388,
+   "countries": [
+    [
+     "United States",
+     374
+    ],
+    [
+     "Canada",
+     3
+    ],
+    [
+     "Mexico",
+     3
+    ],
+    [
+     "Puerto Rico",
+     3
+    ]
+   ],
+   "hubs": [
+    "ORD",
+    "DFW",
+    "ATL",
+    "JFK",
+    "EWR"
+   ]
+  },
+  {
+   "id": 2,
+   "size": 166,
+   "countries": [
+    [
+     "United States",
+     162
+    ],
+    [
+     "Australia",
+     2
+    ],
+    [
+     "Canada",
+     1
+    ],
+    [
+     "French Polynesia",
+     1
+    ]
+   ],
+   "hubs": [
+    "DEN",
+    "LAS",
+    "LAX",
+    "SFO",
+    "SEA"
+   ]
+  },
+  {
+   "id": 3,
+   "size": 156,
+   "countries": [
+    [
+     "Japan",
+     38
+    ],
+    [
+     "India",
+     28
+    ],
+    [
+     "United Arab Emirates",
+     10
+    ],
+    [
+     "Malaysia",
+     9
+    ]
+   ],
+   "hubs": [
+    "DXB",
+    "DOH",
+    "ICN",
+    "HKG",
+    "NRT"
+   ]
+  },
+  {
+   "id": 4,
+   "size": 59,
+   "countries": [
+    [
+     "Canada",
+     57
+    ],
+    [
+     "France",
+     2
+    ]
+   ],
+   "hubs": [
+    "YYZ",
+    "YUL",
+    "YVR",
+    "YYC",
+    "YOW"
+   ]
+  },
+  {
+   "id": 5,
+   "size": 56,
+   "countries": [
+    [
+     "Australia",
+     36
+    ],
+    [
+     "New Zealand",
+     20
+    ]
+   ],
+   "hubs": [
+    "SYD",
+    "MEL",
+    "AKL",
+    "BNE",
+    "PER"
+   ]
+  },
+  {
+   "id": 6,
+   "size": 48,
+   "countries": [
+    [
+     "Brazil",
+     18
+    ],
+    [
+     "Mexico",
+     13
+    ],
+    [
+     "Colombia",
+     5
+    ],
+    [
+     "Argentina",
+     4
+    ]
+   ],
+   "hubs": [
+    "CUN",
+    "GRU",
+    "MEX",
+    "BOG",
+    "GIG"
+   ]
+  },
+  {
+   "id": 7,
+   "size": 8,
+   "countries": [
+    [
+     "Portugal",
+     8
+    ]
+   ],
+   "hubs": [
+    "CAT",
+    "VRL",
+    "LPSO",
+    "VSE",
+    "LPEV"
+   ]
+  },
+  {
+   "id": 8,
+   "size": 3,
+   "countries": [
+    [
+     "United Kingdom",
+     3
+    ]
+   ],
+   "hubs": [
+    "EGYE",
+    "EGYD",
+    "EGXE"
+   ]
+  },
+  {
+   "id": 9,
+   "size": 3,
+   "countries": [
+    [
+     "Spain",
+     2
+    ],
+    [
+     "France",
+     1
+    ]
+   ],
+   "hubs": [
+    "ABC",
+    "TOJ",
+    "LDV"
+   ]
+  },
+  {
+   "id": 10,
+   "size": 2,
+   "countries": [
+    [
+     "United States",
+     2
+    ]
+   ],
+   "hubs": [
+    "DUA",
+    "PNX"
+   ]
+  }
+ ],
+ "tops": {
+  "degree": [
+   {
+    "iata": "ORD",
+    "city": "Chicago",
+    "country": "United States",
+    "degree": 221
+   },
+   {
+    "iata": "AMS",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "degree": 201
+   },
+   {
+    "iata": "DFW",
+    "city": "Dallas-Fort Worth",
+    "country": "United States",
+    "degree": 201
+   },
+   {
+    "iata": "ATL",
+    "city": "Atlanta",
+    "country": "United States",
+    "degree": 196
+   },
+   {
+    "iata": "CDG",
+    "city": "Paris (Roissy-en-France, Val-d'Oise)",
+    "country": "France",
+    "degree": 191
+   },
+   {
+    "iata": "FRA",
+    "city": "Frankfurt am Main",
+    "country": "Germany",
+    "degree": 174
+   },
+   {
+    "iata": "BCN",
+    "city": "Barcelona",
+    "country": "Spain",
+    "degree": 168
+   },
+   {
+    "iata": "JFK",
+    "city": "New York",
+    "country": "United States",
+    "degree": 162
+   },
+   {
+    "iata": "DEN",
+    "city": "Denver",
+    "country": "United States",
+    "degree": 158
+   },
+   {
+    "iata": "MAD",
+    "city": "Madrid",
+    "country": "Spain",
+    "degree": 158
+   }
+  ],
+  "betweenness": [
+   {
+    "iata": "ORD",
+    "city": "Chicago",
+    "country": "United States",
+    "betweenness": 0.07221025196394029
+   },
+   {
+    "iata": "DFW",
+    "city": "Dallas-Fort Worth",
+    "country": "United States",
+    "betweenness": 0.059174535660523116
+   },
+   {
+    "iata": "AMS",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "betweenness": 0.05512465603534479
+   },
+   {
+    "iata": "CDG",
+    "city": "Paris (Roissy-en-France, Val-d'Oise)",
+    "country": "France",
+    "betweenness": 0.04794385960405346
+   },
+   {
+    "iata": "IST",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "betweenness": 0.04206018604778847
+   },
+   {
+    "iata": "ATL",
+    "city": "Atlanta",
+    "country": "United States",
+    "betweenness": 0.04163108559765254
+   },
+   {
+    "iata": "SFO",
+    "city": "San Francisco",
+    "country": "United States",
+    "betweenness": 0.04002522266396012
+   },
+   {
+    "iata": "JFK",
+    "city": "New York",
+    "country": "United States",
+    "betweenness": 0.036534789150041325
+   },
+   {
+    "iata": "YYZ",
+    "city": "Toronto",
+    "country": "Canada",
+    "betweenness": 0.035620692494270814
+   },
+   {
+    "iata": "LAX",
+    "city": "Los Angeles",
+    "country": "United States",
+    "betweenness": 0.034930621458899164
+   }
+  ],
+  "closeness": [
+   {
+    "iata": "CDG",
+    "city": "Paris (Roissy-en-France, Val-d'Oise)",
+    "country": "France",
+    "closeness": 0.47398843930635837
+   },
+   {
+    "iata": "ORD",
+    "city": "Chicago",
+    "country": "United States",
+    "closeness": 0.47366632687733606
+   },
+   {
+    "iata": "AMS",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "closeness": 0.47366632687733606
+   },
+   {
+    "iata": "JFK",
+    "city": "New York",
+    "country": "United States",
+    "closeness": 0.4711051030753633
+   },
+   {
+    "iata": "FRA",
+    "city": "Frankfurt am Main",
+    "country": "Germany",
+    "closeness": 0.4696765498652291
+   },
+   {
+    "iata": "LHR",
+    "city": "London",
+    "country": "United Kingdom",
+    "closeness": 0.4674714956405097
+   },
+   {
+    "iata": "ATL",
+    "city": "Atlanta",
+    "country": "United States",
+    "closeness": 0.4637391882900865
+   },
+   {
+    "iata": "LAX",
+    "city": "Los Angeles",
+    "country": "United States",
+    "closeness": 0.4635849684070502
+   },
+   {
+    "iata": "EWR",
+    "city": "Newark",
+    "country": "United States",
+    "closeness": 0.46250829462508297
+   },
+   {
+    "iata": "FCO",
+    "city": "Rome",
+    "country": "Italy",
+    "closeness": 0.46113132649685745
+   }
+  ],
+  "eigenvector": [
+   {
+    "iata": "CDG",
+    "city": "Paris (Roissy-en-France, Val-d'Oise)",
+    "country": "France",
+    "eigenvector": 0.1550061756319256
+   },
+   {
+    "iata": "AMS",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "eigenvector": 0.15140171787364037
+   },
+   {
+    "iata": "FRA",
+    "city": "Frankfurt am Main",
+    "country": "Germany",
+    "eigenvector": 0.1513241029102407
+   },
+   {
+    "iata": "ORD",
+    "city": "Chicago",
+    "country": "United States",
+    "eigenvector": 0.14650006840511098
+   },
+   {
+    "iata": "JFK",
+    "city": "New York",
+    "country": "United States",
+    "eigenvector": 0.14294394033472296
+   },
+   {
+    "iata": "LHR",
+    "city": "London",
+    "country": "United Kingdom",
+    "eigenvector": 0.14184437860277152
+   },
+   {
+    "iata": "ATL",
+    "city": "Atlanta",
+    "country": "United States",
+    "eigenvector": 0.13501343593507148
+   },
+   {
+    "iata": "FCO",
+    "city": "Rome",
+    "country": "Italy",
+    "eigenvector": 0.13485443416480114
+   },
+   {
+    "iata": "MUC",
+    "city": "Munich",
+    "country": "Germany",
+    "eigenvector": 0.13365076972476606
+   },
+   {
+    "iata": "BCN",
+    "city": "Barcelona",
+    "country": "Spain",
+    "eigenvector": 0.13280961869440483
+   }
+  ],
+  "pagerank": [
+   {
+    "iata": "ORD",
+    "city": "Chicago",
+    "country": "United States",
+    "pagerank": 0.017081428597093416
+   },
+   {
+    "iata": "ATL",
+    "city": "Atlanta",
+    "country": "United States",
+    "pagerank": 0.01387800703784732
+   },
+   {
+    "iata": "CLT",
+    "city": "Charlotte",
+    "country": "United States",
+    "pagerank": 0.013429018209633149
+   },
+   {
+    "iata": "AMS",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "pagerank": 0.010286351537234353
+   },
+   {
+    "iata": "DFW",
+    "city": "Dallas-Fort Worth",
+    "country": "United States",
+    "pagerank": 0.009121442500373219
+   },
+   {
+    "iata": "CDG",
+    "city": "Paris (Roissy-en-France, Val-d'Oise)",
+    "country": "France",
+    "pagerank": 0.009088486465336797
+   },
+   {
+    "iata": "FRA",
+    "city": "Frankfurt am Main",
+    "country": "Germany",
+    "pagerank": 0.009088263744713854
+   },
+   {
+    "iata": "BOS",
+    "city": "Boston",
+    "country": "United States",
+    "pagerank": 0.008649759271409489
+   },
+   {
+    "iata": "CPH",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "pagerank": 0.008103619107151018
+   },
+   {
+    "iata": "DEN",
+    "city": "Denver",
+    "country": "United States",
+    "pagerank": 0.007224544990347088
+   }
+  ],
+  "hub": [
+   {
+    "iata": "ORD",
+    "city": "Chicago",
+    "country": "United States",
+    "hub": 0.046343938169440095
+   },
+   {
+    "iata": "ATL",
+    "city": "Atlanta",
+    "country": "United States",
+    "hub": 0.038337454089349216
+   },
+   {
+    "iata": "LAX",
+    "city": "Los Angeles",
+    "country": "United States",
+    "hub": 0.034712524457885224
+   },
+   {
+    "iata": "DEN",
+    "city": "Denver",
+    "country": "United States",
+    "hub": 0.03436673134222295
+   },
+   {
+    "iata": "DFW",
+    "city": "Dallas-Fort Worth",
+    "country": "United States",
+    "hub": 0.033072756380767634
+   },
+   {
+    "iata": "SFO",
+    "city": "San Francisco",
+    "country": "United States",
+    "hub": 0.028806435964682547
+   },
+   {
+    "iata": "LAS",
+    "city": "Las Vegas",
+    "country": "United States",
+    "hub": 0.02841041313593396
+   },
+   {
+    "iata": "BOS",
+    "city": "Boston",
+    "country": "United States",
+    "hub": 0.027436124994378665
+   },
+   {
+    "iata": "SEA",
+    "city": "Seattle",
+    "country": "United States",
+    "hub": 0.02381855086711925
+   },
+   {
+    "iata": "MCO",
+    "city": "Orlando",
+    "country": "United States",
+    "hub": 0.023041239857239656
+   }
+  ],
+  "authority": [
+   {
+    "iata": "LAX",
+    "city": "Los Angeles",
+    "country": "United States",
+    "authority": 0.02274877835812745
+   },
+   {
+    "iata": "ORD",
+    "city": "Chicago",
+    "country": "United States",
+    "authority": 0.022208783277507756
+   },
+   {
+    "iata": "ATL",
+    "city": "Atlanta",
+    "country": "United States",
+    "authority": 0.019107884303704508
+   },
+   {
+    "iata": "SFO",
+    "city": "San Francisco",
+    "country": "United States",
+    "authority": 0.018917477621386264
+   },
+   {
+    "iata": "DFW",
+    "city": "Dallas-Fort Worth",
+    "country": "United States",
+    "authority": 0.016953930448907677
+   },
+   {
+    "iata": "LAS",
+    "city": "Las Vegas",
+    "country": "United States",
+    "authority": 0.01678704378222058
+   },
+   {
+    "iata": "PHX",
+    "city": "Phoenix",
+    "country": "United States",
+    "authority": 0.0165116813804011
+   },
+   {
+    "iata": "DEN",
+    "city": "Denver",
+    "country": "United States",
+    "authority": 0.015984454493009722
+   },
+   {
+    "iata": "BOS",
+    "city": "Boston",
+    "country": "United States",
+    "authority": 0.01552713343272535
+   },
+   {
+    "iata": "LGA",
+    "city": "New York",
+    "country": "United States",
+    "authority": 0.015350144808196598
+   }
+  ]
+ },
+ "bridge_anomaly": [
+  {
+   "iata": "AKL",
+   "city": "Auckland",
+   "country": "New Zealand",
+   "degree": 39,
+   "betweenness": 0.022957861410899123,
+   "d_rank": 141.5,
+   "b_rank": 29.0
+  },
+  {
+   "iata": "ANC",
+   "city": "Anchorage",
+   "country": "United States",
+   "degree": 59,
+   "betweenness": 0.031767268860189705,
+   "d_rank": 89.0,
+   "b_rank": 14.0
+  },
+  {
+   "iata": "MEL",
+   "city": "Melbourne",
+   "country": "Australia",
+   "degree": 43,
+   "betweenness": 0.010537158678396169,
+   "d_rank": 126.0,
+   "b_rank": 58.0
+  },
+  {
+   "iata": "SYD",
+   "city": "Sydney (Mascot)",
+   "country": "Australia",
+   "degree": 55,
+   "betweenness": 0.02089547080183686,
+   "d_rank": 95.5,
+   "b_rank": 33.0
+  },
+  {
+   "iata": "HNL",
+   "city": "Honolulu, Oahu",
+   "country": "United States",
+   "degree": 48,
+   "betweenness": 0.01314742311480201,
+   "d_rank": 111.5,
+   "b_rank": 50.0
+  },
+  {
+   "iata": "ARN",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "degree": 53,
+   "betweenness": 0.012325856465384599,
+   "d_rank": 103.0,
+   "b_rank": 53.0
+  },
+  {
+   "iata": "GRU",
+   "city": "São Paulo",
+   "country": "Brazil",
+   "degree": 54,
+   "betweenness": 0.012713288500378474,
+   "d_rank": 99.5,
+   "b_rank": 52.0
+  },
+  {
+   "iata": "HND",
+   "city": "Tokyo",
+   "country": "Japan",
+   "degree": 71,
+   "betweenness": 0.018111821921955883,
+   "d_rank": 68.0,
+   "b_rank": 39.0
+  },
+  {
+   "iata": "LBG",
+   "city": "Paris",
+   "country": "France",
+   "degree": 73,
+   "betweenness": 0.018219754826269297,
+   "d_rank": 63.5,
+   "b_rank": 38.0
+  },
+  {
+   "iata": "SIN",
+   "city": "Singapore",
+   "country": "Singapore",
+   "degree": 77,
+   "betweenness": 0.019614877246379645,
+   "d_rank": 56.0,
+   "b_rank": 35.0
+  }
+ ],
+ "spearman": {
+  "degree": {
+   "degree": 1.0,
+   "betweenness": 0.882,
+   "closeness": 0.847,
+   "eigenvector": 0.911,
+   "pagerank": 0.823,
+   "clustering": 0.364
+  },
+  "betweenness": {
+   "degree": 0.882,
+   "betweenness": 1.0,
+   "closeness": 0.696,
+   "eigenvector": 0.742,
+   "pagerank": 0.769,
+   "clustering": 0.048
+  },
+  "closeness": {
+   "degree": 0.847,
+   "betweenness": 0.696,
+   "closeness": 1.0,
+   "eigenvector": 0.975,
+   "pagerank": 0.65,
+   "clustering": 0.387
+  },
+  "eigenvector": {
+   "degree": 0.911,
+   "betweenness": 0.742,
+   "closeness": 0.975,
+   "eigenvector": 1.0,
+   "pagerank": 0.699,
+   "clustering": 0.41
+  },
+  "pagerank": {
+   "degree": 0.823,
+   "betweenness": 0.769,
+   "closeness": 0.65,
+   "eigenvector": 0.699,
+   "pagerank": 1.0,
+   "clustering": 0.207
+  },
+  "clustering": {
+   "degree": 0.364,
+   "betweenness": 0.048,
+   "closeness": 0.387,
+   "eigenvector": 0.41,
+   "pagerank": 0.207,
+   "clustering": 1.0
+  }
+ },
+ "degree_dist": {
+  "1": 308,
+  "2": 171,
+  "3": 139,
+  "4": 108,
+  "5": 52,
+  "6": 50,
+  "7": 36,
+  "8": 40,
+  "9": 36,
+  "10": 28,
+  "11": 22,
+  "12": 17,
+  "13": 20,
+  "14": 21,
+  "15": 18,
+  "16": 23,
+  "17": 14,
+  "18": 14,
+  "19": 11,
+  "20": 12,
+  "21": 11,
+  "22": 8,
+  "23": 12,
+  "24": 5,
+  "25": 11,
+  "26": 10,
+  "27": 7,
+  "28": 2,
+  "29": 5,
+  "30": 7,
+  "31": 6,
+  "32": 3,
+  "33": 3,
+  "34": 6,
+  "35": 7,
+  "36": 6,
+  "37": 2,
+  "38": 9,
+  "39": 2,
+  "40": 5,
+  "41": 6,
+  "42": 2,
+  "43": 3,
+  "44": 4,
+  "45": 3,
+  "46": 1,
+  "47": 3,
+  "48": 4,
+  "49": 1,
+  "50": 1,
+  "51": 3,
+  "53": 3,
+  "54": 4,
+  "55": 4,
+  "56": 1,
+  "57": 2,
+  "59": 3,
+  "60": 1,
+  "61": 1,
+  "62": 2,
+  "63": 1,
+  "64": 5,
+  "65": 2,
+  "66": 1,
+  "67": 2,
+  "68": 2,
+  "70": 2,
+  "71": 1,
+  "72": 3,
+  "73": 2,
+  "74": 2,
+  "75": 2,
+  "77": 5,
+  "78": 2,
+  "79": 2,
+  "80": 3,
+  "81": 1,
+  "84": 1,
+  "85": 1,
+  "92": 1,
+  "93": 2,
+  "94": 3,
+  "99": 1,
+  "101": 1,
+  "103": 1,
+  "104": 2,
+  "113": 1,
+  "118": 1,
+  "121": 1,
+  "124": 1,
+  "127": 2,
+  "129": 1,
+  "131": 1,
+  "133": 1,
+  "138": 3,
+  "139": 1,
+  "142": 2,
+  "149": 1,
+  "151": 1,
+  "152": 1,
+  "153": 1,
+  "155": 1,
+  "156": 2,
+  "158": 2,
+  "162": 1,
+  "168": 1,
+  "174": 1,
+  "191": 1,
+  "196": 1,
+  "201": 2,
+  "221": 1
+ },
+ "powerlaw_alpha": 1.7303091812386022,
+ "powerlaw_kmin": 5,
+ "ck": {
+  "(0, 1]": 0.0,
+  "(1, 2]": 0.672514619883041,
+  "(2, 4]": 0.5742240215924427,
+  "(4, 8]": 0.515757089352595,
+  "(8, 16]": 0.5207369807369807,
+  "(16, 32]": 0.5112476084529445,
+  "(32, 64]": 0.4370133433003464,
+  "(64, 128]": 0.32504803654036235,
+  "(128, 256]": 0.20486719662489145
+ },
+ "rob_random": [
+  [
+   0,
+   1.0
+  ],
+  [
+   0.004301075268817204,
+   0.9956989247311828
+  ],
+  [
+   0.008602150537634409,
+   0.9906810035842294
+  ],
+  [
+   0.012903225806451613,
+   0.9863799283154122
+  ],
+  [
+   0.017204301075268817,
+   0.982078853046595
+  ],
+  [
+   0.021505376344086023,
+   0.9777777777777777
+  ],
+  [
+   0.025806451612903226,
+   0.9734767025089606
+  ],
+  [
+   0.030107526881720432,
+   0.9691756272401434
+  ],
+  [
+   0.034408602150537634,
+   0.9634408602150538
+  ],
+  [
+   0.03870967741935484,
+   0.9591397849462365
+  ],
+  [
+   0.043010752688172046,
+   0.9548387096774194
+  ],
+  [
+   0.047311827956989246,
+   0.9505376344086022
+  ],
+  [
+   0.05161290322580645,
+   0.946236559139785
+  ],
+  [
+   0.05591397849462366,
+   0.9405017921146953
+  ],
+  [
+   0.060215053763440864,
+   0.9347670250896057
+  ],
+  [
+   0.06451612903225806,
+   0.9297491039426523
+  ],
+  [
+   0.06881720430107527,
+   0.9240143369175627
+  ],
+  [
+   0.07311827956989247,
+   0.9197132616487456
+  ],
+  [
+   0.07741935483870968,
+   0.9161290322580645
+  ],
+  [
+   0.08172043010752689,
+   0.9118279569892473
+  ],
+  [
+   0.08602150537634409,
+   0.9075268817204301
+  ],
+  [
+   0.09032258064516129,
+   0.9025089605734767
+  ],
+  [
+   0.09462365591397849,
+   0.8960573476702509
+  ],
+  [
+   0.0989247311827957,
+   0.8903225806451613
+  ],
+  [
+   0.1032258064516129,
+   0.886021505376344
+  ],
+  [
+   0.10752688172043011,
+   0.8817204301075269
+  ],
+  [
+   0.11182795698924732,
+   0.8774193548387097
+  ],
+  [
+   0.11612903225806452,
+   0.8716845878136201
+  ],
+  [
+   0.12043010752688173,
+   0.8673835125448028
+  ],
+  [
+   0.12473118279569892,
+   0.8623655913978494
+  ],
+  [
+   0.12903225806451613,
+   0.8516129032258064
+  ],
+  [
+   0.13333333333333333,
+   0.8444444444444444
+  ],
+  [
+   0.13763440860215054,
+   0.8379928315412186
+  ],
+  [
+   0.14193548387096774,
+   0.8329749103942652
+  ],
+  [
+   0.14623655913978495,
+   0.8265232974910395
+  ],
+  [
+   0.15053763440860216,
+   0.821505376344086
+  ],
+  [
+   0.15483870967741936,
+   0.8172043010752689
+  ],
+  [
+   0.15913978494623657,
+   0.8114695340501792
+  ],
+  [
+   0.16344086021505377,
+   0.8057347670250896
+  ],
+  [
+   0.16774193548387098,
+   0.8007168458781362
+  ],
+  [
+   0.17204301075268819,
+   0.7870967741935484
+  ]
+ ],
+ "rob_degree": [
+  [
+   0,
+   1.0
+  ],
+  [
+   0.004301075268817204,
+   0.978494623655914
+  ],
+  [
+   0.008602150537634409,
+   0.9627240143369176
+  ],
+  [
+   0.012903225806451613,
+   0.9548387096774194
+  ],
+  [
+   0.017204301075268817,
+   0.9419354838709677
+  ],
+  [
+   0.021505376344086023,
+   0.9247311827956989
+  ],
+  [
+   0.025806451612903226,
+   0.910394265232975
+  ],
+  [
+   0.030107526881720432,
+   0.9017921146953405
+  ],
+  [
+   0.034408602150537634,
+   0.8853046594982079
+  ],
+  [
+   0.03870967741935484,
+   0.8795698924731182
+  ],
+  [
+   0.043010752688172046,
+   0.8688172043010752
+  ],
+  [
+   0.047311827956989246,
+   0.8508960573476703
+  ],
+  [
+   0.05161290322580645,
+   0.8401433691756273
+  ],
+  [
+   0.05591397849462366,
+   0.8336917562724014
+  ],
+  [
+   0.060215053763440864,
+   0.8172043010752689
+  ],
+  [
+   0.06451612903225806,
+   0.7878136200716845
+  ],
+  [
+   0.06881720430107527,
+   0.774910394265233
+  ],
+  [
+   0.07311827956989247,
+   0.7655913978494624
+  ],
+  [
+   0.07741935483870968,
+   0.7526881720430108
+  ],
+  [
+   0.08172043010752689,
+   0.7383512544802867
+  ],
+  [
+   0.08602150537634409,
+   0.72831541218638
+  ],
+  [
+   0.09032258064516129,
+   0.3985663082437276
+  ],
+  [
+   0.09462365591397849,
+   0.3906810035842294
+  ],
+  [
+   0.0989247311827957,
+   0.3835125448028674
+  ],
+  [
+   0.1032258064516129,
+   0.37132616487455194
+  ],
+  [
+   0.10752688172043011,
+   0.36129032258064514
+  ],
+  [
+   0.11182795698924732,
+   0.35268817204301073
+  ],
+  [
+   0.11612903225806452,
+   0.3232974910394265
+  ],
+  [
+   0.12043010752688173,
+   0.3139784946236559
+  ],
+  [
+   0.12473118279569892,
+   0.2810035842293907
+  ],
+  [
+   0.12903225806451613,
+   0.2752688172043011
+  ],
+  [
+   0.13333333333333333,
+   0.2709677419354839
+  ],
+  [
+   0.13763440860215054,
+   0.26810035842293906
+  ],
+  [
+   0.14193548387096774,
+   0.2645161290322581
+  ],
+  [
+   0.14623655913978495,
+   0.25519713261648747
+  ],
+  [
+   0.15053763440860216,
+   0.25017921146953404
+  ],
+  [
+   0.15483870967741936,
+   0.24802867383512545
+  ],
+  [
+   0.15913978494623657,
+   0.24372759856630824
+  ],
+  [
+   0.16344086021505377,
+   0.23870967741935484
+  ],
+  [
+   0.16774193548387098,
+   0.23010752688172043
+  ],
+  [
+   0.17204301075268819,
+   0.22652329749103942
+  ]
+ ],
+ "rob_betw": [
+  [
+   0,
+   1.0
+  ],
+  [
+   0.004301075268817204,
+   0.9763440860215054
+  ],
+  [
+   0.008602150537634409,
+   0.9655913978494624
+  ],
+  [
+   0.012903225806451613,
+   0.9455197132616487
+  ],
+  [
+   0.017204301075268817,
+   0.9240143369175627
+  ],
+  [
+   0.021505376344086023,
+   0.9118279569892473
+  ],
+  [
+   0.025806451612903226,
+   0.8903225806451613
+  ],
+  [
+   0.030107526881720432,
+   0.8716845878136201
+  ],
+  [
+   0.034408602150537634,
+   0.8594982078853046
+  ],
+  [
+   0.03870967741935484,
+   0.8365591397849462
+  ],
+  [
+   0.043010752688172046,
+   0.825089605734767
+  ],
+  [
+   0.047311827956989246,
+   0.8057347670250896
+  ],
+  [
+   0.05161290322580645,
+   0.792831541218638
+  ],
+  [
+   0.05591397849462366,
+   0.7469534050179212
+  ],
+  [
+   0.060215053763440864,
+   0.7326164874551971
+  ],
+  [
+   0.06451612903225806,
+   0.7211469534050179
+  ],
+  [
+   0.06881720430107527,
+   0.7103942652329749
+  ],
+  [
+   0.07311827956989247,
+   0.6967741935483871
+  ],
+  [
+   0.07741935483870968,
+   0.6867383512544802
+  ],
+  [
+   0.08172043010752689,
+   0.678853046594982
+  ],
+  [
+   0.08602150537634409,
+   0.6702508960573477
+  ],
+  [
+   0.09032258064516129,
+   0.6580645161290323
+  ],
+  [
+   0.09462365591397849,
+   0.3204301075268817
+  ],
+  [
+   0.0989247311827957,
+   0.3096774193548387
+  ],
+  [
+   0.1032258064516129,
+   0.3003584229390681
+  ],
+  [
+   0.10752688172043011,
+   0.2953405017921147
+  ],
+  [
+   0.11182795698924732,
+   0.2953405017921147
+  ],
+  [
+   0.11612903225806452,
+   0.2953405017921147
+  ],
+  [
+   0.12043010752688173,
+   0.2946236559139785
+  ],
+  [
+   0.12473118279569892,
+   0.2931899641577061
+  ],
+  [
+   0.12903225806451613,
+   0.2924731182795699
+  ],
+  [
+   0.13333333333333333,
+   0.28888888888888886
+  ],
+  [
+   0.13763440860215054,
+   0.2867383512544803
+  ],
+  [
+   0.14193548387096774,
+   0.27813620071684586
+  ],
+  [
+   0.14623655913978495,
+   0.2724014336917563
+  ],
+  [
+   0.15053763440860216,
+   0.26881720430107525
+  ],
+  [
+   0.15483870967741936,
+   0.2616487455197133
+  ],
+  [
+   0.15913978494623657,
+   0.25949820788530464
+  ],
+  [
+   0.16344086021505377,
+   0.25519713261648747
+  ],
+  [
+   0.16774193548387098,
+   0.24946236559139784
+  ],
+  [
+   0.17204301075268819,
+   0.24516129032258063
+  ]
+ ],
+ "intl_share": 0.4668110156302862,
+ "vietnam": [
+  {
+   "iata": "HAN",
+   "city": "Hanoi (Soc Son)",
+   "degree": 43,
+   "betweenness": 0.0014656684347320486,
+   "pagerank": 0.0008928056424962498,
+   "community": 3
+  }
+ ],
+ "vietnam_rank": {
+  "HAN": 125
+ },
+ "ck_slope": -0.3093565795093676
+}

@@ -1,0 +1,271 @@
+{
+ "setup": {
+  "n_nut": 8745,
+  "K_IC": 10,
+  "K_SEIR": 5,
+  "beta_IC": 0.01,
+  "beta_IC_thay_the_SEIR": 0.1,
+  "so_ngay": 10,
+  "ung_vien_CC_CELF_plus": 142,
+  "CELF_so_lan_danh_gia": 13790,
+  "ty_le_chuyen_GA": 0.282,
+  "RIS_theta": 500000,
+  "RIS_theta_50000_sigma": 89.54
+ },
+ "IC": {
+  "Degree": {
+   "sigma": 91.79,
+   "ci95": 0.72,
+   "giay": 0,
+   "tap": [
+    "ORD",
+    "ATL",
+    "DFW",
+    "DEN",
+    "LAX",
+    "AMS",
+    "LHR",
+    "CDG",
+    "FRA",
+    "JFK"
+   ],
+   "nuoc": [
+    "United States",
+    "United States",
+    "United States",
+    "United States",
+    "United States",
+    "Netherlands",
+    "United Kingdom",
+    "France",
+    "Germany",
+    "United States"
+   ]
+  },
+  "PageRank": {
+   "sigma": 89.89,
+   "ci95": 0.63,
+   "giay": 0,
+   "tap": [
+    "ORD",
+    "ATL",
+    "DFW",
+    "DEN",
+    "LAX",
+    "CLT",
+    "JFK",
+    "AMS",
+    "LHR",
+    "CDG"
+   ],
+   "nuoc": [
+    "United States",
+    "United States",
+    "United States",
+    "United States",
+    "United States",
+    "United States",
+    "United States",
+    "Netherlands",
+    "United Kingdom",
+    "France"
+   ]
+  },
+  "CC-CELF": {
+   "sigma": 94.73,
+   "ci95": 0.9,
+   "giay": 3.7,
+   "tap": [
+    "ORD",
+    "LHR",
+    "LAX",
+    "AMS",
+    "DFW",
+    "HKG",
+    "CDG",
+    "DEN",
+    "ICN",
+    "SYD"
+   ],
+   "nuoc": [
+    "United States",
+    "United Kingdom",
+    "United States",
+    "Netherlands",
+    "United States",
+    "Hong Kong",
+    "France",
+    "United States",
+    "South Korea",
+    "Australia"
+   ]
+  },
+  "CC-CELF+ (đề xuất)": {
+   "sigma": 94.73,
+   "ci95": 0.9,
+   "giay": 3.8,
+   "tap": [
+    "ORD",
+    "LHR",
+    "LAX",
+    "AMS",
+    "DFW",
+    "HKG",
+    "CDG",
+    "DEN",
+    "ICN",
+    "SYD"
+   ],
+   "nuoc": [
+    "United States",
+    "United Kingdom",
+    "United States",
+    "Netherlands",
+    "United States",
+    "Hong Kong",
+    "France",
+    "United States",
+    "South Korea",
+    "Australia"
+   ]
+  },
+  "RIS": {
+   "sigma": 96.48,
+   "ci95": 1.87,
+   "giay": 3.9,
+   "tap": [
+    "ORD",
+    "AMS",
+    "DFW",
+    "HKG",
+    "MAD",
+    "DEN",
+    "SYD",
+    "IST",
+    "FRA",
+    "HND"
+   ],
+   "nuoc": [
+    "United States",
+    "Netherlands",
+    "United States",
+    "Hong Kong",
+    "Spain",
+    "United States",
+    "Australia",
+    "Turkey",
+    "Germany",
+    "Japan"
+   ],
+   "theta": 500000
+  },
+  "CELF đầy đủ": {
+   "sigma": 84.98,
+   "ci95": 1.0,
+   "giay": 206.2,
+   "tap": [
+    "ORD",
+    "LHR",
+    "LAX",
+    "AMS",
+    "AGS",
+    "DFW",
+    "POZ",
+    "CGZ",
+    "KIKV",
+    "00AL"
+   ],
+   "nuoc": [
+    "United States",
+    "United Kingdom",
+    "United States",
+    "Netherlands",
+    "United States",
+    "United States",
+    "Poland",
+    "United States",
+    "United States",
+    "United States"
+   ]
+  }
+ },
+ "SEIR": {
+  "Degree": {
+   "o_dich": 563.03,
+   "ci95": 6.21,
+   "giay": 0,
+   "tap": [
+    "ORD",
+    "ATL",
+    "DFW",
+    "DEN",
+    "LAX"
+   ],
+   "nuoc": [
+    "United States",
+    "United States",
+    "United States",
+    "United States",
+    "United States"
+   ]
+  },
+  "PageRank": {
+   "o_dich": 563.03,
+   "ci95": 6.21,
+   "giay": 0,
+   "tap": [
+    "ORD",
+    "ATL",
+    "DFW",
+    "DEN",
+    "LAX"
+   ],
+   "nuoc": [
+    "United States",
+    "United States",
+    "United States",
+    "United States",
+    "United States"
+   ]
+  },
+  "RIS trên IC thay thế": {
+   "o_dich": 116.05,
+   "ci95": 4.29,
+   "giay": 57.1,
+   "tap": [
+    "IST",
+    "VRB",
+    "MKT",
+    "GFK",
+    "MSC"
+   ],
+   "nuoc": [
+    "Turkey",
+    "United States",
+    "United States",
+    "United States",
+    "United States"
+   ],
+   "theta": 500000
+  },
+  "CC-CELF+ (đề xuất)": {
+   "o_dich": 579.24,
+   "ci95": 5.83,
+   "giay": 385.2,
+   "tap": [
+    "ORD",
+    "LHR",
+    "LAX",
+    "DFW",
+    "ATL"
+   ],
+   "nuoc": [
+    "United States",
+    "United Kingdom",
+    "United States",
+    "United States",
+    "United States"
+   ]
+  }
+ }
+}

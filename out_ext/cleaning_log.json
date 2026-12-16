@@ -1,0 +1,58 @@
+[
+ {
+  "step": "1. Loai ban ghi trung lap",
+  "before": 686905,
+  "removed": 32077,
+  "after": 654828,
+  "note": ""
+ },
+ {
+  "step": "2. Loai chuyen thieu san bay di hoac den",
+  "before": 654828,
+  "removed": 203356,
+  "after": 451472,
+  "note": ""
+ },
+ {
+  "step": "3. Loai chuyen di = den",
+  "before": 451472,
+  "removed": 85624,
+  "after": 365848,
+  "note": ""
+ },
+ {
+  "step": "4. Loai chuyen cach san bay > 20 km",
+  "before": 365848,
+  "removed": 12072,
+  "after": 353776,
+  "note": ""
+ },
+ {
+  "step": "5. Loai thoi gian bay < 15 phut hoac > 20 gio",
+  "before": 353776,
+  "removed": 25416,
+  "after": 328360,
+  "note": ""
+ },
+ {
+  "step": "6. Giu san bay small/medium/large (bo heliport, san bay dong cua)",
+  "before": 328360,
+  "removed": 13506,
+  "after": 314854,
+  "note": "giu ca san bay nho - hang khong chung"
+ },
+ {
+  "step": "7. Giu moi loai chuyen bay (hang hang khong + hang khong chung)",
+  "before": 314854,
+  "removed": 0,
+  "after": 314854,
+  "note": "callsign khong dang AAA123 gan nhan GA"
+ },
+ {
+  "step": "8. Loi 2-core cua thanh phan lien thong lon nhat",
+  "before": 314854,
+  "removed": 3878,
+  "after": 310976,
+  "note": "11140 -> 8745 san bay"
+ }
+]

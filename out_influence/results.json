@@ -1,0 +1,631 @@
+{
+ "model": {
+  "type": "Independent Cascade, do thi co huong",
+  "p_uv": "1 - exp(-beta * so chuyen/ngay)",
+  "beta": 0.05,
+  "K": 10,
+  "R_monte_carlo": 300
+ },
+ "vn_extended": {
+  "n_nodes": 168,
+  "n_edges_directed": 641,
+  "sets": {
+   "Tham lam CELF": [
+    "DAD",
+    "AUH",
+    "GND",
+    "ORD",
+    "LED",
+    "EHU",
+    "TEL",
+    "MEL",
+    "ASB",
+    "BSZ"
+   ],
+   "RIS": [
+    "SGN",
+    "RMO",
+    "CPH",
+    "VNS",
+    "PRG",
+    "KOS",
+    "TXN",
+    "CSX",
+    "CGO",
+    "BAH"
+   ],
+   "Degree": [
+    "HAN",
+    "SGN",
+    "PQC",
+    "CXR",
+    "DAD",
+    "HPH",
+    "DLI",
+    "VCA",
+    "ICN",
+    "KUL"
+   ],
+   "Bậc có trọng số": [
+    "SGN",
+    "HAN",
+    "DAD",
+    "PQC",
+    "CXR",
+    "ICN",
+    "VII",
+    "BKK",
+    "HPH",
+    "SIN"
+   ],
+   "Betweenness": [
+    "HAN",
+    "SGN",
+    "PQC",
+    "CXR",
+    "DAD",
+    "HPH",
+    "VCA",
+    "KUL",
+    "TPE",
+    "DLI"
+   ],
+   "PageRank": [
+    "SGN",
+    "HAN",
+    "DAD",
+    "PQC",
+    "CXR",
+    "ICN",
+    "HPH",
+    "VII",
+    "BKK",
+    "SIN"
+   ],
+   "Cầu nối cộng đồng": [
+    "SGN",
+    "HAN",
+    "PQC",
+    "DAD",
+    "CXR",
+    "HPH",
+    "DLI",
+    "TPE",
+    "VCA",
+    "ICN"
+   ],
+   "Ngẫu nhiên": [
+    "NGO",
+    "ORD",
+    "BAX",
+    "IST",
+    "SIN",
+    "RMO",
+    "NQZ",
+    "KTI",
+    "PXU",
+    "MAA"
+   ]
+  },
+  "spread_curve": {
+   "Tham lam CELF": [
+    27.73,
+    28.49,
+    29.49,
+    30.48,
+    31.48,
+    32.4,
+    33.39,
+    34.13,
+    35.33,
+    36.03
+   ],
+   "RIS": [
+    27.58,
+    28.89,
+    29.6,
+    30.3,
+    31.38,
+    32.61,
+    33.39,
+    34.41,
+    35.29,
+    36.43
+   ],
+   "Degree": [
+    27.39,
+    27.86,
+    27.46,
+    27.98,
+    27.93,
+    27.97,
+    28.29,
+    28.9,
+    28.81,
+    29.44
+   ],
+   "Bậc có trọng số": [
+    27.58,
+    27.3,
+    27.72,
+    27.33,
+    27.65,
+    28.21,
+    28.26,
+    28.05,
+    28.46,
+    28.71
+   ],
+   "Betweenness": [
+    27.39,
+    27.86,
+    27.46,
+    27.98,
+    27.93,
+    27.97,
+    28.35,
+    28.79,
+    29.3,
+    29.2
+   ],
+   "PageRank": [
+    27.58,
+    27.3,
+    27.72,
+    27.33,
+    27.65,
+    28.21,
+    28.38,
+    28.17,
+    28.61,
+    28.66
+   ],
+   "Cầu nối cộng đồng": [
+    27.58,
+    27.3,
+    27.57,
+    27.47,
+    28.16,
+    28.02,
+    27.81,
+    28.75,
+    29.26,
+    29.11
+   ],
+   "Ngẫu nhiên": [
+    4.96,
+    5.96,
+    6.3,
+    10.15,
+    27.46,
+    28.14,
+    27.98,
+    31.12,
+    33.25,
+    34.28
+   ]
+  },
+  "spread_at_K_pct": {
+   "Tham lam CELF": 21.4,
+   "RIS": 21.7,
+   "Degree": 17.5,
+   "Bậc có trọng số": 17.1,
+   "Betweenness": 17.4,
+   "PageRank": 17.1,
+   "Cầu nối cộng đồng": 17.3,
+   "Ngẫu nhiên": 20.4
+  },
+  "celf": {
+   "seconds": 5.4,
+   "evaluations": 403
+  },
+  "ris": {
+   "seconds": 0.29,
+   "rr_sets": 20000,
+   "avg_rr_size": 5.45
+  },
+  "ris_estimate": [
+   27.31,
+   28.56,
+   29.76,
+   30.95,
+   32.12,
+   33.29,
+   34.45,
+   35.59,
+   36.73,
+   37.88
+  ],
+  "overlap_celf_ris": 0,
+  "beta_sensitivity": {
+   "0.02": {
+    "RIS": 23.32,
+    "Degree": 19.26,
+    "Betweenness": 19.45,
+    "PageRank": 18.84,
+    "n": 168
+   },
+   "0.05": {
+    "RIS": 36.43,
+    "Degree": 29.44,
+    "Betweenness": 29.2,
+    "PageRank": 28.66,
+    "n": 168
+   },
+   "0.1": {
+    "RIS": 48.96,
+    "Degree": 40.79,
+    "Betweenness": 40.92,
+    "PageRank": 40.24,
+    "n": 168
+   }
+  },
+  "candidates": "tat ca",
+  "beta": 0.05
+ },
+ "world": {
+  "n_nodes": 1395,
+  "n_edges_directed": 14775,
+  "sets": {
+   "Tham lam CELF": [
+    "LAX",
+    "CDG",
+    "ICN",
+    "YYZ",
+    "FRA",
+    "SYD",
+    "OSL",
+    "BUF",
+    "PWM",
+    "CAN"
+   ],
+   "RIS": [
+    "ORD",
+    "CDG",
+    "HKG",
+    "FRA",
+    "SYD",
+    "BCN",
+    "MIA",
+    "HND",
+    "DUB",
+    "AKL"
+   ],
+   "Degree": [
+    "ORD",
+    "AMS",
+    "DFW",
+    "ATL",
+    "CDG",
+    "FRA",
+    "BCN",
+    "JFK",
+    "DEN",
+    "MAD"
+   ],
+   "Bậc có trọng số": [
+    "ORD",
+    "ATL",
+    "DFW",
+    "DEN",
+    "LAX",
+    "AMS",
+    "CDG",
+    "LAS",
+    "LHR",
+    "FRA"
+   ],
+   "Betweenness": [
+    "ORD",
+    "DFW",
+    "AMS",
+    "CDG",
+    "IST",
+    "ATL",
+    "SFO",
+    "JFK",
+    "YYZ",
+    "ANC"
+   ],
+   "PageRank": [
+    "ORD",
+    "ATL",
+    "DFW",
+    "AMS",
+    "CDG",
+    "DEN",
+    "FRA",
+    "LAX",
+    "LHR",
+    "MAD"
+   ],
+   "Cầu nối cộng đồng": [
+    "YYZ",
+    "DEN",
+    "LAX",
+    "JFK",
+    "LAS",
+    "SFO",
+    "ORD",
+    "YUL",
+    "DXB",
+    "DFW"
+   ],
+   "Ngẫu nhiên": [
+    "TVC",
+    "LTQ",
+    "CGN",
+    "IKK",
+    "BBU",
+    "TRS",
+    "ABC",
+    "MSY",
+    "CAG",
+    "SEA"
+   ]
+  },
+  "spread_curve": {
+   "Tham lam CELF": [
+    69.65,
+    81.89,
+    86.41,
+    91.17,
+    93.86,
+    98.3,
+    100.21,
+    98.54,
+    99.34,
+    100.11
+   ],
+   "RIS": [
+    70.75,
+    80.58,
+    88.06,
+    91.08,
+    96.11,
+    98.88,
+    100.53,
+    102.71,
+    103.79,
+    106.03
+   ],
+   "Degree": [
+    70.75,
+    83.59,
+    85.92,
+    88.35,
+    92.12,
+    94.71,
+    97.44,
+    98.29,
+    98.57,
+    100.4
+   ],
+   "Bậc có trọng số": [
+    70.75,
+    76.86,
+    83.57,
+    85.33,
+    86.16,
+    92.41,
+    95.7,
+    94.91,
+    96.64,
+    99.41
+   ],
+   "Betweenness": [
+    70.75,
+    78.74,
+    86.92,
+    89.63,
+    93.55,
+    94.93,
+    95.09,
+    96.08,
+    98.2,
+    100.68
+   ],
+   "PageRank": [
+    70.75,
+    76.86,
+    83.57,
+    89.2,
+    92.27,
+    93.87,
+    96.47,
+    95.8,
+    98.01,
+    100.86
+   ],
+   "Cầu nối cộng đồng": [
+    56.98,
+    79.34,
+    83.53,
+    85.7,
+    87.72,
+    88.56,
+    89.26,
+    89.82,
+    94.92,
+    94.73
+   ],
+   "Ngẫu nhiên": [
+    1.57,
+    3.45,
+    10.02,
+    12.99,
+    12.41,
+    16.01,
+    17.01,
+    32.53,
+    29.83,
+    76.61
+   ]
+  },
+  "spread_at_K_pct": {
+   "Tham lam CELF": 7.2,
+   "RIS": 7.6,
+   "Degree": 7.2,
+   "Bậc có trọng số": 7.1,
+   "Betweenness": 7.2,
+   "PageRank": 7.2,
+   "Cầu nối cộng đồng": 6.8,
+   "Ngẫu nhiên": 5.5
+  },
+  "celf": {
+   "seconds": 38.79,
+   "evaluations": 753
+  },
+  "ris": {
+   "seconds": 0.32,
+   "rr_sets": 30000,
+   "avg_rr_size": 4.25
+  },
+  "ris_estimate": [
+   71.84,
+   81.61,
+   86.68,
+   90.91,
+   94.3,
+   97.32,
+   100.02,
+   102.63,
+   105.09,
+   107.51
+  ],
+  "overlap_celf_ris": 3,
+  "beta_sensitivity": {
+   "0.005": {
+    "RIS": 44.77,
+    "Degree": 45.56,
+    "Betweenness": 43.52,
+    "PageRank": 46.45,
+    "n": 1395
+   },
+   "0.01": {
+    "RIS": 106.03,
+    "Degree": 100.4,
+    "Betweenness": 100.68,
+    "PageRank": 100.86,
+    "n": 1395
+   },
+   "0.02": {
+    "RIS": 209.05,
+    "Degree": 197.17,
+    "Betweenness": 198.49,
+    "PageRank": 197.48,
+    "n": 1395
+   },
+   "0.05": {
+    "RIS": 358.14,
+    "Degree": 347.38,
+    "Betweenness": 347.66,
+    "PageRank": 347.39,
+    "n": 1395
+   }
+  },
+  "candidates": "top 300 theo bac",
+  "beta": 0.01
+ },
+ "blocking": {
+  "scenario": "Dich bung phat o 1 san bay nuoc ngoai (xac suat ti le so chuyen toi VN); chon k san bay VN de sang loc (chan hoan toan); muc tieu: giam ky vong so san bay VN bi anh huong",
+  "n_vn_airports": 19,
+  "K": 6,
+  "sets": {
+   "Tham lam CELF": [
+    "SGN",
+    "HAN",
+    "DAD",
+    "PQC",
+    "HPH",
+    "VDH"
+   ],
+   "Nhiều chuyến quốc tế nhất": [
+    "HAN",
+    "SGN",
+    "DAD",
+    "PQC",
+    "CXR",
+    "HPH"
+   ],
+   "Degree": [
+    "HAN",
+    "SGN",
+    "PQC",
+    "CXR",
+    "DAD",
+    "HPH"
+   ],
+   "Betweenness": [
+    "HAN",
+    "SGN",
+    "PQC",
+    "CXR",
+    "DAD",
+    "HPH"
+   ],
+   "Ngẫu nhiên (TB 20 lần)": "20 tap ngau nhien"
+  },
+  "curves": {
+   "Tham lam CELF": [
+    5.52,
+    1.957,
+    0.513,
+    0.2,
+    0.057,
+    0.057,
+    0.057
+   ],
+   "Nhiều chuyến quốc tế nhất": [
+    5.52,
+    3.15,
+    0.513,
+    0.2,
+    0.057,
+    0.003,
+    0.003
+   ],
+   "Degree": [
+    5.52,
+    3.15,
+    0.513,
+    0.34,
+    0.257,
+    0.003,
+    0.003
+   ],
+   "Betweenness": [
+    5.52,
+    3.15,
+    0.513,
+    0.34,
+    0.257,
+    0.003,
+    0.003
+   ],
+   "Ngẫu nhiên (TB 20 lần)": [
+    5.67,
+    5.527,
+    4.672,
+    4.3,
+    3.767,
+    3.283,
+    2.966
+   ]
+  },
+  "greedy_info": {
+   "seconds": 0.43,
+   "evaluations": 43
+  },
+  "top_sources": {
+   "ICN": 0.113,
+   "BKK": 0.085,
+   "SIN": 0.06,
+   "KUL": 0.056,
+   "HKG": 0.052,
+   "TPE": 0.049,
+   "CAN": 0.037,
+   "PVG": 0.036
+  }
+ }
+}

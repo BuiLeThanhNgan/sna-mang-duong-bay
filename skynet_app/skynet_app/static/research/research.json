@@ -1,0 +1,281 @@
+{
+ "intro": "Thực nghiệm theo danh sách chủ đề của học phần trên dữ liệu tự thu thập (OpenSky, ACV). Mỗi thẻ: câu hỏi, đề xuất, chỉ số chính, kết luận và trường hợp thất bại.",
+ "pills": [
+  "Trục chính: <b>topic 3 + 17</b>",
+  "<b>11</b> topic",
+  "Dữ liệu tự thu thập: <b>OpenSky + ACV</b>",
+  "Mô hình <b>IC/LT</b>",
+  "Chia dữ liệu <b>theo thời gian</b>"
+ ],
+ "topics": [
+  {
+   "no": 1,
+   "title": "Phát hiện cộng đồng",
+   "img": "fig_cd_static.png",
+   "question": "Phương pháp nào cho cộng đồng chất lượng cao và ổn định trên các mạng có cấu trúc khác nhau?",
+   "proposal": "Leiden đa độ phân giải chọn γ theo độ ổn định (NMI giữa nhiều lần chạy).",
+   "kpis": [
+    [
+     "NMI LFR μ=0,5 (đề xuất)",
+     "0,314"
+    ],
+    [
+     "NMI LFR μ=0,5 (Leiden)",
+     "0,245"
+    ],
+    [
+     "Ổn định VN mở rộng",
+     "1,00 vs 0,70"
+    ]
+   ],
+   "verdict": "Trên LFR khó (μ = 0,5) đề xuất tăng NMI khoảng 28% so với Leiden; trên mạng VN mở rộng độ ổn định đạt 1,00 thay vì 0,70. Trên mạng dễ, mọi phương pháp tương đương.",
+   "fail": "Trên mạng toàn cầu Q giảm nhẹ (0,568 so với 0,588) vì γ được chọn ưu tiên ổn định; Label Propagation sụp về 1 cộng đồng trên mạng hình sao."
+  },
+  {
+   "no": 2,
+   "title": "Dự đoán liên kết (GAE/VGAE)",
+   "img": "fig_lp_static.png",
+   "question": "Biểu diễn nút học được có tốt hơn độ đo truyền thống không?",
+   "proposal": "Lai GAE + độ đo cấu trúc (CN, AA, PA) bằng hồi quy logistic học trên tập kiểm định.",
+   "kpis": [
+    [
+     "AUC toàn cầu (đề xuất)",
+     "0,982"
+    ],
+    [
+     "AUC toàn cầu (GAE)",
+     "0,977"
+    ],
+    [
+     "AP 1:10 VN mở rộng",
+     "0,840"
+    ]
+   ],
+   "verdict": "GAE vượt các độ đo truyền thống trên mạng toàn cầu; mô hình lai tốt nhất trên cả hai mạng đường bay (trên VN mở rộng chỉ nhỉnh Preferential Attachment rất ít).",
+   "fail": "Trên Les Misérables, Adamic–Adar (0,978) vẫn nhỉnh hơn mô hình lai (0,964); VGAE kém GAE trên mạng nhỏ VN."
+  },
+  {
+   "no": 3,
+   "title": "Tối đa hoá ảnh hưởng · trục chính",
+   "img": "fig_im3.png",
+   "imgs": [
+    "fig_im_seir.png",
+    "fig_im3.png"
+   ],
+   "demo": "#/epidemic",
+   "main": true,
+   "question": "Chọn k sân bay nguồn để một tác nhân (dịch bệnh, sự cố) lan rộng nhất, với chi phí tính toán thấp và chất lượng nghiệm kiểm chứng được?",
+   "proposal": "CC-CELF+: ứng viên lấy từ hai nguồn (5 đỉnh/cộng đồng Louvain + 3k đỉnh đầu của tham lam trên 2.000 tập RR thí điểm), rồi CELF.",
+   "kpis": [
+    [
+     "VN mở rộng: CC-CELF → CC-CELF+",
+     "29,7 → 36,2"
+    ],
+    [
+     "Toàn cầu: CELF → CC-CELF+",
+     "99,2 → 104,7 (11× nhanh)"
+    ],
+    [
+     "Chứng nhận RIS (toàn cầu)",
+     "≥ 85% tối ưu"
+    ],
+    [
+     "SEIR toàn cầu: CC-CELF+ / CELF / RIS thay thế",
+     "458 / 458 / 132"
+    ],
+    [
+     "Kiểm tra 10 tháng (SEIR): CC-CELF+ tốt nhất",
+     "10/10 tháng"
+    ],
+    [
+     "SEIR: thời gian CELF → CC-CELF+",
+     "621s → 70s"
+    ]
+   ],
+   "verdict": "Mạng toàn cầu và mạng Việt Nam, mô hình IC/LT và mô hình dịch bệnh SEIR, 3 hạt giống. CC-CELF+ sửa được thất bại của CC-CELF trên mạng hình sao và ổn định nhất trong nhóm dựa trên mô phỏng; cận trên theo dữ liệu chứng nhận nghiệm gần tối ưu hơn nhiều so với bảo đảm 63%.",
+   "fail": "Trên mô hình IC/LT, RIS vẫn tốt nhất và nhanh hơn hàng chục lần. Trên mô hình dịch bệnh SEIR (không có tập RR), RIS qua mô hình thay thế tụt mạnh còn CC-CELF+ ngang CELF; nhưng trên mạng VN nhỏ, CC-CELF+ không hơn được Degree."
+  },
+  {
+   "no": 4,
+   "title": "Ngăn chặn lan truyền",
+   "img": "fig_block_vn.png",
+   "question": "Đặt k điểm sàng lọc ở sân bay nào để chặn lan truyền từ nước ngoài vào Việt Nam?",
+   "proposal": "Tham lam + CELF trên phân bố nguồn theo lưu lượng quốc tế.",
+   "kpis": [
+    [
+     "Không chặn",
+     "5,52"
+    ],
+    [
+     "k = 1 tham lam (SGN)",
+     "1,96"
+    ],
+    [
+     "k = 1 heuristic (HAN)",
+     "3,15"
+    ]
+   ],
+   "verdict": "Một điểm sàng lọc nên đặt ở SGN (hub nội địa, −65%) thay vì HAN (cửa ngõ quốc tế lớn nhất, −43%).",
+   "fail": "Hàm giảm lan truyền không submodular nên tham lam không có bảo đảm (1 − 1/e); mạng nhỏ nên mọi chiến lược hội tụ từ k = 2."
+  },
+  {
+   "no": 5,
+   "title": "Cộng đồng trong mạng động",
+   "img": "fig_dyn.png",
+   "question": "Cộng đồng thay đổi thế nào theo ngày; làm sao vừa ổn định vừa phát hiện kịp sự kiện?",
+   "proposal": "Leiden trên đồ thị làm mượt theo thời gian + theo dõi danh tính cộng đồng bằng Jaccard.",
+   "kpis": [
+    [
+     "NMI ngày–ngày (đề xuất)",
+     "0,704"
+    ],
+    [
+     "NMI ngày–ngày (Leiden)",
+     "0,448"
+    ],
+    [
+     "NMI nhãn thật SBM",
+     "0,970"
+    ]
+   ],
+   "verdict": "Làm mượt tăng ổn định giữa các ngày khoảng 1,6 lần mà Q gần như không đổi; ít sự kiện giả nhất trên mạng tổng hợp.",
+   "fail": "Phát hiện sự kiện tách bị trễ; cộng đồng nội địa không có ý nghĩa thống kê so với mô hình rỗng (p = 0,18)."
+  },
+  {
+   "no": 11,
+   "title": "Cộng đồng đa lớp theo hãng bay",
+   "img": "fig_multilayer.png",
+   "question": "Kết hợp các lớp hãng bay có cho cộng đồng tốt hơn từng lớp riêng?",
+   "proposal": "Leiden multiplex với trọng số lớp học theo Q riêng × độ phủ của lớp.",
+   "kpis": [
+    [
+     "Ổn định (đề xuất)",
+     "0,955"
+    ],
+    [
+     "Ổn định (gộp lớp)",
+     "0,600"
+    ],
+    [
+     "NMI khi lớp VJ nhiễu 30%",
+     "0,57 vs 0,36"
+    ]
+   ],
+   "verdict": "Trọng số lớp học được cho phân hoạch gần như hoàn toàn ổn định và chịu nhiễu tốt hơn cách gộp lớp.",
+   "fail": "Q trên mạng gộp thấp hơn cách gộp lớp (0,121 so với 0,127) vì giảm trọng số các lớp nhỏ (Sun PhuQuoc, Vietravel)."
+  },
+  {
+   "no": 12,
+   "title": "Tối đa hoá ảnh hưởng đa lớp",
+   "img": "fig_im_ext.png",
+   "question": "Chọn nguồn có tính đến từng hãng bay có tốt hơn mạng gộp?",
+   "proposal": "RIS trên siêu đồ thị (sân bay, hãng) với xác suất chuyển hãng δ.",
+   "kpis": [
+    [
+     "δ = 0,05: đa lớp / gộp",
+     "28,8 / 28,0"
+    ],
+    [
+     "δ = 1: đa lớp / gộp",
+     "31,5 / 31,5"
+    ]
+   ],
+   "verdict": "Khi hành khách ít chuyển hãng (δ nhỏ), chọn nguồn theo từng lớp tốt hơn mạng gộp.",
+   "fail": "Từ δ = 1,0 trở lên, RIS trên mạng gộp tương đương hoặc nhỉnh hơn – mạng gần như một lớp."
+  },
+  {
+   "no": 14,
+   "title": "Dự đoán liên kết đa lớp và động",
+   "img": "fig_multilayer.png",
+   "question": "Lịch sử và các lớp khác giúp dự đoán (tuyến, hãng) ngày mai tốt đến đâu?",
+   "proposal": "Hồi quy logistic: lịch sử suy giảm theo thời gian + lịch sử các lớp khác + cấu trúc.",
+   "kpis": [
+    [
+     "AUC (đề xuất)",
+     "0,990"
+    ],
+    [
+     "AUC cặp mới (đề xuất)",
+     "0,862"
+    ],
+    [
+     "AUC cặp mới (cùng lớp)",
+     "0,691"
+    ]
+   ],
+   "verdict": "Thông tin từ các hãng khác giúp đoán cặp (tuyến, hãng) mới tốt hơn hẳn: AUC 0,86 so với 0,69.",
+   "fail": "Recall@K không vượt tần suất lịch sử vì lịch bay lặp lại rất đều hằng ngày."
+  },
+  {
+   "no": 15,
+   "title": "Ngân sách & chi phí không đồng nhất",
+   "img": "fig_im_ext.png",
+   "question": "Khi chi phí can thiệp mỗi sân bay khác nhau, chọn tập nào tối ưu?",
+   "proposal": "Tốt nhất của (tham lam, lợi ích/chi phí) rồi tinh chỉnh hoán đổi 1–1.",
+   "kpis": [
+    [
+     "B = 5: đề xuất",
+     "63,5"
+    ],
+    [
+     "B = 5: tham lam thường",
+     "39,1"
+    ],
+    [
+     "B = 5: Degree",
+     "14,9"
+    ]
+   ],
+   "verdict": "Tính đến chi phí tăng lan truyền 1,5–2 lần với cùng ngân sách; hoán đổi cải thiện thêm tới 6%.",
+   "fail": "Với ngân sách lớn (B = 20) hoán đổi không cải thiện được nghiệm lợi ích/chi phí."
+  },
+  {
+   "no": 16,
+   "title": "Ảnh hưởng có xét đa dạng cộng đồng",
+   "img": "fig_im_ext.png",
+   "question": "Chọn nguồn vừa lan rộng vừa phủ nhiều cộng đồng?",
+   "proposal": "Hàm mục tiêu σ + độ phủ cộng đồng bão hoà (đơn điệu, submodular).",
+   "kpis": [
+    [
+     "λ = 0,6: σ / phủ tối thiểu",
+     "106,1 / 5,1%"
+    ],
+    [
+     "λ = 0: σ / phủ tối thiểu",
+     "107,2 / 0,04%"
+    ],
+    [
+     "Xoay vòng cộng đồng",
+     "102,8 / 5,8%"
+    ]
+   ],
+   "verdict": "Chỉ mất khoảng 1% lan truyền để phủ đủ 8/8 cộng đồng; vượt chiến lược xoay vòng về σ.",
+   "fail": "Chiến lược xoay vòng có độ phủ tối thiểu nhỉnh hơn một chút (5,8% so với 5,1%)."
+  },
+  {
+   "no": 17,
+   "title": "Tối ưu submodular · trục chính",
+   "img": "fig_im2_runtime.png",
+   "main": true,
+   "question": "Giảm chi phí chọn nguồn mà vẫn giữ chất lượng – với giả định lý thuyết được kiểm tra?",
+   "proposal": "Trả lời 6 câu hỏi lý thuyết: hàm mục tiêu, đơn điệu, submodular, ràng buộc, bảo đảm, đánh đổi.",
+   "kpis": [
+    [
+     "Vi phạm submodular, MC R=50 / 200 / 1000",
+     "17,5% / 7,5% / 2,5%"
+    ],
+    [
+     "Ước lượng RR (hàm phủ)",
+     "0%"
+    ],
+    [
+     "Bảo đảm",
+     "1 − 1/e; (1 − 1/e)/2"
+    ]
+   ],
+   "verdict": "Tối đa hoá (IC, LT), đa dạng bão hoà: có bảo đảm (1 − 1/e); ngân sách: tốt nhất-của-hai ≥ (1 − 1/e)/2; chặn lan truyền: không submodular – tham lam chỉ là heuristic.",
+   "fail": "Hàm σ thật submodular, nhưng ước lượng Monte Carlo mà CELF thực sự tối ưu thì không (7,5% vi phạm ở R = 200) – giải thích vì sao CELF có bảo đảm vẫn thua CC-CELF trên mạng toàn cầu."
+  }
+ ],
+ "note": "Chi tiết trong Chương 12–13 của báo cáo; mã nguồn: run_*.py trong thư mục đồ án."
+}

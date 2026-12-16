@@ -1,0 +1,330 @@
+{
+ "raw_records": 69785,
+ "flight_days": [
+  "2026-11-13",
+  "2026-11-14",
+  "2026-11-15",
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28"
+ ],
+ "analysed_days": [
+  "2026-11-13",
+  "2026-11-14",
+  "2026-11-15",
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27"
+ ],
+ "dropped_days": {
+  "2026-11-12": 6,
+  "2026-11-18": 119,
+  "2026-11-19": 8,
+  "2026-11-28": 896
+ },
+ "domestic_flights": 11291,
+ "international_records": 18418,
+ "unmapped_place_names_top": [
+  [
+   "Seoul",
+   1989
+  ],
+  [
+   "Bangkok",
+   1673
+  ],
+  [
+   "Singapore",
+   1160
+  ],
+  [
+   "Kuala Lumpur",
+   1109
+  ],
+  [
+   "Taipei",
+   965
+  ],
+  [
+   "Hong Kong",
+   944
+  ],
+  [
+   "Guangzhou",
+   659
+  ],
+  [
+   "Shanghai",
+   633
+  ],
+  [
+   "Tokyo",
+   558
+  ],
+  [
+   "Manila",
+   509
+  ],
+  [
+   "Shenzhen",
+   463
+  ],
+  [
+   "Busan",
+   458
+  ]
+ ],
+ "international_flights_unique": 18418,
+ "top_international_routes": [
+  [
+   "Hồ Chí Minh - Bangkok",
+   298
+  ],
+  [
+   "Seoul - Hà Nội",
+   296
+  ],
+  [
+   "Bangkok - Hồ Chí Minh",
+   287
+  ],
+  [
+   "Hồ Chí Minh - Singapore",
+   264
+  ],
+  [
+   "Bangkok - Hà Nội",
+   261
+  ],
+  [
+   "Singapore - Hồ Chí Minh",
+   258
+  ],
+  [
+   "Hà Nội - Bangkok",
+   250
+  ],
+  [
+   "Hà Nội - Seoul",
+   245
+  ],
+  [
+   "Hà Nội - Hong Kong",
+   244
+  ],
+  [
+   "Hồ Chí Minh - Seoul",
+   231
+  ],
+  [
+   "Kuala Lumpur - Hồ Chí Minh",
+   230
+  ],
+  [
+   "Seoul - Hồ Chí Minh",
+   230
+  ],
+  [
+   "Hồ Chí Minh - Kuala Lumpur",
+   229
+  ],
+  [
+   "Hà Nội - Taipei",
+   200
+  ],
+  [
+   "Hồ Chí Minh - Taipei",
+   190
+  ],
+  [
+   "Taipei - Hồ Chí Minh",
+   182
+  ],
+  [
+   "Seoul - Đà Nẵng",
+   180
+  ],
+  [
+   "Bangkok - Đà Nẵng",
+   177
+  ],
+  [
+   "Đà Nẵng - Seoul",
+   177
+  ],
+  [
+   "Taipei - Hà Nội",
+   174
+  ]
+ ],
+ "airline_share": {
+  "Vietjet Air": 4506,
+  "Vietnam Airlines": 3598,
+  "9G": 1576,
+  "VASCO": 631,
+  "Vietravel Airlines": 598,
+  "Pacific Airlines": 363,
+  "CH": 5,
+  "3S": 4,
+  "N5": 4,
+  "TT": 3,
+  "SU": 1,
+  "N7": 1,
+  "IZ": 1
+ },
+ "cancel_rate_total": 0.1031,
+ "cancel_rate_by_airline": {
+  "VASCO": 0.086,
+  "3S": 0.0,
+  "9G": 0.0012,
+  "Pacific Airlines": 0.0099,
+  "CH": 0.0,
+  "IZ": 0.0,
+  "N5": 0.0,
+  "N7": 0.0,
+  "SU": 0.0,
+  "TT": 0.0,
+  "Vietjet Air": 0.137,
+  "Vietnam Airlines": 0.1258,
+  "Vietravel Airlines": 0.003
+ },
+ "status_counts_records": {
+  "Chuyến bay đã đóng": 7499,
+  "Chuyến bay đang mở": 4495,
+  "Chưa xác định": 4218,
+  "Đã hủy chuyến": 1426,
+  "Đã cất cánh": 49,
+  "Đã hạ cánh": 46,
+  "Đã đóng quầy check-in": 2
+ },
+ "top_routes": {
+  "HAN – SGN": 1760,
+  "DAD – HAN": 996,
+  "DAD – SGN": 955,
+  "SGN – VII": 924,
+  "PQC – SGN": 795,
+  "HPH – SGN": 665,
+  "SGN – VCS": 531,
+  "SGN – THD": 471,
+  "HAN – PQC": 399,
+  "CXR – HAN": 379,
+  "HUI – SGN": 255,
+  "DLI – HAN": 238,
+  "CXR – SGN": 214,
+  "DLI – SGN": 199,
+  "HAN – VCA": 184
+ },
+ "flights_per_day": {
+  "2026-11-13": 835,
+  "2026-11-14": 829,
+  "2026-11-15": 841,
+  "2026-11-16": 845,
+  "2026-11-17": 856,
+  "2026-11-20": 891,
+  "2026-11-21": 885,
+  "2026-11-22": 889,
+  "2026-11-23": 869,
+  "2026-11-24": 905,
+  "2026-11-25": 890,
+  "2026-11-26": 869,
+  "2026-11-27": 887
+ },
+ "busiest_hours": {
+  "00": 62,
+  "01": 35,
+  "02": 30,
+  "03": 30,
+  "04": 59,
+  "05": 355,
+  "06": 556,
+  "07": 719,
+  "08": 654,
+  "09": 761,
+  "10": 517,
+  "11": 699,
+  "12": 564,
+  "13": 680,
+  "14": 613,
+  "15": 752,
+  "16": 613,
+  "17": 617,
+  "18": 790,
+  "19": 598,
+  "20": 595,
+  "21": 432,
+  "22": 364,
+  "23": 196
+ },
+ "source_match": {
+  "ca_2_phia": 7878,
+  "chi_phia_den": 1728,
+  "chi_phia_di": 1685
+ },
+ "cleaning": [
+  {
+   "step": "1. Loai ban ghi trung (cao lap lai; cung chuyen o 2 san bay)",
+   "before": 69785,
+   "removed": 32619,
+   "after": 37166,
+   "note": "moi ngay bay cao 2 lan; giu ban moi nhat"
+  },
+  {
+   "step": "2. Loai ban ghi thieu so hieu / chang bay / gio bay",
+   "before": 37166,
+   "removed": 95,
+   "after": 37071,
+   "note": ""
+  },
+  {
+   "step": "3. Chi giu chuyen thuong mai (so hieu IATA hop le)",
+   "before": 37071,
+   "removed": 911,
+   "after": 36160,
+   "note": "loai 00xxx, CHxxx: chuyen thue chuyen / truc thang"
+  },
+  {
+   "step": "4. Chi giu chuyen NOI DIA (ca 2 dau la san bay Viet Nam)",
+   "before": 36160,
+   "removed": 18425,
+   "after": 17735,
+   "note": "18418 ban ghi quoc te tach rieng"
+  },
+  {
+   "step": "5. Ghep ban ghi phia di + phia den thanh chuyen bay duy nhat",
+   "before": 17735,
+   "removed": 3999,
+   "after": 13736,
+   "note": "9074 chuyen co du lieu ca 2 san bay; 4662 chuyen chi co 1 phia"
+  },
+  {
+   "step": "6. Loai chuyen bay bi huy",
+   "before": 13736,
+   "removed": 1416,
+   "after": 12320,
+   "note": "ti le huy chung 10.3%"
+  },
+  {
+   "step": "7. Chi giu ngay bay day du (>= 70% trung vi so chuyen/ngay)",
+   "before": 12320,
+   "removed": 1029,
+   "after": 11291,
+   "note": "bo ngay le: 2026-11-12 (6 chuyen), 2026-11-18 (119 chuyen), 2026-11-19 (8 chuyen), 2026-11-28 (896 chuyen)"
+  }
+ ]
+}

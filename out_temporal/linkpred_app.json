@@ -1,0 +1,225 @@
+{
+ "world": {
+  "held_out": 1046,
+  "negatives": 1046,
+  "frac": 0.1,
+  "repeats": 1,
+  "methods": {
+   "RA": {
+    "name": "Resource Allocation",
+    "auc": 0.952,
+    "auc_sd": 0.0,
+    "ap": 0.9785
+   },
+   "AA": {
+    "name": "Adamic–Adar",
+    "auc": 0.9497,
+    "auc_sd": 0.0,
+    "ap": 0.976
+   },
+   "CN": {
+    "name": "Common Neighbors",
+    "auc": 0.9466,
+    "auc_sd": 0.0,
+    "ap": 0.977
+   },
+   "JC": {
+    "name": "Jaccard",
+    "auc": 0.9363,
+    "auc_sd": 0.0,
+    "ap": 0.9519
+   },
+   "PA": {
+    "name": "Preferential Attachment",
+    "auc": 0.9076,
+    "auc_sd": 0.0,
+    "ap": 0.9243
+   }
+  },
+  "temporal": {
+   "top": 200,
+   "hit_top": 112,
+   "hit_random_2hop": 15,
+   "n_months": 10
+  }
+ },
+ "vn": {
+  "held_out": 5,
+  "negatives": 5,
+  "frac": 0.1,
+  "repeats": 30,
+  "methods": {
+   "RA": {
+    "name": "Resource Allocation",
+    "auc": 0.7367,
+    "auc_sd": 0.1577,
+    "ap": 0.8623
+   },
+   "AA": {
+    "name": "Adamic–Adar",
+    "auc": 0.7287,
+    "auc_sd": 0.161,
+    "ap": 0.8537
+   },
+   "CN": {
+    "name": "Common Neighbors",
+    "auc": 0.716,
+    "auc_sd": 0.1534,
+    "ap": 0.8738
+   },
+   "JC": {
+    "name": "Jaccard",
+    "auc": 0.452,
+    "auc_sd": 0.1316,
+    "ap": 0.61
+   },
+   "PA": {
+    "name": "Preferential Attachment",
+    "auc": 0.8453,
+    "auc_sd": 0.1451,
+    "ap": 0.893
+   }
+  },
+  "temporal": null
+ },
+ "vnintl": {
+  "held_out": 33,
+  "negatives": 33,
+  "frac": 0.1,
+  "repeats": 30,
+  "methods": {
+   "RA": {
+    "name": "Resource Allocation",
+    "auc": 0.6796,
+    "auc_sd": 0.0707,
+    "ap": 0.7864
+   },
+   "AA": {
+    "name": "Adamic–Adar",
+    "auc": 0.6699,
+    "auc_sd": 0.0707,
+    "ap": 0.7727
+   },
+   "CN": {
+    "name": "Common Neighbors",
+    "auc": 0.6393,
+    "auc_sd": 0.0696,
+    "ap": 0.807
+   },
+   "JC": {
+    "name": "Jaccard",
+    "auc": 0.3477,
+    "auc_sd": 0.0747,
+    "ap": 0.4179
+   },
+   "PA": {
+    "name": "Preferential Attachment",
+    "auc": 0.789,
+    "auc_sd": 0.0677,
+    "ap": 0.8806
+   }
+  },
+  "temporal": null
+ },
+ "ext": {
+  "held_out": 3000,
+  "negatives": 3000,
+  "frac": 0.1,
+  "repeats": 1,
+  "methods": {
+   "RA": {
+    "name": "Resource Allocation",
+    "auc": 0.9437,
+    "auc_sd": 0.0,
+    "ap": 0.9887
+   },
+   "AA": {
+    "name": "Adamic–Adar",
+    "auc": 0.9435,
+    "auc_sd": 0.0,
+    "ap": 0.9883
+   },
+   "CN": {
+    "name": "Common Neighbors",
+    "auc": 0.942,
+    "auc_sd": 0.0,
+    "ap": 0.9892
+   },
+   "JC": {
+    "name": "Jaccard",
+    "auc": 0.9392,
+    "auc_sd": 0.0,
+    "ap": 0.9794
+   },
+   "PA": {
+    "name": "Preferential Attachment",
+    "auc": 0.8629,
+    "auc_sd": 0.0,
+    "ap": 0.878
+   }
+  },
+  "temporal": null
+ },
+ "han_top": [
+  [
+   "LHR",
+   0.4348,
+   23,
+   true
+  ],
+  [
+   "YVR",
+   0.3396,
+   19,
+   false
+  ],
+  [
+   "SFO",
+   0.3333,
+   21,
+   false
+  ],
+  [
+   "MAA",
+   0.3222,
+   15,
+   false
+  ],
+  [
+   "HEL",
+   0.3095,
+   20,
+   false
+  ],
+  [
+   "LAX",
+   0.306,
+   22,
+   false
+  ],
+  [
+   "YYZ",
+   0.3031,
+   19,
+   false
+  ],
+  [
+   "FCO",
+   0.2815,
+   19,
+   false
+  ],
+  [
+   "AKL",
+   0.2554,
+   12,
+   false
+  ],
+  [
+   "CRK",
+   0.2468,
+   14,
+   false
+  ]
+ ]
+}

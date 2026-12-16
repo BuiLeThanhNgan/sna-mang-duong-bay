@@ -1,0 +1,169 @@
+id,iata,name,city,country,lat,lon,type
+ADD,ADD,Addis Ababa Bole International Airport,Addis Ababa,Ethiopia,8.97789,38.799301,large_airport
+AKX,AKX,Aktobe International Airport,Aktobe,Kazakhstan,50.248116,57.204144,large_airport
+ALA,ALA,Almaty International Airport,Almaty,Kazakhstan,43.354267,77.042828,large_airport
+AMD,AMD,Sardar Vallabh Patel International Airport,Ahmedabad,India,23.0772,72.634697,large_airport
+AMM,AMM,Queen Alia International Airport,Amman,Jordan,31.7226009369,35.9931983948,large_airport
+AMS,AMS,Amsterdam Airport Schiphol,Amsterdam,Netherlands,52.308601,4.76389,large_airport
+ANC,ANC,Ted Stevens Anchorage International Airport,Anchorage,United States,61.179004,-149.992561,large_airport
+ASB,ASB,Ashgabat International Airport,Ashgabat,Turkmenistan,37.986801,58.361,large_airport
+AUH,AUH,Zayed International Airport,Abu Dhabi,United Arab Emirates,24.440966,54.649237,large_airport
+BAH,BAH,Bahrain International Airport,Manama,Bahrain,26.267295,50.63764,large_airport
+BAX,BAX,Barnaul Gherman Titov International Airport,Barnaul,Russia,53.361285,83.539701,large_airport
+BKI,BKI,Kota Kinabalu International Airport,Kota Kinabalu,Malaysia,5.932743,116.049324,large_airport
+BKK,BKK,Suvarnabhumi Airport,Bangkok,Thailand,13.6811,100.747002,large_airport
+BLR,BLR,Kempegowda International Airport Bengaluru,Bengaluru,India,13.1979,77.706299,large_airport
+BMV,BMV,Buon Ma Thuot Airport,Buôn Ma Thuột,Viet Nam,12.6683,108.12,airport
+BNE,BNE,Brisbane International Airport,Brisbane,Australia,-27.38419914245605,153.11700439453125,large_airport
+BOM,BOM,Chhatrapati Shivaji Maharaj International Airport,Mumbai,India,19.088699,72.867897,large_airport
+BQS,BQS,Ignatyevo Airport,Blagoveschensk,Russia,50.426723,127.415502,medium_airport
+BSZ,BSZ,Manas International Airport,Bishkek,Kyrgyzstan,43.061298,74.4776,large_airport
+BWN,BWN,Brunei International Airport,Bandar Seri Begawan,Brunei,4.9442,114.928001,large_airport
+CAN,CAN,Guangzhou Baiyun International Airport,Guangzhou (Huadu),China,23.392401,113.299004,large_airport
+CCU,CCU,Netaji Subhash Chandra Bose International Airport,Kolkata,India,22.654012,88.44765,large_airport
+CDG,CDG,Charles de Gaulle International Airport,"Paris (Roissy-en-France, Val-d'Oise)",France,49.00896,2.554117,large_airport
+CEB,CEB,Mactan Cebu International Airport,Cebu City/Lapu-Lapu City,Philippines,10.309261,123.97974,large_airport
+CGK,CGK,Soekarno-Hatta International Airport,Jakarta,Indonesia,-6.12557,106.655998,large_airport
+CGO,CGO,Zhengzhou Xinzheng International Airport,Zhengzhou,China,34.526497,113.849165,large_airport
+CIT,CIT,Shymkent International Airport,Shymkent,Kazakhstan,42.365021,69.47564,large_airport
+CJJ,CJJ,Cheongju International Airport/Cheongju Air Base (K-59/G-513),Cheongju,South Korea,36.71556,127.500289,large_airport
+CJU,CJU,Jeju International Airport,Jeju City,South Korea,33.512058,126.492548,large_airport
+CKG,CKG,Chongqing Jiangbei International Airport,Chongqing,China,29.712254,106.651895,large_airport
+CMB,CMB,Bandaranaike International Colombo Airport,Colombo,Sri Lanka,7.180759906768799,79.88410186767578,large_airport
+CNX,CNX,Chiang Mai International Airport,Chiang Mai,Thailand,18.7667999268,98.962600708,large_airport
+CPH,CPH,Copenhagen Kastrup Airport,Copenhagen,Denmark,55.617900848389,12.656000137329,large_airport
+CRK,CRK,Clark International Airport / Clark Air Base,Mabalacat,Philippines,15.186,120.559998,large_airport
+CSX,CSX,Changsha Huanghua International Airport,Changsha (Changsha),China,28.189199,113.220001,large_airport
+CTU,CTU,Chengdu Shuangliu International Airport,Chengdu (Shuangliu),China,30.558257,103.945966,large_airport
+CXR,CXR,Cam Ranh International Airport,Nha Trang,Viet Nam,11.9982,109.219,airport
+CZX,CZX,Changzhou Benniu International Airport,Changzhou,China,31.920485,119.77546,medium_airport
+DAC,DAC,Hazrat Shahjalal International Airport,Dhaka,Bangladesh,23.843347,90.397783,large_airport
+DAD,DAD,Da Nang International Airport,Đà Nẵng,Viet Nam,16.0439,108.199,airport
+DEL,DEL,Indira Gandhi International Airport,New Delhi,India,28.55563,77.09519,large_airport
+DIN,DIN,Dien Bien Phu Airport,Điện Biên,Viet Nam,21.3975,103.008,airport
+DLI,DLI,Lien Khuong Airport,Đà Lạt,Viet Nam,11.7506,108.367,airport
+DOH,DOH,Hamad International Airport,Doha,Qatar,25.273056,51.608056,large_airport
+DPS,DPS,Denpasar I Gusti Ngurah Rai International Airport,"Kuta, Badung",Indonesia,-8.748409,115.167123,large_airport
+DXB,DXB,Dubai International Airport,Dubai,United Arab Emirates,25.24979,55.370992,large_airport
+DYG,DYG,Zhangjiajie Hehua International Airport,Zhangjiajie (Yongding),China,29.104749,110.442786,large_airport
+EHU,EHU,Ezhou Huahu International Airport,Ezhou,China,30.341178,115.03926,large_airport
+ENH,ENH,Enshi Xujiaping Airport,Enshi (Enshi),China,30.320299,109.485001,medium_airport
+FOC,FOC,Fuzhou Changle International Airport,Fuzhou (Changle),China,25.929254,119.672524,large_airport
+FRA,FRA,Frankfurt Main Airport,Frankfurt am Main,Germany,50.026706,8.55835,large_airport
+FSZ,FSZ,Mount Fuji Shizuoka Airport,Makinohara / Shimada,Japan,34.795022,138.190976,large_airport
+FUK,FUK,Fukuoka Airport,Fukuoka,Japan,33.585899353027344,130.4510040283203,large_airport
+GND,GND,Maurice Bishop International Airport,Saint George's,Grenada,12.003996,-61.785302,large_airport
+HAK,HAK,Haikou Meilan International Airport,Haikou (Meilan),China,19.9349,110.459,large_airport
+HAN,HAN,Noi Bai International Airport,Hà Nội,Viet Nam,21.2212,105.807,airport
+HGH,HGH,Hangzhou Xiaoshan International Airport,Hangzhou,China,30.23609,120.428865,large_airport
+HIJ,HIJ,Hiroshima Airport,Hiroshima,Japan,34.4361,132.919006,large_airport
+HKG,HKG,Hong Kong International Airport,Hong Kong,Hong Kong,22.31184,113.914862,large_airport
+HKT,HKT,Phuket International Airport,Phuket,Thailand,8.113257,98.3174,large_airport
+HNL,HNL,Daniel K. Inouye International Airport,"Honolulu, Oahu",United States,21.318387,-157.92567,large_airport
+HPH,HPH,Cat Bi International Airport,Hải Phòng,Viet Nam,20.8174,106.7243,airport
+HUI,HUI,Phu Bai International Airport,Huế,Viet Nam,16.4006,107.7041,airport
+HYD,HYD,Rajiv Gandhi International Airport,Hyderabad,India,17.231318,78.429855,large_airport
+ICN,ICN,Incheon International Airport,Seoul,South Korea,37.469101,126.450996,large_airport
+IKT,IKT,Irkutsk International Airport,Irkutsk,Russia,52.266707,104.395563,large_airport
+IST,IST,İstanbul Airport,Istanbul,Turkey,41.274874,28.732136,large_airport
+JHB,JHB,Senai International Airport,Johor Bahru,Malaysia,1.64131,103.669998,large_airport
+KCH,KCH,Kuching International Airport,Kuching,Malaysia,1.487364,110.352859,large_airport
+KHH,KHH,Kaohsiung International Airport,Kaohsiung (Xiaogang),Taiwan,22.577101,120.349998,large_airport
+KHV,KHV,Khabarovsk Novy Airport,Khabarovsk,Russia,48.528338,135.188588,medium_airport
+KIJ,KIJ,Niigata Airport,Niigata,Japan,37.954166,139.112189,large_airport
+KIX,KIX,Kansai International Airport,Osaka,Japan,34.427299,135.244003,large_airport
+KJA,KJA,Krasnoyarsk International Airport,Krasnoyarsk,Russia,56.175743,92.485788,large_airport
+KMG,KMG,Kunming Changshui International Airport,Kunming,China,25.110313,102.936743,large_airport
+KOS,KOS,Sihanouk International Airport,Preah Sihanouk,Cambodia,10.570557,103.632067,large_airport
+KSN,KSN,Kostanay International Airport,Kostanay,Kazakhstan,53.206902,63.550301,large_airport
+KTI,KTI,Techo International Airport,Phnom Penh (Boeng Khyang),Cambodia,11.359987,104.921272,large_airport
+KTW,KTW,Katowice Wojciech Korfanty International Airport,Katowice,Poland,50.476015,19.080705,large_airport
+KUL,KUL,Kuala Lumpur International Airport,Sepang,Malaysia,2.74558,101.709999,large_airport
+KWE,KWE,Guiyang Longdongbao International Airport,Guiyang (Nanming),China,26.541805,106.80402,large_airport
+KWL,KWL,Guilin Liangjiang International Airport,Guilin (Lingui),China,25.219828,110.039553,large_airport
+KZN,KZN,Kazan International Airport,Kazan,Russia,55.606201,49.278702,large_airport
+LBU,LBU,Labuan Airport,Labuan,Malaysia,5.301667,115.248333,medium_airport
+LED,LED,Pulkovo Airport,St. Petersburg,Russia,59.800301,30.262501,large_airport
+LEJ,LEJ,Leipzig/Halle Airport,Schkeuditz,Germany,51.420657,12.232705,large_airport
+LHR,LHR,London Heathrow Airport,London,United Kingdom,51.470748,-0.459909,large_airport
+LHW,LHW,Lanzhou Zhongchuan International Airport,Lanzhou (Yongdeng),China,36.515202,103.620003,large_airport
+LJG,LJG,Lijiang Sanyi International Airport,Lijiang,China,26.677483,100.244944,large_airport
+LPQ,LPQ,Luang Phabang International Airport,Luang Phabang,Laos,19.904273,102.167191,large_airport
+LUX,LUX,Luxembourg-Findel International Airport,Luxembourg,Luxembourg,49.626845,6.212134,large_airport
+MAA,MAA,Chennai International Airport,Chennai,India,12.990005,80.169296,large_airport
+MEL,MEL,Melbourne Airport,Melbourne,Australia,-37.670732,144.837898,large_airport
+MFM,MFM,Macau International Airport,Nossa Senhora do Carmo,Macau,22.149599,113.592003,large_airport
+MNL,MNL,Ninoy Aquino International Airport,Manila (Pasay),Philippines,14.5086,121.019997,large_airport
+MSQ,MSQ,Minsk National Airport,Minsk,Belarus,53.888071,28.039964,large_airport
+MUC,MUC,Munich Airport,Munich,Germany,48.353802,11.7861,large_airport
+MXP,MXP,Milan Malpensa International Airport,Ferno (VA),Italy,45.6306,8.72811,large_airport
+NGO,NGO,Chubu Centrair International Airport,Tokoname,Japan,34.858398,136.804993,large_airport
+NKG,NKG,Nanjing Lukou International Airport,Nanjing,China,31.735032,118.865949,large_airport
+NMI,NMI,Navi Mumbai International Airport,Navi Mumbai,India,18.984597,73.065253,large_airport
+NNG,NNG,Nanning Wuxu International Airport,Nanning (Jiangnan),China,22.598071,108.181922,large_airport
+NOZ,NOZ,Spichenkovo Airport,Novokuznetsk,Russia,53.811401,86.877197,medium_airport
+NQZ,NQZ,Nursultan Nazarbayev International Airport,Astana,Kazakhstan,51.027035,71.467094,large_airport
+NRT,NRT,Narita International Airport,Narita,Japan,35.76858,140.388714,large_airport
+NVI,NVI,Navoi International Airport,Navoi,Uzbekistan,40.117599,65.172658,medium_airport
+NYT,NYT,Nay Pyi Taw International Airport,Naypyitaw,Myanmar,19.623501,96.200996,large_airport
+ORD,ORD,Chicago O'Hare International Airport,Chicago,United States,41.9786,-87.9048,large_airport
+OSL,OSL,Oslo-Gardermoen International Airport,Oslo (Gardermoen),Norway,60.193901,11.1004,large_airport
+OTP,OTP,Bucharest Henri Coandă International Airport,Otopeni,Romania,44.571792,26.103285,large_airport
+OVB,OVB,Novosibirsk Tolmachevo Airport,Novosibirsk,Russia,55.019756,82.618675,large_airport
+PBH,PBH,Paro International Airport,Paro,Bhutan,27.4032,89.424599,large_airport
+PEK,PEK,Beijing Capital International Airport,Beijing,China,40.077349,116.596702,large_airport
+PEN,PEN,Penang International Airport,Penang,Malaysia,5.296303,100.276185,large_airport
+PER,PER,Perth International Airport,Perth,Australia,-31.94029998779297,115.96700286865234,large_airport
+PKX,PKX,Beijing Daxing International Airport,Beijing,China,39.501289,116.413967,large_airport
+PKZ,PKZ,Pakse International Airport,Pakse,Laos,15.133973,105.779871,large_airport
+POZ,POZ,Poznań-Ławica Airport,Poznań,Poland,52.421598,16.823359,large_airport
+PQC,PQC,Phu Quoc International Airport,Phú Quốc,Viet Nam,10.1698,103.9935,airport
+PRG,PRG,Václav Havel Airport Prague,Prague,Czech Republic,50.100874,14.259911,large_airport
+PUS,PUS,Gimhae International Airport,Busan,South Korea,35.179501,128.938004,large_airport
+PVG,PVG,Shanghai Pudong International Airport,Shanghai (Pudong),China,31.1434,121.805,large_airport
+PXU,PXU,Pleiku Airport,Pleiku,Viet Nam,14.0045,108.017,airport
+RGN,RGN,Yangon International Airport,Yangon,Myanmar,16.907300949099998,96.1332015991,large_airport
+RMO,RMO,Chişinău International Airport,Chişinău,Moldova,46.92774,28.931704,large_airport
+RMQ,RMQ,Taichung International Airport / Ching Chuang Kang Air Base,Taichung (Qingshui),Taiwan,24.2647,120.621002,large_airport
+RMS,RMS,Ramstein Air Base,Ramstein-Miesenbach,Germany,49.436901,7.60028,medium_airport
+SAI,SAI,Siem Reap-Angkor International Airport,Siem Reap,Cambodia,13.36974,104.223831,large_airport
+SFO,SFO,San Francisco International Airport,San Francisco,United States,37.619806,-122.374821,large_airport
+SGN,SGN,Tan Son Nhat International Airport,Hồ Chí Minh,Viet Nam,10.8188,106.652,airport
+SIN,SIN,Singapore Changi Airport,Singapore,Singapore,1.35019,103.994003,large_airport
+SUB,SUB,Juanda International Airport,Surabaya,Indonesia,-7.37983,112.787003,large_airport
+SVO,SVO,Sheremetyevo International Airport,Moscow,Russia,55.977486,37.386677,large_airport
+SVX,SVX,Koltsovo Airport,Yekaterinburg,Russia,56.743099212646,60.802700042725,large_airport
+SYD,SYD,Sydney Kingsford Smith International Airport,Sydney (Mascot),Australia,-33.946098,151.177002,large_airport
+SZX,SZX,Shenzhen Bao'an International Airport,Shenzhen,China,22.639474,113.803262,large_airport
+TAE,TAE,Daegu International Airport,Daegu,South Korea,35.894394,128.656989,large_airport
+TAO,TAO,Qingdao Jiaodong International Airport,Qingdao (Jiaozhou),China,36.361953,120.088171,large_airport
+TAS,TAS,Tashkent International Airport,Tashkent,Uzbekistan,41.2579,69.281197,large_airport
+TBB,TBB,Dong Tac Airport,Tuy Hòa,Viet Nam,13.0496,109.334,airport
+TBS,TBS,Tbilisi International Airport,Tbilisi,Georgia,41.669201,44.9547,large_airport
+TEL,TEL,Telupid Airport,Telupid,Malaysia,5.62861,117.125999,small_airport
+THD,THD,Tho Xuan Airport,Thanh Hóa,Viet Nam,19.9017,105.4678,airport
+TLV,TLV,Ben Gurion International Airport,Tel Aviv,Israel,32.011398,34.8867,large_airport
+TNA,TNA,Jinan Yaoqiang International Airport,Jinan (Licheng),China,36.857201,117.216003,large_airport
+TNN,TNN,Tainan International Airport / Tainan Air Base,Tainan (Rende),Taiwan,22.950399,120.206001,large_airport
+TPE,TPE,Taiwan Taoyuan International Airport,Taoyuan,Taiwan,25.0777,121.233002,large_airport
+TSN,TSN,Tianjin Binhai International Airport,Tianjin,China,39.1244010925,117.346000671,large_airport
+TXN,TXN,Huangshan Tunxi International Airport,Huangshan,China,29.733299,118.255997,large_airport
+UBN,UBN,Ulaanbaatar Chinggis Khaan International Airport,Ulaanbaatar (Sergelen),Mongolia,47.646916,106.819833,large_airport
+UFA,UFA,Ufa International Airport,Ufa,Russia,54.557499,55.874401,large_airport
+UIH,UIH,Phu Cat Airport,Quy Nhơn,Viet Nam,13.955,109.042,airport
+VCA,VCA,Can Tho International Airport,Cần Thơ,Viet Nam,10.0834,105.7094,airport
+VCL,VCL,Chu Lai Airport,Chu Lai,Viet Nam,15.4033,108.706,airport
+VCS,VCS,Con Dao Airport,Côn Đảo,Viet Nam,8.7318,106.633,airport
+VDH,VDH,Dong Hoi Airport,Đồng Hới,Viet Nam,17.515,106.5906,airport
+VII,VII,Vinh Airport,Vinh,Viet Nam,18.7376,105.671,airport
+VNS,VNS,Lal Bahadur Shastri International Airport,Varanasi,India,25.452171,82.862549,large_airport
+VTE,VTE,Wattay International Airport,Vientiane,Laos,17.985052,102.566692,large_airport
+VVO,VVO,Vladivostok International Airport,Artyom,Russia,43.396256,132.148155,large_airport
+WAW,WAW,Warsaw Chopin Airport,Warsaw,Poland,52.165699,20.9671,large_airport
+WDS,WDS,Shiyan Wudangshan Airport,Shiyan (Maojian),China,32.592889,110.906296,medium_airport
+WNZ,WNZ,Wenzhou Longwan International Airport,Wenzhou (Longwan),China,27.910572,120.853465,large_airport
+WSI,WSI,Western Sydney International (Nancy-Bird Walton) Airport,Sydney,Australia,-33.883461,150.712981,large_airport
+WUH,WUH,Wuhan Tianhe International Airport,Wuhan (Huangpi),China,30.774798,114.213723,large_airport
+XIY,XIY,Xi'an Xianyang International Airport,Xi'an,China,34.442207,108.762385,large_airport
+XMN,XMN,Xiamen Gaoqi International Airport,Xiamen,China,24.543889,118.127454,large_airport
+YYA,YYA,Yueyang Sanhe Airport,Yueyang (Yueyanglou),China,29.311699,113.281574,medium_airport

@@ -1,0 +1,51 @@
+[
+ {
+  "step": "1. Loai ban ghi trung lap",
+  "before": 74864,
+  "removed": 3390,
+  "after": 71474,
+  "note": "chuyen co trong ca /departure va /arrival hoac /all"
+ },
+ {
+  "step": "2. Loai chuyen thieu san bay di hoac den",
+  "before": 71474,
+  "removed": 20642,
+  "after": 50832,
+  "note": "ADS-B khong bat duoc luc cat/ha canh"
+ },
+ {
+  "step": "3. Loai chuyen di = den",
+  "before": 50832,
+  "removed": 9637,
+  "after": 41195,
+  "note": ""
+ },
+ {
+  "step": "4. Loai chuyen cach san bay > 20 km",
+  "before": 41195,
+  "removed": 1358,
+  "after": 39837,
+  "note": ""
+ },
+ {
+  "step": "5. Loai thoi gian bay < 15 phut hoac > 20 gio",
+  "before": 39837,
+  "removed": 2646,
+  "after": 37191,
+  "note": ""
+ },
+ {
+  "step": "6. Chi giu san bay medium/large",
+  "before": 37191,
+  "removed": 11948,
+  "after": 25243,
+  "note": ""
+ },
+ {
+  "step": "7. Chi giu chuyen cua hang hang khong (callsign AAA123)",
+  "before": 25243,
+  "removed": 2633,
+  "after": 22610,
+  "note": ""
+ }
+]

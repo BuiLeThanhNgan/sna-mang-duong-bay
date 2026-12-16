@@ -1,0 +1,130 @@
+{
+ "setup": [
+  "  Bai toan: dung cac ngay < t du doan cap san bay CO chuyen bay vao ngay t.  Chia theo thoi gian -> khong ro ri du lieu tuong lai.",
+  "  Baseline: Common Neighbors, Jaccard, Adamic-Adar, Resource Allocation, Preferential Attachment, Tan suat lich su,",
+  "            Node2Vec (p = q = 1) + Logistic Regression (dac trung Hadamard).",
+  "  De xuat : Ket hop dac trung cau truc + tan suat lich su -> Logistic Regression; bien the them Node2Vec de kiem tra (ablation).",
+  "            Bo phan loai hoc tren ngay t-1 (dac trung tinh tu cac ngay < t-1), danh gia tren ngay t.",
+  "  Lay mau am: cap khong co chuyen ngay t, ti le 5:1; them danh gia rieng TUYEN MOI (chua tung xuat hien) - truong hop kho.",
+  "  Chi so: AUC, Average Precision, Precision@K (K = so tuyen that).",
+  "Chay: python run_lp_v2.py -> out_temporal/lp_v2.json, fig_lp_v2.png"
+ ],
+ "summary": {
+  "noi_dia": {
+   "Adamic–Adar": {
+    "AUC": 0.7412,
+    "AP": 0.6316,
+    "P@K": 0.6528,
+    "AUC_tuyen_moi": 0.7924
+   },
+   "Common Neighbors": {
+    "AUC": 0.7202,
+    "AP": 0.5744,
+    "P@K": 0.6081,
+    "AUC_tuyen_moi": 0.7966
+   },
+   "Jaccard": {
+    "AUC": 0.3269,
+    "AP": 0.2148,
+    "P@K": 0.1209,
+    "AUC_tuyen_moi": 0.4195
+   },
+   "Kết hợp + Node2Vec": {
+    "AUC": 0.9948,
+    "AP": 0.9853,
+    "P@K": 0.954,
+    "AUC_tuyen_moi": 0.8898
+   },
+   "Kết hợp cấu trúc + lịch sử (đề xuất)": {
+    "AUC": 0.9984,
+    "AP": 0.9954,
+    "P@K": 0.9723,
+    "AUC_tuyen_moi": 0.9492
+   },
+   "Node2Vec + LR": {
+    "AUC": 0.8815,
+    "AP": 0.756,
+    "P@K": 0.7085,
+    "AUC_tuyen_moi": 0.8602
+   },
+   "Preferential Attachment": {
+    "AUC": 0.9481,
+    "AP": 0.859,
+    "P@K": 0.801,
+    "AUC_tuyen_moi": 0.9343
+   },
+   "Resource Allocation": {
+    "AUC": 0.7464,
+    "AP": 0.6463,
+    "P@K": 0.6528,
+    "AUC_tuyen_moi": 0.7924
+   },
+   "Tần suất lịch sử": {
+    "AUC": 0.9955,
+    "AP": 0.9909,
+    "P@K": 0.9723,
+    "AUC_tuyen_moi": 0.5
+   }
+  },
+  "mo_rong": {
+   "Adamic–Adar": {
+    "AUC": 0.7417,
+    "AP": 0.5328,
+    "P@K": 0.5039,
+    "AUC_tuyen_moi": 0.4411
+   },
+   "Common Neighbors": {
+    "AUC": 0.7179,
+    "AP": 0.4526,
+    "P@K": 0.453,
+    "AUC_tuyen_moi": 0.4215
+   },
+   "Jaccard": {
+    "AUC": 0.3481,
+    "AP": 0.1274,
+    "P@K": 0.0042,
+    "AUC_tuyen_moi": 0.2613
+   },
+   "Kết hợp + Node2Vec": {
+    "AUC": 0.9287,
+    "AP": 0.8501,
+    "P@K": 0.7821,
+    "AUC_tuyen_moi": 0.5899
+   },
+   "Kết hợp cấu trúc + lịch sử (đề xuất)": {
+    "AUC": 0.9926,
+    "AP": 0.9854,
+    "P@K": 0.9598,
+    "AUC_tuyen_moi": 0.6894
+   },
+   "Node2Vec + LR": {
+    "AUC": 0.5952,
+    "AP": 0.3609,
+    "P@K": 0.345,
+    "AUC_tuyen_moi": 0.5642
+   },
+   "Preferential Attachment": {
+    "AUC": 0.9831,
+    "AP": 0.9484,
+    "P@K": 0.8971,
+    "AUC_tuyen_moi": 0.4654
+   },
+   "Resource Allocation": {
+    "AUC": 0.7471,
+    "AP": 0.5436,
+    "P@K": 0.5326,
+    "AUC_tuyen_moi": 0.4464
+   },
+   "Tần suất lịch sử": {
+    "AUC": 0.9888,
+    "AP": 0.9778,
+    "P@K": 0.9649,
+    "AUC_tuyen_moi": 0.5
+   }
+  }
+ },
+ "new_routes": {
+  "noi_dia": 3,
+  "mo_rong": 45
+ }
+}

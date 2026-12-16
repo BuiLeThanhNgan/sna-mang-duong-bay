@@ -1,0 +1,33 @@
+# ---- Khoá API: KHÔNG BAO GIỜ đưa lên GitHub ----
+credentials.json
+
+# ---- Dữ liệu thô (lớn; tải lại bằng các script crawl_*.py) ----
+raw/*
+!raw/airports.csv
+!raw/countries.csv
+raw_acv/
+raw_season/
+raw_covid/
+*.zip
+*.rar
+*.gz
+
+# ---- Bản cũ / trùng lặp ----
+SNA_CapNhat/
+SNA_MoRong/
+/skynet_app/*
+!/skynet_app/skynet_app/
+data_social/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- Hệ điều hành / Office ----
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

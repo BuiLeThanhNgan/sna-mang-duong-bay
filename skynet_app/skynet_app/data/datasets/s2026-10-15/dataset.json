@@ -1,0 +1,35 @@
+{
+ "key": "s2026-10-15",
+ "label": "Tháng 10 · mùa thu (15/10/2026)",
+ "short": "T10 · Thu",
+ "group": "Theo tháng (toàn cầu, 1 ngày)",
+ "order": 19,
+ "source": "OpenSky Network",
+ "scope": "world",
+ "season": "Thu",
+ "date": "2026-10-15",
+ "featured": [
+  "ORD",
+  "AMS"
+ ],
+ "days": 1,
+ "period_text": "15/10/2026",
+ "desc": "Một ngày đại diện mùa thu (2026-10-15): /flights/all 12 khung 2 giờ + 20 hub.",
+ "community_names": {
+  "0": "Mỹ · ORD/DFW",
+  "1": "Châu Âu · AMS/CDG",
+  "2": "Châu Á · DXB/ICN",
+  "3": "Mỹ · DEN/LAX",
+  "4": "Úc · SYD/AKL",
+  "5": "Canada · YVR/YYC",
+  "6": "Na Uy · OSL/BGO",
+  "7": "Brazil · GRU/GIG",
+  "8": "Pháp · CFE/SYT",
+  "9": "Mỹ · HNL/OGG",
+  "10": "Colombia · BOG/AUA",
+  "11": "Puerto Rico · SJU/STT",
+  "12": "Mỹ · SKF/FSM",
+  "13": "Nam Mỹ · SCL/AEP",
+  "14": "Pháp · TUF/PIS"
+ }
+}

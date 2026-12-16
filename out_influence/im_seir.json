@@ -1,0 +1,218 @@
+{
+ "setup": {
+  "K": 5,
+  "T_ngay": 30,
+  "nguong_o_dich": 20,
+  "ca_ban_dau": 20,
+  "dan_so": 200000,
+  "b": 0.5,
+  "sigma": 0.3333333333333333,
+  "gamma": 0.2,
+  "R0": 2.5,
+  "ghe_moi_chuyen": 150,
+  "R_chon": 40,
+  "R_danh_gia": 300
+ },
+ "VN mở rộng": {
+  "n": 168,
+  "routes": 641,
+  "beta_IC_thay_the": 0.2,
+  "methods": {
+   "Degree (lưu lượng)": {
+    "f_TB": 96.46,
+    "f_SD": 0.0,
+    "giay_TB": 0.0,
+    "danh_gia": null,
+    "tap": [
+     "SGN",
+     "HAN",
+     "DAD",
+     "PQC",
+     "CXR"
+    ]
+   },
+   "PageRank": {
+    "f_TB": 96.46,
+    "f_SD": 0.0,
+    "giay_TB": 0.0,
+    "danh_gia": null,
+    "tap": [
+     "SGN",
+     "HAN",
+     "DAD",
+     "PQC",
+     "CXR"
+    ]
+   },
+   "Ngẫu nhiên": {
+    "f_TB": 18.26,
+    "f_SD": 6.36,
+    "giay_TB": 0.0,
+    "danh_gia": null,
+    "tap": [
+     "NVI",
+     "LED",
+     "DXB",
+     "FSZ",
+     "TBB"
+    ]
+   },
+   "RIS trên IC thay thế": {
+    "f_TB": 68.55,
+    "f_SD": 0.48,
+    "giay_TB": 0.88,
+    "danh_gia": 20000,
+    "tap": [
+     "SGN",
+     "LUX",
+     "DAC",
+     "WDS",
+     "TEL"
+    ],
+    "beta_IC": 0.2
+   },
+   "CELF (SEIR)": {
+    "f_TB": 96.46,
+    "f_SD": 0.0,
+    "giay_TB": 7.45,
+    "danh_gia": 237,
+    "tap": [
+     "HAN",
+     "SGN",
+     "PQC",
+     "DAD",
+     "CXR"
+    ]
+   },
+   "CC-CELF (SEIR)": {
+    "f_TB": 96.46,
+    "f_SD": 0.0,
+    "giay_TB": 1.98,
+    "danh_gia": 38,
+    "tap": [
+     "HAN",
+     "SGN",
+     "PQC",
+     "DAD",
+     "CXR"
+    ],
+    "ung_vien": 15
+   },
+   "CC-CELF+ (đề xuất)": {
+    "f_TB": 96.08,
+    "f_SD": 0.53,
+    "giay_TB": 2.26,
+    "danh_gia": 53,
+    "tap": [
+     "HAN",
+     "SGN",
+     "PQC",
+     "DAD",
+     "CXR"
+    ],
+    "ung_vien": 29
+   }
+  }
+ },
+ "Toàn cầu": {
+  "n": 1395,
+  "routes": 14775,
+  "beta_IC_thay_the": 0.1,
+  "methods": {
+   "Degree (lưu lượng)": {
+    "f_TB": 428.34,
+    "f_SD": 0.0,
+    "giay_TB": 0.0,
+    "danh_gia": null,
+    "tap": [
+     "KORD",
+     "KATL",
+     "KDFW",
+     "KDEN",
+     "KLAX"
+    ]
+   },
+   "PageRank": {
+    "f_TB": 452.56,
+    "f_SD": 0.0,
+    "giay_TB": 0.0,
+    "danh_gia": null,
+    "tap": [
+     "KORD",
+     "KATL",
+     "KDFW",
+     "EHAM",
+     "LFPG"
+    ]
+   },
+   "Ngẫu nhiên": {
+    "f_TB": 47.94,
+    "f_SD": 38.71,
+    "giay_TB": 0.0,
+    "danh_gia": null,
+    "tap": [
+     "LFLI",
+     "KROC",
+     "KBTV",
+     "KDET",
+     "RCNN"
+    ]
+   },
+   "RIS trên IC thay thế": {
+    "f_TB": 132.28,
+    "f_SD": 0.52,
+    "giay_TB": 6.88,
+    "danh_gia": 20000,
+    "tap": [
+     "CYUL",
+     "KZZV",
+     "SCEL",
+     "KSGH",
+     "ESOW"
+    ],
+    "beta_IC": 0.1
+   },
+   "CELF (SEIR)": {
+    "f_TB": 457.7,
+    "f_SD": 0.0,
+    "giay_TB": 620.81,
+    "danh_gia": 1587,
+    "tap": [
+     "KORD",
+     "EGLL",
+     "KLAX",
+     "KATL",
+     "EDDF"
+    ]
+   },
+   "CC-CELF (SEIR)": {
+    "f_TB": 457.7,
+    "f_SD": 0.0,
+    "giay_TB": 62.83,
+    "danh_gia": 111,
+    "tap": [
+     "KORD",
+     "EGLL",
+     "KLAX",
+     "KATL",
+     "EDDF"
+    ],
+    "ung_vien": 40
+   },
+   "CC-CELF+ (đề xuất)": {
+    "f_TB": 458.18,
+    "f_SD": 2.25,
+    "giay_TB": 70.36,
+    "danh_gia": 125,
+    "tap": [
+     "KORD",
+     "EGLL",
+     "KLAX",
+     "KATL",
+     "EDDF"
+    ],
+    "ung_vien": 54
+   }
+  }
+ }
+}

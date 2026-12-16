@@ -1,0 +1,106 @@
+{
+ "world": {
+  "Degree (lưu lượng)": {
+   "ids": [
+    "KORD",
+    "KATL",
+    "KDFW",
+    "KDEN",
+    "KLAX"
+   ],
+   "giay": 0.0
+  },
+  "PageRank": {
+   "ids": [
+    "KORD",
+    "KATL",
+    "KDFW",
+    "EHAM",
+    "LFPG"
+   ],
+   "giay": 0.0
+  },
+  "RIS trên IC thay thế": {
+   "ids": [
+    "CYUL",
+    "KZZV",
+    "SCEL",
+    "KSGH",
+    "ESOW"
+   ],
+   "giay": 6.88
+  },
+  "CELF (SEIR)": {
+   "ids": [
+    "KORD",
+    "EGLL",
+    "KLAX",
+    "KATL",
+    "EDDF"
+   ],
+   "giay": 620.81
+  },
+  "CC-CELF+ (đề xuất)": {
+   "ids": [
+    "KORD",
+    "EGLL",
+    "KLAX",
+    "KATL",
+    "EDDF"
+   ],
+   "giay": 70.36
+  }
+ },
+ "vnintl": {
+  "Degree (lưu lượng)": {
+   "ids": [
+    "SGN",
+    "HAN",
+    "DAD",
+    "PQC",
+    "CXR"
+   ],
+   "giay": 0.0
+  },
+  "PageRank": {
+   "ids": [
+    "SGN",
+    "HAN",
+    "DAD",
+    "PQC",
+    "CXR"
+   ],
+   "giay": 0.0
+  },
+  "RIS trên IC thay thế": {
+   "ids": [
+    "SGN",
+    "LUX",
+    "DAC",
+    "WDS",
+    "TEL"
+   ],
+   "giay": 0.88
+  },
+  "CELF (SEIR)": {
+   "ids": [
+    "HAN",
+    "SGN",
+    "PQC",
+    "DAD",
+    "CXR"
+   ],
+   "giay": 7.45
+  },
+  "CC-CELF+ (đề xuất)": {
+   "ids": [
+    "HAN",
+    "SGN",
+    "PQC",
+    "DAD",
+    "CXR"
+   ],
+   "giay": 2.26
+  }
+ }
+}

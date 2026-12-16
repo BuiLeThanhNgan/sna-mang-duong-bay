@@ -1,0 +1,1721 @@
+{
+ "setup": {
+  "K_IC": 10,
+  "K_SEIR": 5,
+  "beta_IC": 0.01,
+  "beta_IC_thay_the_SEIR": 0.1,
+  "R_danh_gia": 300
+ },
+ "months": {
+  "2026-01-15": {
+   "n": 975,
+   "tuyen": 4681,
+   "IC": {
+    "Degree": {
+     "sigma": 69.35,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "LHR",
+      "DEN",
+      "LAX",
+      "AMS",
+      "CDG",
+      "JFK",
+      "FRA"
+     ]
+    },
+    "PageRank": {
+     "sigma": 69.86,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "LHR",
+      "DEN",
+      "AMS",
+      "CDG",
+      "LAX",
+      "FRA",
+      "MAD"
+     ]
+    },
+    "CC-CELF": {
+     "sigma": 73.29,
+     "giay": 1.1,
+     "tap": [
+      "ORD",
+      "AMS",
+      "CDG",
+      "HKG",
+      "LAX",
+      "ATL",
+      "SYD",
+      "DEN",
+      "MAD",
+      "DXB"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma": 73.29,
+     "giay": 1.2,
+     "tap": [
+      "ORD",
+      "AMS",
+      "CDG",
+      "HKG",
+      "LAX",
+      "ATL",
+      "SYD",
+      "DEN",
+      "MAD",
+      "DXB"
+     ]
+    },
+    "RIS": {
+     "sigma": 74.61,
+     "giay": 0.1,
+     "tap": [
+      "ORD",
+      "LHR",
+      "IST",
+      "DEN",
+      "HKG",
+      "CDG",
+      "AMS",
+      "DFW",
+      "SYD",
+      "ATL"
+     ]
+    }
+   },
+   "SEIR": {
+    "Degree": {
+     "o_dich": 348.02,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "LHR",
+      "DEN"
+     ]
+    },
+    "PageRank": {
+     "o_dich": 348.02,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "LHR",
+      "DEN"
+     ]
+    },
+    "RIS trên IC thay thế": {
+     "o_dich": 121.64,
+     "giay": 5.6,
+     "tap": [
+      "IST",
+      "CGH",
+      "TTN",
+      "CRG",
+      "PSA"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "o_dich": 358.53,
+     "giay": 17.8,
+     "tap": [
+      "ORD",
+      "LHR",
+      "ATL",
+      "AMS",
+      "DFW"
+     ]
+    }
+   }
+  },
+  "2026-02-15": {
+   "n": 932,
+   "tuyen": 4515,
+   "IC": {
+    "Degree": {
+     "sigma": 68.81,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX",
+      "LHR",
+      "JFK",
+      "FRA",
+      "MAD",
+      "CDG"
+     ]
+    },
+    "PageRank": {
+     "sigma": 69.73,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LHR",
+      "LAX",
+      "FRA",
+      "JFK",
+      "MAD",
+      "AMS"
+     ]
+    },
+    "CC-CELF": {
+     "sigma": 74.39,
+     "giay": 1.5,
+     "tap": [
+      "ORD",
+      "LHR",
+      "MAD",
+      "IST",
+      "DEN",
+      "DXB",
+      "DFW",
+      "BKK",
+      "SYD",
+      "HND"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma": 74.39,
+     "giay": 1.5,
+     "tap": [
+      "ORD",
+      "LHR",
+      "MAD",
+      "IST",
+      "DEN",
+      "DXB",
+      "DFW",
+      "BKK",
+      "SYD",
+      "HND"
+     ]
+    },
+    "RIS": {
+     "sigma": 72.58,
+     "giay": 0.1,
+     "tap": [
+      "ORD",
+      "LHR",
+      "IST",
+      "DEN",
+      "SYD",
+      "MAD",
+      "CDG",
+      "BKK",
+      "ATL",
+      "FUK"
+     ]
+    }
+   },
+   "SEIR": {
+    "Degree": {
+     "o_dich": 320.39,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX"
+     ]
+    },
+    "PageRank": {
+     "o_dich": 344.35,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LHR"
+     ]
+    },
+    "RIS trên IC thay thế": {
+     "o_dich": 141.25,
+     "giay": 5.2,
+     "tap": [
+      "IST",
+      "CGH",
+      "MZG",
+      "LICZ",
+      "ORN"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "o_dich": 355.09,
+     "giay": 18.8,
+     "tap": [
+      "LHR",
+      "DFW",
+      "LAX",
+      "ORD",
+      "CDG"
+     ]
+    }
+   }
+  },
+  "2026-03-15": {
+   "n": 885,
+   "tuyen": 4381,
+   "IC": {
+    "Degree": {
+     "sigma": 70.48,
+     "giay": 0,
+     "tap": [
+      "ATL",
+      "ORD",
+      "DEN",
+      "DFW",
+      "LAX",
+      "LHR",
+      "AMS",
+      "FRA",
+      "CDG",
+      "JFK"
+     ]
+    },
+    "PageRank": {
+     "sigma": 71.41,
+     "giay": 0,
+     "tap": [
+      "ATL",
+      "ORD",
+      "DEN",
+      "DFW",
+      "AMS",
+      "LAX",
+      "LHR",
+      "CDG",
+      "FRA",
+      "MAD"
+     ]
+    },
+    "CC-CELF": {
+     "sigma": 71.48,
+     "giay": 1.4,
+     "tap": [
+      "LAX",
+      "LHR",
+      "ORD",
+      "DEN",
+      "DFW",
+      "HKG",
+      "FRA",
+      "CDG",
+      "BOG",
+      "SYD"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma": 71.48,
+     "giay": 1.6,
+     "tap": [
+      "LAX",
+      "LHR",
+      "ORD",
+      "DEN",
+      "DFW",
+      "HKG",
+      "FRA",
+      "CDG",
+      "BOG",
+      "SYD"
+     ]
+    },
+    "RIS": {
+     "sigma": 74.74,
+     "giay": 0.1,
+     "tap": [
+      "ORD",
+      "LHR",
+      "DEN",
+      "AMS",
+      "SYD",
+      "MAD",
+      "HND",
+      "DFW",
+      "HKG",
+      "IST"
+     ]
+    }
+   },
+   "SEIR": {
+    "Degree": {
+     "o_dich": 313.59,
+     "giay": 0,
+     "tap": [
+      "ATL",
+      "ORD",
+      "DEN",
+      "DFW",
+      "LAX"
+     ]
+    },
+    "PageRank": {
+     "o_dich": 338.31,
+     "giay": 0,
+     "tap": [
+      "ATL",
+      "ORD",
+      "DEN",
+      "DFW",
+      "AMS"
+     ]
+    },
+    "RIS trên IC thay thế": {
+     "o_dich": 165.94,
+     "giay": 5.6,
+     "tap": [
+      "FRA",
+      "ATH",
+      "HMO",
+      "GRB",
+      "DUA"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "o_dich": 356.25,
+     "giay": 17.7,
+     "tap": [
+      "LHR",
+      "ORD",
+      "LAX",
+      "AMS",
+      "DFW"
+     ]
+    }
+   }
+  },
+  "2026-04-15": {
+   "n": 995,
+   "tuyen": 4890,
+   "IC": {
+    "Degree": {
+     "sigma": 74.79,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX",
+      "AMS",
+      "CDG",
+      "LHR",
+      "JFK",
+      "MAD"
+     ]
+    },
+    "PageRank": {
+     "sigma": 74.8,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "AMS",
+      "DFW",
+      "CDG",
+      "DEN",
+      "LHR",
+      "LAX",
+      "MAD",
+      "JFK"
+     ]
+    },
+    "CC-CELF": {
+     "sigma": 76.94,
+     "giay": 1.9,
+     "tap": [
+      "ORD",
+      "AMS",
+      "DEN",
+      "HND",
+      "MLB",
+      "OGG",
+      "DFW",
+      "CDG",
+      "SYD",
+      "MAD"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma": 75.51,
+     "giay": 2.3,
+     "tap": [
+      "ORD",
+      "AMS",
+      "DEN",
+      "HND",
+      "MLB",
+      "KEDC",
+      "OGG",
+      "DFW",
+      "CDG",
+      "SYD"
+     ]
+    },
+    "RIS": {
+     "sigma": 79.2,
+     "giay": 0.1,
+     "tap": [
+      "ORD",
+      "LHR",
+      "AMS",
+      "DEN",
+      "SYD",
+      "CDG",
+      "HND",
+      "MAD",
+      "HKG",
+      "DFW"
+     ]
+    }
+   },
+   "SEIR": {
+    "Degree": {
+     "o_dich": 334.97,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX"
+     ]
+    },
+    "PageRank": {
+     "o_dich": 370.67,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "AMS",
+      "DFW",
+      "CDG"
+     ]
+    },
+    "RIS trên IC thay thế": {
+     "o_dich": 62.21,
+     "giay": 5.8,
+     "tap": [
+      "PHL",
+      "VCT",
+      "ISM",
+      "KIX",
+      "TYS"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "o_dich": 372.07,
+     "giay": 21.1,
+     "tap": [
+      "LAX",
+      "AMS",
+      "ORD",
+      "CDG",
+      "LHR"
+     ]
+    }
+   }
+  },
+  "2026-05-15": {
+   "n": 1043,
+   "tuyen": 5295,
+   "IC": {
+    "Degree": {
+     "sigma": 84.22,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX",
+      "AMS",
+      "CDG",
+      "LHR",
+      "FRA",
+      "JFK"
+     ]
+    },
+    "PageRank": {
+     "sigma": 84.44,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "AMS",
+      "CDG",
+      "LAX",
+      "FRA",
+      "LHR",
+      "MAD"
+     ]
+    },
+    "CC-CELF": {
+     "sigma": 87.0,
+     "giay": 1.1,
+     "tap": [
+      "DEN",
+      "FRA",
+      "DFW",
+      "HKG",
+      "HND",
+      "AMS",
+      "JFK",
+      "ATL",
+      "CDG",
+      "AKL"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma": 87.0,
+     "giay": 1.4,
+     "tap": [
+      "DEN",
+      "FRA",
+      "DFW",
+      "HKG",
+      "HND",
+      "AMS",
+      "JFK",
+      "ATL",
+      "CDG",
+      "AKL"
+     ]
+    },
+    "RIS": {
+     "sigma": 89.08,
+     "giay": 0.2,
+     "tap": [
+      "ORD",
+      "LHR",
+      "AMS",
+      "DFW",
+      "HKG",
+      "FRA",
+      "SIN",
+      "DEN",
+      "SYD",
+      "CDG"
+     ]
+    }
+   },
+   "SEIR": {
+    "Degree": {
+     "o_dich": 391.19,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX"
+     ]
+    },
+    "PageRank": {
+     "o_dich": 410.36,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "AMS"
+     ]
+    },
+    "RIS trên IC thay thế": {
+     "o_dich": 71.81,
+     "giay": 6.5,
+     "tap": [
+      "SIN",
+      "CGH",
+      "SAW",
+      "MRY",
+      "ORN"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "o_dich": 416.87,
+     "giay": 21.6,
+     "tap": [
+      "ORD",
+      "LHR",
+      "ATL",
+      "AMS",
+      "DFW"
+     ]
+    }
+   }
+  },
+  "2026-06-15": {
+   "n": 1072,
+   "tuyen": 5473,
+   "IC": {
+    "Degree": {
+     "sigma": 83.75,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX",
+      "AMS",
+      "CDG",
+      "LHR",
+      "FRA",
+      "JFK"
+     ]
+    },
+    "PageRank": {
+     "sigma": 85.83,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "AMS",
+      "LAX",
+      "CDG",
+      "FRA",
+      "LHR",
+      "MAD"
+     ]
+    },
+    "CC-CELF": {
+     "sigma": 85.36,
+     "giay": 1.6,
+     "tap": [
+      "ORD",
+      "CDG",
+      "MAD",
+      "LAX",
+      "ATL",
+      "LHR",
+      "SYD",
+      "ICN",
+      "SKG",
+      "AKL"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma": 88.36,
+     "giay": 2.1,
+     "tap": [
+      "ORD",
+      "IST",
+      "FRA",
+      "DEN",
+      "LAX",
+      "SYD",
+      "AMS",
+      "SKG",
+      "MAD",
+      "DFW"
+     ]
+    },
+    "RIS": {
+     "sigma": 90.11,
+     "giay": 0.2,
+     "tap": [
+      "ORD",
+      "LHR",
+      "IST",
+      "DEN",
+      "SIN",
+      "MAD",
+      "SYD",
+      "FRA",
+      "HND",
+      "DFW"
+     ]
+    }
+   },
+   "SEIR": {
+    "Degree": {
+     "o_dich": 406.37,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX"
+     ]
+    },
+    "PageRank": {
+     "o_dich": 426.14,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "AMS"
+     ]
+    },
+    "RIS trên IC thay thế": {
+     "o_dich": 66.51,
+     "giay": 6.8,
+     "tap": [
+      "SIN",
+      "ZAG",
+      "HUF",
+      "MGB",
+      "BWH"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "o_dich": 440.55,
+     "giay": 21.1,
+     "tap": [
+      "ORD",
+      "AMS",
+      "LAX",
+      "LHR",
+      "JFK"
+     ]
+    }
+   }
+  },
+  "2026-07-15": {
+   "n": 1119,
+   "tuyen": 5895,
+   "IC": {
+    "Degree": {
+     "sigma": 87.7,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX",
+      "AMS",
+      "CDG",
+      "FRA",
+      "LHR",
+      "JFK"
+     ]
+    },
+    "PageRank": {
+     "sigma": 88.68,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "AMS",
+      "DFW",
+      "DEN",
+      "CDG",
+      "FRA",
+      "LAX",
+      "LHR",
+      "MAD"
+     ]
+    },
+    "CC-CELF": {
+     "sigma": 90.67,
+     "giay": 2.5,
+     "tap": [
+      "ORD",
+      "CDG",
+      "ICN",
+      "DFW",
+      "AMS",
+      "MAD",
+      "HKG",
+      "DEN",
+      "SYD",
+      "PIE"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma": 90.46,
+     "giay": 2.3,
+     "tap": [
+      "ORD",
+      "CDG",
+      "ICN",
+      "DFW",
+      "AMS",
+      "MAD",
+      "HKG",
+      "DEN",
+      "SYD",
+      "SGR"
+     ]
+    },
+    "RIS": {
+     "sigma": 92.88,
+     "giay": 0.2,
+     "tap": [
+      "ORD",
+      "LHR",
+      "DFW",
+      "CDG",
+      "HKG",
+      "MAD",
+      "SYD",
+      "DEN",
+      "AMS",
+      "HND"
+     ]
+    }
+   },
+   "SEIR": {
+    "Degree": {
+     "o_dich": 418.65,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX"
+     ]
+    },
+    "PageRank": {
+     "o_dich": 444.49,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "AMS",
+      "DFW",
+      "DEN"
+     ]
+    },
+    "RIS trên IC thay thế": {
+     "o_dich": 105.27,
+     "giay": 7.2,
+     "tap": [
+      "DOH",
+      "KAJ",
+      "UHE",
+      "EML",
+      "AGC"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "o_dich": 460.97,
+     "giay": 27.5,
+     "tap": [
+      "LHR",
+      "ORD",
+      "AMS",
+      "LAX",
+      "FRA"
+     ]
+    }
+   }
+  },
+  "2026-08-15": {
+   "n": 1022,
+   "tuyen": 5333,
+   "IC": {
+    "Degree": {
+     "sigma": 80.73,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "LAX",
+      "AMS",
+      "DEN",
+      "FRA",
+      "LHR",
+      "CDG",
+      "JFK"
+     ]
+    },
+    "PageRank": {
+     "sigma": 81.84,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "AMS",
+      "FRA",
+      "LAX",
+      "DEN",
+      "CDG",
+      "LHR",
+      "MAD"
+     ]
+    },
+    "CC-CELF": {
+     "sigma": 82.01,
+     "giay": 1.3,
+     "tap": [
+      "ORD",
+      "LHR",
+      "AMS",
+      "DFW",
+      "ICN",
+      "BKK",
+      "CDG",
+      "JFK",
+      "FRA",
+      "DXB"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma": 80.66,
+     "giay": 1.5,
+     "tap": [
+      "ORD",
+      "LHR",
+      "AMS",
+      "DFW",
+      "ICN",
+      "BKK",
+      "CDG",
+      "JFK",
+      "FRA",
+      "YWG"
+     ]
+    },
+    "RIS": {
+     "sigma": 84.29,
+     "giay": 0.2,
+     "tap": [
+      "ORD",
+      "LHR",
+      "FRA",
+      "DFW",
+      "IST",
+      "SYD",
+      "ATL",
+      "MAD",
+      "BKK",
+      "HND"
+     ]
+    }
+   },
+   "SEIR": {
+    "Degree": {
+     "o_dich": 423.12,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "LAX",
+      "AMS"
+     ]
+    },
+    "PageRank": {
+     "o_dich": 424.06,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "AMS",
+      "FRA"
+     ]
+    },
+    "RIS trên IC thay thế": {
+     "o_dich": 191.01,
+     "giay": 6.8,
+     "tap": [
+      "FRA",
+      "SDU",
+      "MGW",
+      "ETSH",
+      "YDT"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "o_dich": 431.09,
+     "giay": 21.1,
+     "tap": [
+      "ORD",
+      "AMS",
+      "LAX",
+      "LHR",
+      "DFW"
+     ]
+    }
+   }
+  },
+  "2026-09-15": {
+   "n": 1123,
+   "tuyen": 5730,
+   "IC": {
+    "Degree": {
+     "sigma": 88.37,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX",
+      "AMS",
+      "CDG",
+      "LHR",
+      "FRA",
+      "JFK"
+     ]
+    },
+    "PageRank": {
+     "sigma": 91.0,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "AMS",
+      "DFW",
+      "DEN",
+      "CDG",
+      "LAX",
+      "FRA",
+      "LHR",
+      "MAD"
+     ]
+    },
+    "CC-CELF": {
+     "sigma": 92.62,
+     "giay": 1.6,
+     "tap": [
+      "ORD",
+      "AMS",
+      "HKG",
+      "CDG",
+      "DEN",
+      "ATL",
+      "DAB",
+      "MAD",
+      "SYD",
+      "YLW"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma": 92.1,
+     "giay": 2.2,
+     "tap": [
+      "ORD",
+      "AMS",
+      "HKG",
+      "CDG",
+      "DEN",
+      "ATL",
+      "DAB",
+      "KRP",
+      "MAD",
+      "SYD"
+     ]
+    },
+    "RIS": {
+     "sigma": 94.42,
+     "giay": 0.2,
+     "tap": [
+      "ORD",
+      "LHR",
+      "SIN",
+      "CDG",
+      "DEN",
+      "AMS",
+      "ICN",
+      "SYD",
+      "DFW",
+      "MAD"
+     ]
+    }
+   },
+   "SEIR": {
+    "Degree": {
+     "o_dich": 413.35,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX"
+     ]
+    },
+    "PageRank": {
+     "o_dich": 432.95,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "AMS",
+      "DFW",
+      "DEN"
+     ]
+    },
+    "RIS trên IC thay thế": {
+     "o_dich": 110.04,
+     "giay": 7.7,
+     "tap": [
+      "DXB",
+      "GON",
+      "AEP",
+      "RAO",
+      "NKX"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "o_dich": 449.44,
+     "giay": 28.1,
+     "tap": [
+      "ORD",
+      "LHR",
+      "ATL",
+      "MAD",
+      "CDG"
+     ]
+    }
+   }
+  },
+  "2026-10-15": {
+   "n": 1117,
+   "tuyen": 5771,
+   "IC": {
+    "Degree": {
+     "sigma": 90.55,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX",
+      "AMS",
+      "LHR",
+      "CDG",
+      "FRA",
+      "JFK"
+     ]
+    },
+    "PageRank": {
+     "sigma": 91.08,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "AMS",
+      "CDG",
+      "LAX",
+      "LHR",
+      "FRA",
+      "MAD"
+     ]
+    },
+    "CC-CELF": {
+     "sigma": 91.32,
+     "giay": 2.0,
+     "tap": [
+      "ORD",
+      "FRA",
+      "SYD",
+      "LHR",
+      "DFW",
+      "AMS",
+      "ICN",
+      "YLW",
+      "YEG",
+      "SKG"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "sigma": 91.32,
+     "giay": 2.3,
+     "tap": [
+      "ORD",
+      "FRA",
+      "SYD",
+      "LHR",
+      "DFW",
+      "AMS",
+      "ICN",
+      "YLW",
+      "YEG",
+      "SKG"
+     ]
+    },
+    "RIS": {
+     "sigma": 97.15,
+     "giay": 0.2,
+     "tap": [
+      "ORD",
+      "AMS",
+      "DEN",
+      "CDG",
+      "HKG",
+      "DFW",
+      "MAD",
+      "SYD",
+      "CGH",
+      "HND"
+     ]
+    }
+   },
+   "SEIR": {
+    "Degree": {
+     "o_dich": 417.5,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "LAX"
+     ]
+    },
+    "PageRank": {
+     "o_dich": 437.99,
+     "giay": 0,
+     "tap": [
+      "ORD",
+      "ATL",
+      "DFW",
+      "DEN",
+      "AMS"
+     ]
+    },
+    "RIS trên IC thay thế": {
+     "o_dich": 201.71,
+     "giay": 7.9,
+     "tap": [
+      "FRA",
+      "PMD",
+      "CXO",
+      "DRG",
+      "PAO"
+     ]
+    },
+    "CC-CELF+ (đề xuất)": {
+     "o_dich": 450.26,
+     "giay": 27.4,
+     "tap": [
+      "ORD",
+      "CDG",
+      "DFW",
+      "LHR",
+      "LAX"
+     ]
+    }
+   }
+  }
+ },
+ "tong_hop": {
+  "IC": {
+   "Degree": {
+    "TB": 79.87,
+    "min": 68.81,
+    "max": 90.55,
+    "jaccard_TB": 0.931,
+    "hay_chon": [
+     [
+      "ORD",
+      10
+     ],
+     [
+      "ATL",
+      10
+     ],
+     [
+      "DFW",
+      10
+     ],
+     [
+      "LHR",
+      10
+     ],
+     [
+      "DEN",
+      10
+     ],
+     [
+      "LAX",
+      10
+     ],
+     [
+      "CDG",
+      10
+     ],
+     [
+      "JFK",
+      10
+     ]
+    ],
+    "ti_le_so_voi_tot_nhat_TB": 0.939,
+    "so_thang_tot_nhat": 0
+   },
+   "PageRank": {
+    "TB": 80.87,
+    "min": 69.73,
+    "max": 91.08,
+    "jaccard_TB": 0.931,
+    "hay_chon": [
+     [
+      "ORD",
+      10
+     ],
+     [
+      "ATL",
+      10
+     ],
+     [
+      "DFW",
+      10
+     ],
+     [
+      "LHR",
+      10
+     ],
+     [
+      "DEN",
+      10
+     ],
+     [
+      "AMS",
+      10
+     ],
+     [
+      "LAX",
+      10
+     ],
+     [
+      "MAD",
+      10
+     ]
+    ],
+    "ti_le_so_voi_tot_nhat_TB": 0.95,
+    "so_thang_tot_nhat": 0
+   },
+   "CC-CELF": {
+    "TB": 82.51,
+    "min": 71.48,
+    "max": 92.62,
+    "jaccard_TB": 0.335,
+    "hay_chon": [
+     [
+      "ORD",
+      9
+     ],
+     [
+      "CDG",
+      8
+     ],
+     [
+      "SYD",
+      8
+     ],
+     [
+      "AMS",
+      7
+     ],
+     [
+      "DEN",
+      7
+     ],
+     [
+      "DFW",
+      7
+     ],
+     [
+      "MAD",
+      6
+     ],
+     [
+      "HKG",
+      5
+     ]
+    ],
+    "ti_le_so_voi_tot_nhat_TB": 0.97,
+    "so_thang_tot_nhat": 1
+   },
+   "CC-CELF+ (đề xuất)": {
+    "TB": 82.46,
+    "min": 71.48,
+    "max": 92.1,
+    "jaccard_TB": 0.335,
+    "hay_chon": [
+     [
+      "ORD",
+      9
+     ],
+     [
+      "AMS",
+      8
+     ],
+     [
+      "SYD",
+      8
+     ],
+     [
+      "DEN",
+      8
+     ],
+     [
+      "DFW",
+      8
+     ],
+     [
+      "CDG",
+      7
+     ],
+     [
+      "HKG",
+      5
+     ],
+     [
+      "MAD",
+      5
+     ]
+    ],
+    "ti_le_so_voi_tot_nhat_TB": 0.97,
+    "so_thang_tot_nhat": 1
+   },
+   "RIS": {
+    "TB": 84.91,
+    "min": 72.58,
+    "max": 97.15,
+    "jaccard_TB": 0.561,
+    "hay_chon": [
+     [
+      "ORD",
+      10
+     ],
+     [
+      "SYD",
+      10
+     ],
+     [
+      "LHR",
+      9
+     ],
+     [
+      "DEN",
+      9
+     ],
+     [
+      "DFW",
+      9
+     ],
+     [
+      "MAD",
+      8
+     ],
+     [
+      "CDG",
+      7
+     ],
+     [
+      "AMS",
+      7
+     ]
+    ],
+    "ti_le_so_voi_tot_nhat_TB": 0.998,
+    "so_thang_tot_nhat": 9
+   }
+  },
+  "SEIR": {
+   "Degree": {
+    "TB": 378.71,
+    "min": 313.59,
+    "max": 423.12,
+    "jaccard_TB": 0.869,
+    "hay_chon": [
+     [
+      "ORD",
+      10
+     ],
+     [
+      "ATL",
+      10
+     ],
+     [
+      "DFW",
+      10
+     ],
+     [
+      "DEN",
+      9
+     ],
+     [
+      "LAX",
+      9
+     ],
+     [
+      "LHR",
+      1
+     ],
+     [
+      "AMS",
+      1
+     ]
+    ],
+    "ti_le_so_voi_tot_nhat_TB": 0.925,
+    "so_thang_tot_nhat": 0
+   },
+   "PageRank": {
+    "TB": 397.73,
+    "min": 338.31,
+    "max": 444.49,
+    "jaccard_TB": 0.764,
+    "hay_chon": [
+     [
+      "ORD",
+      10
+     ],
+     [
+      "ATL",
+      10
+     ],
+     [
+      "DFW",
+      10
+     ],
+     [
+      "DEN",
+      8
+     ],
+     [
+      "AMS",
+      8
+     ],
+     [
+      "LHR",
+      2
+     ],
+     [
+      "CDG",
+      1
+     ],
+     [
+      "FRA",
+      1
+     ]
+    ],
+    "ti_le_so_voi_tot_nhat_TB": 0.972,
+    "so_thang_tot_nhat": 0
+   },
+   "RIS trên IC thay thế": {
+    "TB": 123.74,
+    "min": 62.21,
+    "max": 201.71,
+    "jaccard_TB": 0.023,
+    "hay_chon": [
+     [
+      "CGH",
+      3
+     ],
+     [
+      "FRA",
+      3
+     ],
+     [
+      "IST",
+      2
+     ],
+     [
+      "ORN",
+      2
+     ],
+     [
+      "SIN",
+      2
+     ],
+     [
+      "TTN",
+      1
+     ],
+     [
+      "CRG",
+      1
+     ],
+     [
+      "PSA",
+      1
+     ]
+    ],
+    "ti_le_so_voi_tot_nhat_TB": 0.306,
+    "so_thang_tot_nhat": 0
+   },
+   "CC-CELF+ (đề xuất)": {
+    "TB": 409.11,
+    "min": 355.09,
+    "max": 460.97,
+    "jaccard_TB": 0.551,
+    "hay_chon": [
+     [
+      "ORD",
+      10
+     ],
+     [
+      "LHR",
+      10
+     ],
+     [
+      "AMS",
+      7
+     ],
+     [
+      "LAX",
+      7
+     ],
+     [
+      "DFW",
+      6
+     ],
+     [
+      "CDG",
+      4
+     ],
+     [
+      "ATL",
+      3
+     ],
+     [
+      "JFK",
+      1
+     ]
+    ],
+    "ti_le_so_voi_tot_nhat_TB": 1.0,
+    "so_thang_tot_nhat": 10
+   }
+  },
+  "IC_thu_tu": {
+   "CC-CELF+ >= CC-CELF (so thang)": 7,
+   "CC-CELF+ > Degree": 9,
+   "RIS >= CC-CELF+": 9
+  },
+  "SEIR_thu_tu": {
+   "CC-CELF+ > RIS thay the": 10,
+   "CC-CELF+ >= PageRank": 10,
+   "CC-CELF+ >= Degree": 10
+  }
+ }
+}

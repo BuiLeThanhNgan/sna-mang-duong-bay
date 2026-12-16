@@ -1,0 +1,134 @@
+{
+ "world": {
+  "n": 1402,
+  "m": 14779,
+  "wcc_n": 4,
+  "wcc_top": [
+   1395,
+   3,
+   2,
+   2
+  ],
+  "wcc_ratio": 0.995,
+  "scc_n": 370,
+  "scc_top": [
+   1020,
+   4,
+   3,
+   3,
+   2
+  ],
+  "scc_ratio": 0.7275,
+  "scc_size1": 360,
+  "bowtie": {
+   "SCC": 1020,
+   "IN": 133,
+   "OUT": 227,
+   "khac": 22
+  },
+  "vd_IN": [
+   "SCL",
+   "HRL",
+   "LDY",
+   "OVD",
+   "VRL",
+   "SSI"
+  ],
+  "vd_OUT": [
+   "CAN",
+   "PWM",
+   "SJU",
+   "TBS",
+   "PER",
+   "SNS"
+  ]
+ },
+ "vn": {
+  "n": 19,
+  "m": 105,
+  "wcc_n": 1,
+  "wcc_top": [
+   19
+  ],
+  "wcc_ratio": 1.0,
+  "scc_n": 1,
+  "scc_top": [
+   19
+  ],
+  "scc_ratio": 1.0,
+  "scc_size1": 0,
+  "bowtie": {
+   "SCC": 19,
+   "IN": 0,
+   "OUT": 0,
+   "khac": 0
+  },
+  "vd_IN": [],
+  "vd_OUT": []
+ },
+ "ext": {
+  "n": 8745,
+  "m": 79324,
+  "wcc_n": 1,
+  "wcc_top": [
+   8745
+  ],
+  "wcc_ratio": 1.0,
+  "scc_n": 1380,
+  "scc_top": [
+   7148,
+   67,
+   58,
+   28,
+   24
+  ],
+  "scc_ratio": 0.8174,
+  "scc_size1": 1359,
+  "bowtie": {
+   "SCC": 7148,
+   "IN": 330,
+   "OUT": 1254,
+   "khac": 13
+  },
+  "vd_IN": [
+   "OVD",
+   "4NY8",
+   "SJJ",
+   "SKA",
+   "WT21",
+   "NLU"
+  ],
+  "vd_OUT": [
+   "AKL",
+   "RTE",
+   "DEL",
+   "GRU",
+   "CGH",
+   "CHC"
+  ]
+ },
+ "ext_truoc_2core": {
+  "nodes": 11229,
+  "components": 41,
+  "gcc": 11140,
+  "sizes_other": {
+   "2": 36,
+   "3": 2,
+   "4": 1,
+   "7": 1
+  },
+  "deg1_in_gcc": 2291,
+  "kcore_dist": {
+   "1": 2395,
+   "2": 1743,
+   "3": 1323,
+   "4": 1061,
+   "5": 762,
+   "6": 656,
+   "7": 478,
+   "8": 415,
+   "9": 256,
+   "10": 2051
+  }
+ }
+}

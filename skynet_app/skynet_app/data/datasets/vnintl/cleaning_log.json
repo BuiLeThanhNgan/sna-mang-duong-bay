@@ -1,0 +1,51 @@
+[
+ {
+  "step": "1. Loai ban ghi trung (cao lap lai)",
+  "before": 69785,
+  "removed": 32619,
+  "after": 37166,
+  "note": ""
+ },
+ {
+  "step": "2. Loai ban ghi thieu so hieu / chang bay / gio bay",
+  "before": 37166,
+  "removed": 95,
+  "after": 37071,
+  "note": ""
+ },
+ {
+  "step": "3. Chi giu chuyen thuong mai (so hieu IATA hop le)",
+  "before": 37071,
+  "removed": 911,
+  "after": 36160,
+  "note": ""
+ },
+ {
+  "step": "4. Anh xa 2 dau chang bay ra ma san bay",
+  "before": 36160,
+  "removed": 23,
+  "after": 36137,
+  "note": "khong nhan ra: "
+ },
+ {
+  "step": "5. Chi giu chuyen QUOC TE (1 dau VN, 1 dau nuoc ngoai)",
+  "before": 36137,
+  "removed": 17735,
+  "after": 18402,
+  "note": "chuyen noi dia lay tu out_acv/"
+ },
+ {
+  "step": "6. Gop thanh chuyen bay duy nhat",
+  "before": 18402,
+  "removed": 4386,
+  "after": 14016,
+  "note": ""
+ },
+ {
+  "step": "7. Bo chuyen huy (4.9%) va ngay khong day du",
+  "before": 14016,
+  "removed": 1728,
+  "after": 12288,
+  "note": ""
+ }
+]

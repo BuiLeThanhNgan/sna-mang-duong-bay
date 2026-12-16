@@ -1,0 +1,5 @@
+Ban do 3D trang Tong quan (static/js/globe3d.js)
+- Thu vien: deck.gl 9.1.14 (MIT) - static/vendor/deckgl-9.1.14.min.js, giay phep: deckgl-LICENSE
+- Nen Trai Dat: earth-night.jpg (NASA Black Marble / Earth's City Lights) va earth-blue-marble.jpg (NASA Blue Marble),
+  anh cong cong cua NASA Earth Observatory, lay qua goi npm three-globe 2.41.12 (MIT, thu muc example/img).
+- Moi tai nguyen nam trong static/vendor, khong can Internet khi chay.

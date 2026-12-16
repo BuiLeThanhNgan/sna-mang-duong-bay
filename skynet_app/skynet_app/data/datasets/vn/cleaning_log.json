@@ -1,0 +1,51 @@
+[
+ {
+  "step": "1. Loai ban ghi trung (cao lap lai; cung chuyen o 2 san bay)",
+  "before": 69785,
+  "removed": 32619,
+  "after": 37166,
+  "note": "moi ngay bay cao 2 lan; giu ban moi nhat"
+ },
+ {
+  "step": "2. Loai ban ghi thieu so hieu / chang bay / gio bay",
+  "before": 37166,
+  "removed": 95,
+  "after": 37071,
+  "note": ""
+ },
+ {
+  "step": "3. Chi giu chuyen thuong mai (so hieu IATA hop le)",
+  "before": 37071,
+  "removed": 911,
+  "after": 36160,
+  "note": "loai 00xxx, CHxxx: chuyen thue chuyen / truc thang"
+ },
+ {
+  "step": "4. Chi giu chuyen NOI DIA (ca 2 dau la san bay Viet Nam)",
+  "before": 36160,
+  "removed": 18425,
+  "after": 17735,
+  "note": "18418 ban ghi quoc te tach rieng"
+ },
+ {
+  "step": "5. Ghep ban ghi phia di + phia den thanh chuyen bay duy nhat",
+  "before": 17735,
+  "removed": 3999,
+  "after": 13736,
+  "note": "9074 chuyen co du lieu ca 2 san bay; 4662 chuyen chi co 1 phia"
+ },
+ {
+  "step": "6. Loai chuyen bay bi huy",
+  "before": 13736,
+  "removed": 1416,
+  "after": 12320,
+  "note": "ti le huy chung 10.3%"
+ },
+ {
+  "step": "7. Chi giu ngay bay day du (>= 70% trung vi so chuyen/ngay)",
+  "before": 12320,
+  "removed": 1029,
+  "after": 11291,
+  "note": "bo ngay le: 2026-11-12 (6 chuyen), 2026-11-18 (119 chuyen), 2026-11-19 (8 chuyen), 2026-11-28 (896 chuyen)"
+ }
+]

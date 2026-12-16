@@ -1,0 +1,26 @@
+{
+ "key": "world",
+ "label": "Toàn cầu · 08–10/10/2026",
+ "short": "Toàn cầu",
+ "group": "Mạng chính",
+ "order": 0,
+ "source": "OpenSky Network",
+ "scope": "world",
+ "featured": [
+  "HAN",
+  "JFK"
+ ],
+ "desc": "Mạng chính của đồ án: 3 ngày dữ liệu OpenSky (/flights/all + /flights/departure của 87 hub).",
+ "community_names": {
+  "0": "Châu Âu",
+  "1": "Mỹ – miền Đông & Trung",
+  "2": "Mỹ – miền Tây",
+  "3": "Châu Á – Trung Đông",
+  "4": "Canada",
+  "5": "Úc – New Zealand",
+  "6": "Mỹ Latinh",
+  "7": "Bồ Đào Nha (nội địa)"
+ },
+ "days": 3,
+ "period_text": "08–10/10/2026"
+}

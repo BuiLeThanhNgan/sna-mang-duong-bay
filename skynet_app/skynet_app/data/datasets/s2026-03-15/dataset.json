@@ -1,0 +1,33 @@
+{
+ "key": "s2026-03-15",
+ "label": "Tháng 3 · mùa xuân (15/03/2026)",
+ "short": "T3 · Xuân",
+ "group": "Theo tháng (toàn cầu, 1 ngày)",
+ "order": 12,
+ "source": "OpenSky Network",
+ "scope": "world",
+ "season": "Xuân",
+ "date": "2026-03-15",
+ "featured": [
+  "ORD",
+  "AMS"
+ ],
+ "days": 1,
+ "period_text": "15/03/2026",
+ "desc": "Một ngày đại diện mùa xuân (2026-03-15): /flights/all 12 khung 2 giờ + 20 hub.",
+ "community_names": {
+  "0": "Châu Âu · AMS/CDG",
+  "1": "Mỹ · ATL/ORD",
+  "2": "Mỹ · DFW/DEN",
+  "3": "Châu Á · HKG/BKK",
+  "4": "Úc · SYD/AKL",
+  "5": "Canada · YVR/YYC",
+  "6": "Brazil · GRU/GIG",
+  "7": "Colombia · BOG/ADZ",
+  "8": "South Africa · CPT/JNB",
+  "9": "Saint Vincent and the Grenadines · BGI/MQS",
+  "10": "Pháp · NCY/LFCH",
+  "11": "Romania · BBU/BCM",
+  "12": "Mexico · HMO/TIJ"
+ }
+}

@@ -1,0 +1,20 @@
+id,iata,name,city,country,lat,lon,type
+VVTS,SGN,Tan Son Nhat International Airport,Hồ Chí Minh,Viet Nam,10.8188,106.652,airport
+VVNB,HAN,Noi Bai International Airport,Hà Nội,Viet Nam,21.2212,105.807,airport
+VVDN,DAD,Da Nang International Airport,Đà Nẵng,Viet Nam,16.0439,108.199,airport
+VVCR,CXR,Cam Ranh International Airport,Nha Trang,Viet Nam,11.9982,109.219,airport
+VVPQ,PQC,Phu Quoc International Airport,Phú Quốc,Viet Nam,10.1698,103.9935,airport
+VVCI,HPH,Cat Bi International Airport,Hải Phòng,Viet Nam,20.8174,106.7243,airport
+VVVH,VII,Vinh Airport,Vinh,Viet Nam,18.7376,105.671,airport
+VVPB,HUI,Phu Bai International Airport,Huế,Viet Nam,16.4006,107.7041,airport
+VVCT,VCA,Can Tho International Airport,Cần Thơ,Viet Nam,10.0834,105.7094,airport
+VVDL,DLI,Lien Khuong Airport,Đà Lạt,Viet Nam,11.7506,108.367,airport
+VVBM,BMV,Buon Ma Thuot Airport,Buôn Ma Thuột,Viet Nam,12.6683,108.12,airport
+VVPC,UIH,Phu Cat Airport,Quy Nhơn,Viet Nam,13.955,109.042,airport
+VVTX,THD,Tho Xuan Airport,Thanh Hóa,Viet Nam,19.9017,105.4678,airport
+VVDH,VDH,Dong Hoi Airport,Đồng Hới,Viet Nam,17.515,106.5906,airport
+VVPK,PXU,Pleiku Airport,Pleiku,Viet Nam,14.0045,108.017,airport
+VVTH,TBB,Dong Tac Airport,Tuy Hòa,Viet Nam,13.0496,109.334,airport
+VVCA,VCL,Chu Lai Airport,Chu Lai,Viet Nam,15.4033,108.706,airport
+VVCS,VCS,Con Dao Airport,Côn Đảo,Viet Nam,8.7318,106.633,airport
+VVDB,DIN,Dien Bien Phu Airport,Điện Biên,Viet Nam,21.3975,103.008,airport

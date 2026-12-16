@@ -1,0 +1,32 @@
+{
+ "key": "s2026-05-15",
+ "label": "Tháng 5 · mùa xuân (15/05/2026)",
+ "short": "T5 · Xuân",
+ "group": "Theo tháng (toàn cầu, 1 ngày)",
+ "order": 14,
+ "source": "OpenSky Network",
+ "scope": "world",
+ "season": "Xuân",
+ "date": "2026-05-15",
+ "featured": [
+  "ORD",
+  "AMS"
+ ],
+ "days": 1,
+ "period_text": "15/05/2026",
+ "desc": "Một ngày đại diện mùa xuân (2026-05-15): /flights/all 12 khung 2 giờ + 20 hub.",
+ "community_names": {
+  "0": "Châu Âu · AMS/CDG",
+  "1": "Mỹ · ORD/ATL",
+  "2": "Mỹ · DFW/DEN",
+  "3": "Châu Á · ICN/HKG",
+  "4": "Châu Âu · ATH/SKG",
+  "5": "Canada · YVR/YYC",
+  "6": "New Zealand · AKL/WLG",
+  "7": "Brazil · GRU/GIG",
+  "8": "Bồ Đào Nha · CAT/PNA",
+  "9": "Mỹ · HNL/KOA",
+  "10": "Mỹ · MLC/DUA",
+  "11": "Colombia · ADZ/PVA"
+ }
+}

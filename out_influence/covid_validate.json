@@ -1,0 +1,26 @@
+{
+ "201912": {
+  "do_phu": {
+   "tong_chuyen": 1405457,
+   "cham_Trung_Quoc": 4484,
+   "cham_Viet_Nam": 16,
+   "cham_Vu_Han": 0
+  },
+  "so_nuoc": 25,
+  "spearman_D_eff": 0.294,
+  "spearman_dia_ly": 0.129,
+  "spearman_so_chang": 0.103
+ },
+ "202001": {
+  "do_phu": {
+   "tong_chuyen": 1414183,
+   "cham_Trung_Quoc": 4164,
+   "cham_Viet_Nam": 45,
+   "cham_Vu_Han": 0
+  },
+  "so_nuoc": 25,
+  "spearman_D_eff": 0.351,
+  "spearman_dia_ly": 0.115,
+  "spearman_so_chang": 0.4
+ }
+}

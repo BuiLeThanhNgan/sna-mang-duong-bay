@@ -1,0 +1,29 @@
+{
+ "key": "ext",
+ "label": "Mạng mở rộng · 8.745 sân bay",
+ "short": "Mở rộng 8.745",
+ "group": "Mạng chính",
+ "order": 1,
+ "source": "OpenSky Network",
+ "scope": "world",
+ "featured": [
+  "ORD",
+  "FRA"
+ ],
+ "desc": "Yêu cầu quy mô 5.000–10.000 nút: gộp 10 ngày 15/01–15/10/2026, giữ cả sân bay nhỏ và hàng không chung, lõi 2-core (Chương 15).",
+ "community_names": {
+  "0": "Mỹ – miền Đông",
+  "1": "Châu Âu",
+  "2": "Mỹ – Texas & miền Nam",
+  "3": "Mỹ – Thượng Trung Tây",
+  "4": "Mỹ – miền Tây",
+  "5": "Mỹ – Đông Bắc (hàng không chung)",
+  "6": "Tây Bắc Thái Bình Dương",
+  "7": "Mỹ – Florida",
+  "8": "Úc – New Zealand",
+  "9": "Châu Á – Trung Đông"
+ },
+ "days": 10,
+ "period_text": "10 ngày (15/01–15/10/2026)",
+ "crawl_text": "11/2026 · crawl_seasonal.py"
+}

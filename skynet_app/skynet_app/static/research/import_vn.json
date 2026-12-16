@@ -1,0 +1,586 @@
+{
+ "setup": {
+  "T_ngay": 60,
+  "R": 300,
+  "nguong": 20,
+  "mang_ghep_san_bay": 1497,
+  "mang_ghep_chang": 15351,
+  "ngay_ACV": 13
+ },
+ "kich_ban": {
+  "Chicago (ORD)": {
+   "nguon": [
+    "ORD"
+   ],
+   "p_toi_VN": 1.0,
+   "ngay_dau_tien_TB": 27.1,
+   "ngay_dau_tien_trung_vi": 27.0,
+   "so_san_bay_VN_TB": 19.0,
+   "cua_ngo": {
+    "HAN": 0.567,
+    "SGN": 0.533,
+    "DAD": 0.09,
+    "PQC": 0.03,
+    "CXR": 0.023
+   },
+   "san_bay": {
+    "BMV": {
+     "p": 1.0,
+     "ngay_TB": 41.7
+    },
+    "CXR": {
+     "p": 1.0,
+     "ngay_TB": 33.9
+    },
+    "DAD": {
+     "p": 1.0,
+     "ngay_TB": 30.7
+    },
+    "DIN": {
+     "p": 1.0,
+     "ngay_TB": 48.4
+    },
+    "DLI": {
+     "p": 1.0,
+     "ngay_TB": 39.4
+    },
+    "HAN": {
+     "p": 1.0,
+     "ngay_TB": 28.1
+    },
+    "HPH": {
+     "p": 1.0,
+     "ngay_TB": 36.9
+    },
+    "HUI": {
+     "p": 1.0,
+     "ngay_TB": 40.1
+    },
+    "PQC": {
+     "p": 1.0,
+     "ngay_TB": 32.6
+    },
+    "PXU": {
+     "p": 1.0,
+     "ngay_TB": 42.0
+    },
+    "SGN": {
+     "p": 1.0,
+     "ngay_TB": 28.1
+    },
+    "TBB": {
+     "p": 1.0,
+     "ngay_TB": 48.5
+    },
+    "THD": {
+     "p": 1.0,
+     "ngay_TB": 39.3
+    },
+    "UIH": {
+     "p": 1.0,
+     "ngay_TB": 41.1
+    },
+    "VCA": {
+     "p": 1.0,
+     "ngay_TB": 42.2
+    },
+    "VCL": {
+     "p": 1.0,
+     "ngay_TB": 43.8
+    },
+    "VCS": {
+     "p": 1.0,
+     "ngay_TB": 38.8
+    },
+    "VDH": {
+     "p": 1.0,
+     "ngay_TB": 41.7
+    },
+    "VII": {
+     "p": 1.0,
+     "ngay_TB": 36.5
+    }
+   }
+  },
+  "London (LHR)": {
+   "nguon": [
+    "LHR"
+   ],
+   "p_toi_VN": 1.0,
+   "ngay_dau_tien_TB": 23.7,
+   "ngay_dau_tien_trung_vi": 24.0,
+   "so_san_bay_VN_TB": 19.0,
+   "cua_ngo": {
+    "HAN": 0.563,
+    "SGN": 0.517,
+    "DAD": 0.053,
+    "PQC": 0.033,
+    "VII": 0.003,
+    "VCS": 0.003
+   },
+   "san_bay": {
+    "BMV": {
+     "p": 1.0,
+     "ngay_TB": 38.9
+    },
+    "CXR": {
+     "p": 1.0,
+     "ngay_TB": 33.1
+    },
+    "DAD": {
+     "p": 1.0,
+     "ngay_TB": 28.6
+    },
+    "DIN": {
+     "p": 1.0,
+     "ngay_TB": 46.0
+    },
+    "DLI": {
+     "p": 1.0,
+     "ngay_TB": 36.4
+    },
+    "HAN": {
+     "p": 1.0,
+     "ngay_TB": 24.7
+    },
+    "HPH": {
+     "p": 1.0,
+     "ngay_TB": 34.3
+    },
+    "HUI": {
+     "p": 1.0,
+     "ngay_TB": 37.1
+    },
+    "PQC": {
+     "p": 1.0,
+     "ngay_TB": 30.3
+    },
+    "PXU": {
+     "p": 1.0,
+     "ngay_TB": 39.3
+    },
+    "SGN": {
+     "p": 1.0,
+     "ngay_TB": 24.9
+    },
+    "TBB": {
+     "p": 1.0,
+     "ngay_TB": 46.2
+    },
+    "THD": {
+     "p": 1.0,
+     "ngay_TB": 36.4
+    },
+    "UIH": {
+     "p": 1.0,
+     "ngay_TB": 38.4
+    },
+    "VCA": {
+     "p": 1.0,
+     "ngay_TB": 39.6
+    },
+    "VCL": {
+     "p": 1.0,
+     "ngay_TB": 41.2
+    },
+    "VCS": {
+     "p": 1.0,
+     "ngay_TB": 36.0
+    },
+    "VDH": {
+     "p": 1.0,
+     "ngay_TB": 39.3
+    },
+    "VII": {
+     "p": 1.0,
+     "ngay_TB": 33.7
+    }
+   }
+  },
+  "ORD + LHR": {
+   "nguon": [
+    "ORD",
+    "LHR"
+   ],
+   "p_toi_VN": 1.0,
+   "ngay_dau_tien_TB": 22.3,
+   "ngay_dau_tien_trung_vi": 22.0,
+   "so_san_bay_VN_TB": 19.0,
+   "cua_ngo": {
+    "HAN": 0.61,
+    "SGN": 0.533,
+    "DAD": 0.037,
+    "PQC": 0.02,
+    "DLI": 0.003,
+    "BMV": 0.003
+   },
+   "san_bay": {
+    "BMV": {
+     "p": 1.0,
+     "ngay_TB": 37.2
+    },
+    "CXR": {
+     "p": 1.0,
+     "ngay_TB": 30.4
+    },
+    "DAD": {
+     "p": 1.0,
+     "ngay_TB": 26.7
+    },
+    "DIN": {
+     "p": 1.0,
+     "ngay_TB": 44.2
+    },
+    "DLI": {
+     "p": 1.0,
+     "ngay_TB": 34.4
+    },
+    "HAN": {
+     "p": 1.0,
+     "ngay_TB": 23.2
+    },
+    "HPH": {
+     "p": 1.0,
+     "ngay_TB": 32.6
+    },
+    "HUI": {
+     "p": 1.0,
+     "ngay_TB": 35.4
+    },
+    "PQC": {
+     "p": 1.0,
+     "ngay_TB": 28.3
+    },
+    "PXU": {
+     "p": 1.0,
+     "ngay_TB": 37.5
+    },
+    "SGN": {
+     "p": 1.0,
+     "ngay_TB": 23.3
+    },
+    "TBB": {
+     "p": 1.0,
+     "ngay_TB": 44.3
+    },
+    "THD": {
+     "p": 1.0,
+     "ngay_TB": 34.6
+    },
+    "UIH": {
+     "p": 1.0,
+     "ngay_TB": 36.7
+    },
+    "VCA": {
+     "p": 1.0,
+     "ngay_TB": 37.6
+    },
+    "VCL": {
+     "p": 1.0,
+     "ngay_TB": 39.3
+    },
+    "VCS": {
+     "p": 1.0,
+     "ngay_TB": 34.1
+    },
+    "VDH": {
+     "p": 1.0,
+     "ngay_TB": 37.2
+    },
+    "VII": {
+     "p": 1.0,
+     "ngay_TB": 32.0
+    }
+   }
+  },
+  "Tập CC-CELF+ toàn cầu": {
+   "nguon": [
+    "ORD",
+    "LHR",
+    "LAX",
+    "ATL",
+    "FRA"
+   ],
+   "p_toi_VN": 1.0,
+   "ngay_dau_tien_TB": 18.6,
+   "ngay_dau_tien_trung_vi": 19.0,
+   "so_san_bay_VN_TB": 19.0,
+   "cua_ngo": {
+    "HAN": 0.583,
+    "SGN": 0.55,
+    "DAD": 0.04,
+    "CXR": 0.013,
+    "PQC": 0.013,
+    "HPH": 0.003
+   },
+   "san_bay": {
+    "BMV": {
+     "p": 1.0,
+     "ngay_TB": 33.3
+    },
+    "CXR": {
+     "p": 1.0,
+     "ngay_TB": 26.5
+    },
+    "DAD": {
+     "p": 1.0,
+     "ngay_TB": 22.8
+    },
+    "DIN": {
+     "p": 1.0,
+     "ngay_TB": 40.0
+    },
+    "DLI": {
+     "p": 1.0,
+     "ngay_TB": 30.8
+    },
+    "HAN": {
+     "p": 1.0,
+     "ngay_TB": 19.4
+    },
+    "HPH": {
+     "p": 1.0,
+     "ngay_TB": 28.7
+    },
+    "HUI": {
+     "p": 1.0,
+     "ngay_TB": 31.8
+    },
+    "PQC": {
+     "p": 1.0,
+     "ngay_TB": 24.5
+    },
+    "PXU": {
+     "p": 1.0,
+     "ngay_TB": 33.5
+    },
+    "SGN": {
+     "p": 1.0,
+     "ngay_TB": 19.5
+    },
+    "TBB": {
+     "p": 1.0,
+     "ngay_TB": 40.1
+    },
+    "THD": {
+     "p": 1.0,
+     "ngay_TB": 30.8
+    },
+    "UIH": {
+     "p": 1.0,
+     "ngay_TB": 32.6
+    },
+    "VCA": {
+     "p": 1.0,
+     "ngay_TB": 33.9
+    },
+    "VCL": {
+     "p": 1.0,
+     "ngay_TB": 35.4
+    },
+    "VCS": {
+     "p": 1.0,
+     "ngay_TB": 30.2
+    },
+    "VDH": {
+     "p": 1.0,
+     "ngay_TB": 33.5
+    },
+    "VII": {
+     "p": 1.0,
+     "ngay_TB": 27.8
+    }
+   }
+  },
+  "Seoul (ICN)": {
+   "nguon": [
+    "ICN"
+   ],
+   "p_toi_VN": 1.0,
+   "ngay_dau_tien_TB": 13.5,
+   "ngay_dau_tien_trung_vi": 13.0,
+   "so_san_bay_VN_TB": 19.0,
+   "cua_ngo": {
+    "HAN": 0.547,
+    "SGN": 0.413,
+    "DAD": 0.163,
+    "PQC": 0.073,
+    "CXR": 0.067,
+    "VCS": 0.003
+   },
+   "san_bay": {
+    "BMV": {
+     "p": 1.0,
+     "ngay_TB": 29.0
+    },
+    "CXR": {
+     "p": 1.0,
+     "ngay_TB": 18.7
+    },
+    "DAD": {
+     "p": 1.0,
+     "ngay_TB": 16.5
+    },
+    "DIN": {
+     "p": 1.0,
+     "ngay_TB": 36.9
+    },
+    "DLI": {
+     "p": 1.0,
+     "ngay_TB": 26.5
+    },
+    "HAN": {
+     "p": 1.0,
+     "ngay_TB": 14.5
+    },
+    "HPH": {
+     "p": 1.0,
+     "ngay_TB": 23.4
+    },
+    "HUI": {
+     "p": 1.0,
+     "ngay_TB": 27.3
+    },
+    "PQC": {
+     "p": 1.0,
+     "ngay_TB": 17.9
+    },
+    "PXU": {
+     "p": 1.0,
+     "ngay_TB": 29.4
+    },
+    "SGN": {
+     "p": 1.0,
+     "ngay_TB": 14.8
+    },
+    "TBB": {
+     "p": 1.0,
+     "ngay_TB": 36.9
+    },
+    "THD": {
+     "p": 1.0,
+     "ngay_TB": 26.9
+    },
+    "UIH": {
+     "p": 1.0,
+     "ngay_TB": 28.5
+    },
+    "VCA": {
+     "p": 1.0,
+     "ngay_TB": 29.2
+    },
+    "VCL": {
+     "p": 1.0,
+     "ngay_TB": 31.7
+    },
+    "VCS": {
+     "p": 1.0,
+     "ngay_TB": 26.0
+    },
+    "VDH": {
+     "p": 1.0,
+     "ngay_TB": 29.3
+    },
+    "VII": {
+     "p": 1.0,
+     "ngay_TB": 23.5
+    }
+   }
+  },
+  "Bangkok (BKK)": {
+   "nguon": [
+    "BKK"
+   ],
+   "p_toi_VN": 1.0,
+   "ngay_dau_tien_TB": 14.1,
+   "ngay_dau_tien_trung_vi": 14.0,
+   "so_san_bay_VN_TB": 19.0,
+   "cua_ngo": {
+    "HAN": 0.513,
+    "SGN": 0.497,
+    "DAD": 0.157,
+    "PQC": 0.043,
+    "CXR": 0.01,
+    "THD": 0.003
+   },
+   "san_bay": {
+    "BMV": {
+     "p": 1.0,
+     "ngay_TB": 29.9
+    },
+    "CXR": {
+     "p": 1.0,
+     "ngay_TB": 22.9
+    },
+    "DAD": {
+     "p": 1.0,
+     "ngay_TB": 17.1
+    },
+    "DIN": {
+     "p": 1.0,
+     "ngay_TB": 37.3
+    },
+    "DLI": {
+     "p": 1.0,
+     "ngay_TB": 27.0
+    },
+    "HAN": {
+     "p": 1.0,
+     "ngay_TB": 15.2
+    },
+    "HPH": {
+     "p": 1.0,
+     "ngay_TB": 25.0
+    },
+    "HUI": {
+     "p": 1.0,
+     "ngay_TB": 28.1
+    },
+    "PQC": {
+     "p": 1.0,
+     "ngay_TB": 19.7
+    },
+    "PXU": {
+     "p": 1.0,
+     "ngay_TB": 30.3
+    },
+    "SGN": {
+     "p": 1.0,
+     "ngay_TB": 15.2
+    },
+    "TBB": {
+     "p": 1.0,
+     "ngay_TB": 37.7
+    },
+    "THD": {
+     "p": 1.0,
+     "ngay_TB": 27.3
+    },
+    "UIH": {
+     "p": 1.0,
+     "ngay_TB": 29.2
+    },
+    "VCA": {
+     "p": 1.0,
+     "ngay_TB": 30.6
+    },
+    "VCL": {
+     "p": 1.0,
+     "ngay_TB": 31.9
+    },
+    "VCS": {
+     "p": 1.0,
+     "ngay_TB": 26.7
+    },
+    "VDH": {
+     "p": 1.0,
+     "ngay_TB": 30.1
+    },
+    "VII": {
+     "p": 1.0,
+     "ngay_TB": 24.1
+    }
+   }
+  }
+ }
+}

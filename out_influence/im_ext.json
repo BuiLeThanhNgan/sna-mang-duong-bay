@@ -1,0 +1,735 @@
+{
+ "budget": {
+  "cost_model": "c(v) = max(0,2; bac trong so / bac trong so TB) - san bay cang dong chuyen cang ton chi phi can thiep",
+  "budgets": {
+   "2": {
+    "Tham lam theo lợi ích biên": {
+     "sigma": 12.66,
+     "so_nut": 1,
+     "chi_phi": 1.95,
+     "sigma_tren_chi_phi": 6.5,
+     "giay": 0.0,
+     "tap": [
+      "OKC"
+     ]
+    },
+    "Tham lam lợi ích/chi phí (CEF)": {
+     "sigma": 29.97,
+     "so_nut": 9,
+     "chi_phi": 1.91,
+     "sigma_tren_chi_phi": 15.71,
+     "giay": 0.04,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "HRL",
+      "TYR",
+      "TRI",
+      "CSG"
+     ]
+    },
+    "Tốt nhất của hai (bảo đảm)": {
+     "sigma": 29.97,
+     "so_nut": 9,
+     "chi_phi": 1.91,
+     "sigma_tren_chi_phi": 15.71,
+     "giay": 0.05,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "HRL",
+      "TYR",
+      "TRI",
+      "CSG"
+     ]
+    },
+    "CEF + hoán đổi (đề xuất)": {
+     "sigma": 29.53,
+     "so_nut": 9,
+     "chi_phi": 1.93,
+     "sigma_tren_chi_phi": 15.26,
+     "giay": 0.13,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "TYR",
+      "TRI",
+      "CSG",
+      "FNT"
+     ]
+    },
+    "Degree/chi phí": {
+     "sigma": 9.98,
+     "so_nut": 8,
+     "chi_phi": 1.93,
+     "sigma_tren_chi_phi": 5.17,
+     "giay": 0.0,
+     "tap": [
+      "YIP",
+      "BCT",
+      "PTK",
+      "OXF",
+      "TSF",
+      "HVN",
+      "LUK",
+      "DPA"
+     ]
+    },
+    "Degree (bỏ qua chi phí)": {
+     "sigma": 5.86,
+     "so_nut": 2,
+     "chi_phi": 1.86,
+     "sigma_tren_chi_phi": 3.15,
+     "giay": 0.0,
+     "tap": [
+      "LBG",
+      "PSA"
+     ]
+    }
+   },
+   "5": {
+    "Tham lam theo lợi ích biên": {
+     "sigma": 39.09,
+     "so_nut": 3,
+     "chi_phi": 4.92,
+     "sigma_tren_chi_phi": 7.95,
+     "giay": 0.01,
+     "tap": [
+      "CUN",
+      "MCI",
+      "GRK"
+     ]
+    },
+    "Tham lam lợi ích/chi phí (CEF)": {
+     "sigma": 59.84,
+     "so_nut": 23,
+     "chi_phi": 4.82,
+     "sigma_tren_chi_phi": 12.42,
+     "giay": 0.15,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "HRL",
+      "TYR",
+      "TRI",
+      "CSG",
+      "FNT",
+      "ACT",
+      "VGO"
+     ]
+    },
+    "Tốt nhất của hai (bảo đảm)": {
+     "sigma": 59.84,
+     "so_nut": 23,
+     "chi_phi": 4.82,
+     "sigma_tren_chi_phi": 12.42,
+     "giay": 0.17,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "HRL",
+      "TYR",
+      "TRI",
+      "CSG",
+      "FNT",
+      "ACT",
+      "VGO"
+     ]
+    },
+    "CEF + hoán đổi (đề xuất)": {
+     "sigma": 63.45,
+     "so_nut": 23,
+     "chi_phi": 4.99,
+     "sigma_tren_chi_phi": 12.71,
+     "giay": 0.45,
+     "tap": [
+      "GRK",
+      "MFE",
+      "OVD",
+      "HRL",
+      "TYR",
+      "TRI",
+      "CSG",
+      "FNT",
+      "VGO",
+      "YSB",
+      "FMY",
+      "VLD"
+     ]
+    },
+    "Degree/chi phí": {
+     "sigma": 27.52,
+     "so_nut": 18,
+     "chi_phi": 4.85,
+     "sigma_tren_chi_phi": 5.67,
+     "giay": 0.0,
+     "tap": [
+      "YIP",
+      "BCT",
+      "PTK",
+      "OXF",
+      "TSF",
+      "HVN",
+      "LUK",
+      "DPA",
+      "PSA",
+      "BJC",
+      "CEQ",
+      "ILG"
+     ]
+    },
+    "Degree (bỏ qua chi phí)": {
+     "sigma": 14.89,
+     "so_nut": 1,
+     "chi_phi": 4.82,
+     "sigma_tren_chi_phi": 3.09,
+     "giay": 0.0,
+     "tap": [
+      "MXP"
+     ]
+    }
+   },
+   "10": {
+    "Tham lam theo lợi ích biên": {
+     "sigma": 46.68,
+     "so_nut": 2,
+     "chi_phi": 9.85,
+     "sigma_tren_chi_phi": 4.74,
+     "giay": 0.01,
+     "tap": [
+      "YVR",
+      "GRK"
+     ]
+    },
+    "Tham lam lợi ích/chi phí (CEF)": {
+     "sigma": 94.23,
+     "so_nut": 48,
+     "chi_phi": 9.91,
+     "sigma_tren_chi_phi": 9.51,
+     "giay": 0.34,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "HRL",
+      "TYR",
+      "TRI",
+      "CSG",
+      "FNT",
+      "ACT",
+      "VGO"
+     ]
+    },
+    "Tốt nhất của hai (bảo đảm)": {
+     "sigma": 94.23,
+     "so_nut": 48,
+     "chi_phi": 9.91,
+     "sigma_tren_chi_phi": 9.51,
+     "giay": 0.35,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "HRL",
+      "TYR",
+      "TRI",
+      "CSG",
+      "FNT",
+      "ACT",
+      "VGO"
+     ]
+    },
+    "CEF + hoán đổi (đề xuất)": {
+     "sigma": 95.13,
+     "so_nut": 48,
+     "chi_phi": 9.99,
+     "sigma_tren_chi_phi": 9.52,
+     "giay": 1.46,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "HRL",
+      "TYR",
+      "CSG",
+      "FNT",
+      "ACT",
+      "VGO",
+      "FMY"
+     ]
+    },
+    "Degree/chi phí": {
+     "sigma": 48.22,
+     "so_nut": 34,
+     "chi_phi": 9.95,
+     "sigma_tren_chi_phi": 4.85,
+     "giay": 0.0,
+     "tap": [
+      "YIP",
+      "BCT",
+      "PTK",
+      "OXF",
+      "TSF",
+      "HVN",
+      "LUK",
+      "DPA",
+      "PSA",
+      "BJC",
+      "CEQ",
+      "ILG"
+     ]
+    },
+    "Degree (bỏ qua chi phí)": {
+     "sigma": 35.49,
+     "so_nut": 2,
+     "chi_phi": 9.99,
+     "sigma_tren_chi_phi": 3.55,
+     "giay": 0.0,
+     "tap": [
+      "IST",
+      "TSF"
+     ]
+    }
+   },
+   "20": {
+    "Tham lam theo lợi ích biên": {
+     "sigma": 75.64,
+     "so_nut": 4,
+     "chi_phi": 19.94,
+     "sigma_tren_chi_phi": 3.79,
+     "giay": 0.02,
+     "tap": [
+      "SFO",
+      "EZE",
+      "FMY",
+      "GRK"
+     ]
+    },
+    "Tham lam lợi ích/chi phí (CEF)": {
+     "sigma": 156.44,
+     "so_nut": 98,
+     "chi_phi": 19.99,
+     "sigma_tren_chi_phi": 7.83,
+     "giay": 0.88,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "HRL",
+      "TYR",
+      "TRI",
+      "CSG",
+      "FNT",
+      "ACT",
+      "VGO"
+     ]
+    },
+    "Tốt nhất của hai (bảo đảm)": {
+     "sigma": 156.44,
+     "so_nut": 98,
+     "chi_phi": 19.99,
+     "sigma_tren_chi_phi": 7.83,
+     "giay": 0.9,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "HRL",
+      "TYR",
+      "TRI",
+      "CSG",
+      "FNT",
+      "ACT",
+      "VGO"
+     ]
+    },
+    "CEF + hoán đổi (đề xuất)": {
+     "sigma": 156.44,
+     "so_nut": 98,
+     "chi_phi": 19.99,
+     "sigma_tren_chi_phi": 7.83,
+     "giay": 2.08,
+     "tap": [
+      "GRK",
+      "MFE",
+      "SAF",
+      "OVD",
+      "AEX",
+      "HRL",
+      "TYR",
+      "TRI",
+      "CSG",
+      "FNT",
+      "ACT",
+      "VGO"
+     ]
+    },
+    "Degree/chi phí": {
+     "sigma": 103.38,
+     "so_nut": 71,
+     "chi_phi": 19.96,
+     "sigma_tren_chi_phi": 5.18,
+     "giay": 0.0,
+     "tap": [
+      "YIP",
+      "BCT",
+      "PTK",
+      "OXF",
+      "TSF",
+      "HVN",
+      "LUK",
+      "DPA",
+      "PSA",
+      "BJC",
+      "CEQ",
+      "ILG"
+     ]
+    },
+    "Degree (bỏ qua chi phí)": {
+     "sigma": 50.37,
+     "so_nut": 1,
+     "chi_phi": 19.88,
+     "sigma_tren_chi_phi": 2.53,
+     "giay": 0.0,
+     "tap": [
+      "AMS"
+     ]
+    }
+   }
+  }
+ },
+ "diversity": {
+  "objective": "f(S) = (1-lambda)*sigma(S)/n + lambda * sum_c min(sigma_c(S)/|c|, 0.03) / (0.03*C) - don dieu, submodular (cat nguong cua ham phu)",
+  "K": 10,
+  "lambdas": {
+   "0.0": {
+    "sigma": 107.19,
+    "so_cong_dong_tiep_can": 7,
+    "so_cong_dong": 8,
+    "phu_nho_nhat": 0.0004,
+    "phu_TB": 0.0664,
+    "gini": 0.217,
+    "giay": 0.92,
+    "tap": [
+     "ORD",
+     "CDG",
+     "HKG",
+     "BCN",
+     "SYD",
+     "DEN",
+     "IST",
+     "BKK",
+     "LGW",
+     "BLR"
+    ]
+   },
+   "0.3": {
+    "sigma": 105.16,
+    "so_cong_dong_tiep_can": 8,
+    "so_cong_dong": 8,
+    "phu_nho_nhat": 0.0487,
+    "phu_TB": 0.0792,
+    "gini": 0.144,
+    "giay": 0.92,
+    "tap": [
+     "LAX",
+     "LPEV",
+     "SYD",
+     "FRA",
+     "HKG",
+     "BCN",
+     "DEN",
+     "IST",
+     "LGW",
+     "HND"
+    ]
+   },
+   "0.6": {
+    "sigma": 106.06,
+    "so_cong_dong_tiep_can": 8,
+    "so_cong_dong": 8,
+    "phu_nho_nhat": 0.051,
+    "phu_TB": 0.0808,
+    "gini": 0.149,
+    "giay": 0.94,
+    "tap": [
+     "DFW",
+     "LPEV",
+     "SYD",
+     "LHR",
+     "CDG",
+     "ICN",
+     "BCN",
+     "DEN",
+     "DXB",
+     "HND"
+    ]
+   },
+   "0.9": {
+    "sigma": 106.06,
+    "so_cong_dong_tiep_can": 8,
+    "so_cong_dong": 8,
+    "phu_nho_nhat": 0.051,
+    "phu_TB": 0.0808,
+    "gini": 0.149,
+    "giay": 0.91,
+    "tap": [
+     "DFW",
+     "LPEV",
+     "SYD",
+     "LHR",
+     "CDG",
+     "ICN",
+     "BCN",
+     "DEN",
+     "DXB",
+     "HND"
+    ]
+   }
+  },
+  "round_robin_cong_dong": {
+   "sigma": 102.76,
+   "so_cong_dong_tiep_can": 8,
+   "so_cong_dong": 8,
+   "phu_nho_nhat": 0.0575,
+   "phu_TB": 0.0805,
+   "gini": 0.135
+  },
+  "degree": {
+   "sigma": 99.92,
+   "so_cong_dong_tiep_can": 7,
+   "so_cong_dong": 8,
+   "phu_nho_nhat": 0.0004,
+   "phu_TB": 0.0551,
+   "gini": 0.29
+  }
+ },
+ "multiplex": {
+  "layers": [
+   "VJ",
+   "VN",
+   "9G",
+   "VU",
+   "0V",
+   "BL",
+   "Hãng nước ngoài"
+  ],
+  "n_airports": 168,
+  "n_supra_nodes": 322,
+  "deltas": {
+   "0.05": {
+    "Degree lớp lớn nhất (VJ)": {
+     "san_bay_tiep_can": 27.66,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "HAN",
+      "CXR",
+      "PQC",
+      "DAD"
+     ]
+    },
+    "Degree mạng gộp": {
+     "san_bay_tiep_can": 27.93,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "HAN",
+      "SGN",
+      "PQC",
+      "CXR",
+      "DAD"
+     ]
+    },
+    "RIS trên mạng gộp (bỏ qua lớp)": {
+     "san_bay_tiep_can": 28.02,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "RMO",
+      "CPH",
+      "VNS",
+      "PRG"
+     ]
+    },
+    "RIS đa lớp (đề xuất)": {
+     "san_bay_tiep_can": 28.84,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "HAN",
+      "AMM",
+      "XIY",
+      "FUK"
+     ],
+     "giay": 0.39
+    }
+   },
+   "0.2": {
+    "Degree lớp lớn nhất (VJ)": {
+     "san_bay_tiep_can": 27.7,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "HAN",
+      "CXR",
+      "PQC",
+      "DAD"
+     ]
+    },
+    "Degree mạng gộp": {
+     "san_bay_tiep_can": 27.53,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "HAN",
+      "SGN",
+      "PQC",
+      "CXR",
+      "DAD"
+     ]
+    },
+    "RIS trên mạng gộp (bỏ qua lớp)": {
+     "san_bay_tiep_can": 29.65,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "RMO",
+      "CPH",
+      "VNS",
+      "PRG"
+     ]
+    },
+    "RIS đa lớp (đề xuất)": {
+     "san_bay_tiep_can": 30.09,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "DAC",
+      "PBH",
+      "NMI",
+      "BAX"
+     ],
+     "giay": 0.77
+    }
+   },
+   "0.5": {
+    "Degree lớp lớn nhất (VJ)": {
+     "san_bay_tiep_can": 27.58,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "HAN",
+      "CXR",
+      "PQC",
+      "DAD"
+     ]
+    },
+    "Degree mạng gộp": {
+     "san_bay_tiep_can": 27.96,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "HAN",
+      "SGN",
+      "PQC",
+      "CXR",
+      "DAD"
+     ]
+    },
+    "RIS trên mạng gộp (bỏ qua lớp)": {
+     "san_bay_tiep_can": 31.29,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "RMO",
+      "CPH",
+      "VNS",
+      "PRG"
+     ]
+    },
+    "RIS đa lớp (đề xuất)": {
+     "san_bay_tiep_can": 31.64,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "HAN",
+      "NOZ",
+      "TEL",
+      "KWL",
+      "AMM"
+     ],
+     "giay": 0.83
+    }
+   },
+   "1.0": {
+    "Degree lớp lớn nhất (VJ)": {
+     "san_bay_tiep_can": 27.55,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "HAN",
+      "CXR",
+      "PQC",
+      "DAD"
+     ]
+    },
+    "Degree mạng gộp": {
+     "san_bay_tiep_can": 27.61,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "HAN",
+      "SGN",
+      "PQC",
+      "CXR",
+      "DAD"
+     ]
+    },
+    "RIS trên mạng gộp (bỏ qua lớp)": {
+     "san_bay_tiep_can": 31.52,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "RMO",
+      "CPH",
+      "VNS",
+      "PRG"
+     ]
+    },
+    "RIS đa lớp (đề xuất)": {
+     "san_bay_tiep_can": 31.49,
+     "so_lop_bi_anh_huong": 7.0,
+     "tap": [
+      "SGN",
+      "PRG",
+      "BQS",
+      "ANC",
+      "DYG"
+     ],
+     "giay": 0.79
+    }
+   }
+  }
+ }
+}

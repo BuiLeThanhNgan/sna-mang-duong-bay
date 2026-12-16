@@ -1,0 +1,37 @@
+{
+ "key": "s2026-06-15",
+ "label": "Tháng 6 · mùa hè (15/06/2026)",
+ "short": "T6 · Hè",
+ "group": "Theo tháng (toàn cầu, 1 ngày)",
+ "order": 15,
+ "source": "OpenSky Network",
+ "scope": "world",
+ "season": "Hè",
+ "date": "2026-06-15",
+ "featured": [
+  "ORD",
+  "AMS"
+ ],
+ "days": 1,
+ "period_text": "15/06/2026",
+ "desc": "Một ngày đại diện mùa hè (2026-06-15): /flights/all 12 khung 2 giờ + 20 hub.",
+ "community_names": {
+  "0": "Châu Âu · AMS/FRA",
+  "1": "Mỹ · ORD/DFW",
+  "2": "Mỹ · DEN/JFK",
+  "3": "Châu Á · ICN/HND",
+  "4": "Úc · SYD/AKL",
+  "5": "Châu Âu · ARN/OSL",
+  "6": "Hy Lạp · ATH/SKG",
+  "7": "Brazil · GRU/GIG",
+  "8": "Mexico · MEX/MTY",
+  "9": "Mỹ · HNL/KOA",
+  "10": "Tây Ban Nha · LPA/ACE",
+  "11": "Argentina · AEP/SCL",
+  "12": "Anh · EGYD/EGWC",
+  "13": "Mỹ · WRI/ADW",
+  "14": "Pháp · GNB/VAF",
+  "15": "Mỹ · DAA/POB",
+  "16": "Châu Phi · HBE/ADJ"
+ }
+}

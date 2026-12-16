@@ -1,0 +1,31 @@
+{
+ "key": "s2026-02-15",
+ "label": "Tháng 2 · mùa đông (15/02/2026)",
+ "short": "T2 · Đông",
+ "group": "Theo tháng (toàn cầu, 1 ngày)",
+ "order": 11,
+ "source": "OpenSky Network",
+ "scope": "world",
+ "season": "Đông",
+ "date": "2026-02-15",
+ "featured": [
+  "ORD",
+  "AMS"
+ ],
+ "days": 1,
+ "period_text": "15/02/2026",
+ "desc": "Một ngày đại diện mùa đông (2026-02-15): /flights/all 12 khung 2 giờ + 20 hub.",
+ "community_names": {
+  "0": "Châu Âu · AMS/FRA",
+  "1": "Mỹ · ORD/ATL",
+  "2": "Mỹ · DEN/LAX",
+  "3": "Châu Á · HKG/HND",
+  "4": "Châu Đại Dương · SYD/AKL",
+  "5": "Châu Âu · CPH/ARN",
+  "6": "Brazil · GRU/GIG",
+  "7": "Mexico · MEX/MTY",
+  "8": "Bắc Mỹ · BGI/SLU",
+  "9": "Mỹ · BVY/CON",
+  "10": "Mỹ · LUK/OSU"
+ }
+}
